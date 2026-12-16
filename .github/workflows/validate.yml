@@ -1,0 +1,24 @@
+name: Validate JEPA Horizon
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Syntax check scripts and observatory JS
+        run: node --check scripts/build.mjs scripts/render-svgs.mjs scripts/audit-health.mjs assets/app.js assets/bundle.js
+      - name: Verify deterministic build parity
+        run: npm run check
+      - name: Run unit and contract tests
+        run: npm test
+      - name: Run repository health and link audit
+        run: npm run audit:health

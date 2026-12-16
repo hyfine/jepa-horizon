@@ -1,0 +1,23 @@
+{
+  "name": "jepa-horizon",
+  "version": "2026.12.16",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-grounded bilingual atlas & interactive observatory of Joint Embedding Predictive Architectures (JEPA) and latent world models (1993–2026). Zero external runtime or build dependencies.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test tests/*.test.mjs",
+    "audit:health": "node scripts/audit-health.mjs",
+    "audit:urls": "node scripts/audit-health.mjs --check-urls"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hyfine/jepa-horizon.git"
+  },
+  "homepage": "https://hyfine.github.io/jepa-horizon/",
+  "license": "MIT"
+}

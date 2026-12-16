@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480" role="img" aria-label="JEPA World Model Mode-2 MPC Rollout and 3-Level H-JEPA Hierarchical Planning">
+  <style>
+  .f { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes flowDash { to { stroke-dashoffset: -36; } }
+  @keyframes flowDashRev { to { stroke-dashoffset: 36; } }
+  @keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+  @keyframes softFloat { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+  .flow { stroke-dasharray: 7 5; animation: flowDash 1.6s linear infinite; }
+  .flow-slow { stroke-dasharray: 6 6; animation: flowDash 2.6s linear infinite; }
+  .flow-rev { stroke-dasharray: 5 5; animation: flowDashRev 2.2s linear infinite; }
+  .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="wm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091322"/>
+      <stop offset="55%" stop-color="#0d1c30"/>
+      <stop offset="100%" stop-color="#0a1626"/>
+    </linearGradient>
+    <linearGradient id="wm-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="wm-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="wm-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="wm-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18304d" stroke-width="0.6" opacity="0.42"/>
+    </pattern>
+    <marker id="wm-arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="wm-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="wm-arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="wm-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="480" rx="18" fill="url(#wm-bg)"/>
+  <rect width="1120" height="480" rx="18" fill="url(#wm-grid)"/>
+  <rect x="1" y="1" width="1118" height="478" rx="17" fill="none" stroke="#1e3a5a" stroke-width="1.5"/>
+
+  <text x="34" y="38" class="m" fill="#2dd4bf" font-size="11.5" font-weight="700" letter-spacing="2">FIG 05 · LATENT WORLD MODELS &amp; HIERARCHICAL PLANNING (MODE-2 THINK BEFORE ACTING)</text>
+  <text x="34" y="66" class="f" fill="#f8fafc" font-size="22" font-weight="800">From Flat MPC Rollouts (V-JEPA 2-AC / LeWM) to Top-Down H-JEPA Subgoals</text>
+
+  <!-- Left Panel: Flat Latent MPC -->
+  <rect x="34" y="92" width="516" height="356" rx="14" fill="#0d1e33" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="54" y="120" class="m" fill="#38bdf8" font-size="11" font-weight="700">A · FLAT LATENT MPC / CEM ROLLOUT</text>
+  <text x="54" y="140" class="f" fill="#cbd5e1" font-size="12">V-JEPA 2-AC · DINO-WM · LeWM (48× faster) · Drift-JEPA (+22.2pp)</text>
+
+  <!-- Rollout nodes -->
+  <rect x="54" y="174" width="84" height="58" rx="9" fill="#102c46" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="96" y="198" text-anchor="middle" class="m" fill="#38bdf8" font-size="12" font-weight="700">s_t</text>
+  <text x="96" y="218" text-anchor="middle" class="f" fill="#94a3b8" font-size="10">Obs o_t</text>
+
+  <rect x="180" y="174" width="88" height="58" rx="9" fill="#132949" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="224" y="198" text-anchor="middle" class="m" fill="#a5b4fc" font-size="12" font-weight="700">ŝ_{t+1}</text>
+  <text x="224" y="218" text-anchor="middle" class="f" fill="#94a3b8" font-size="10">g_φ(s_t, a_t)</text>
+
+  <rect x="310" y="174" width="88" height="58" rx="9" fill="#132949" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="354" y="198" text-anchor="middle" class="m" fill="#a5b4fc" font-size="12" font-weight="700">ŝ_{t+H}</text>
+  <text x="354" y="218" text-anchor="middle" class="f" fill="#94a3b8" font-size="10">Horizon H</text>
+
+  <rect x="440" y="174" width="88" height="58" rx="9" fill="#251d14" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="484" y="198" text-anchor="middle" class="m" fill="#fbbf24" font-size="12" font-weight="700">s_goal</text>
+  <text x="484" y="218" text-anchor="middle" class="f" fill="#fde68a" font-size="10">Goal Img</text>
+
+  <path d="M138 203 L178 203" stroke="#38bdf8" stroke-width="2.2" class="flow" marker-end="url(#wm-arr-c)"/>
+  <path d="M268 203 L308 203" stroke="#818cf8" stroke-width="2.2" class="flow" marker-end="url(#wm-arr-v)"/>
+  <path d="M398 203 L438 203" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Action Optimization Loop -->
+  <rect x="88" y="274" width="406" height="62" rx="10" fill="#091829" stroke="#2dd4bf" stroke-width="1.4"/>
+  <text x="291" y="299" text-anchor="middle" class="m" fill="#2dd4bf" font-size="11.5" font-weight="700">CEM / MPPI / WARP Amortized Proposer</text>
+  <text x="291" y="320" text-anchor="middle" class="m" fill="#e2e8f0" font-size="11">a*_{1:H} = argmin  ‖ ŝ_{t+H}(a_{1:H}) − s_goal ‖₁/₂</text>
+  <path d="M354 234 L354 272" stroke="#2dd4bf" stroke-width="1.8" class="flow" marker-end="url(#wm-arr-g)"/>
+  <path d="M224 274 L224 234" stroke="#a78bfa" stroke-width="1.8" class="flow" marker-end="url(#wm-arr-v)"/>
+
+  <!-- Flat warning / Drift-JEPA note -->
+  <rect x="54" y="356" width="474" height="74" rx="10" fill="#1b1b2f" stroke="#f43f5e" stroke-width="1.1"/>
+  <text x="70" y="378" class="m" fill="#fda4af" font-size="10.5" font-weight="700">LONG-HORIZON BOTTLENECK (DEC 2026 EVIDENCE)</text>
+  <text x="70" y="398" class="f" fill="#e2e8f0" font-size="11.5">• Short Hops, Long Plans: Push-T drops 92% (25 steps) → 17% (75 steps)</text>
+  <text x="70" y="416" class="f" fill="#6ee7b7" font-size="11.5">• Fixes: Drift-JEPA recovery (+22.2pp) · INTACT search-free (300× faster)</text>
+
+  <!-- Right Panel: 3-Level H-JEPA -->
+  <rect x="570" y="92" width="516" height="356" rx="14" fill="#0d2331" stroke="#2dd4bf" stroke-width="1.8"/>
+  <text x="590" y="120" class="m" fill="#2dd4bf" font-size="11" font-weight="700">B · H-JEPA MULTI-TIMESCALE HIERARCHY (AMI LABS 2026)</text>
+  <text x="590" y="140" class="f" fill="#cbd5e1" font-size="12">Visual AntMaze: 18.0% → 73.3% · FourRoom Distractors: 40.7% → 96.0%</text>
+
+  <!-- Level 3 -->
+  <rect x="596" y="160" width="464" height="58" rx="10" fill="#27173a" stroke="#c084fc" stroke-width="1.6"/>
+  <text x="614" y="184" class="m" fill="#d8b4fe" font-size="11" font-weight="700">LEVEL 3 · MACRO HORIZON (Δ = 16–32 steps)</text>
+  <text x="614" y="204" class="f" fill="#f1f5f9" font-size="12">Abstract Latent MLP · Plans coarse macro-waypoints toward s_goal^(3)</text>
+
+  <!-- Level 2 -->
+  <rect x="596" y="242" width="464" height="58" rx="10" fill="#142b47" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="614" y="266" class="m" fill="#7dd3fc" font-size="11" font-weight="700">LEVEL 2 · MID HORIZON (Δ = 4–8 steps)</text>
+  <text x="614" y="286" class="f" fill="#f1f5f9" font-size="12">Tracks Level-3 Subgoal g^(2) · Outputs intermediate trajectory targets</text>
+
+  <!-- Level 1 -->
+  <rect x="596" y="324" width="464" height="58" rx="10" fill="#0f3134" stroke="#2dd4bf" stroke-width="1.6"/>
+  <text x="614" y="348" class="m" fill="#5eead4" font-size="11" font-weight="700">LEVEL 1 · PRIMITIVE CONTROL (Δ = 1 step · Pixels → Actions)</text>
+  <text x="614" y="368" class="f" fill="#f1f5f9" font-size="12">ViT-Tiny + Causal Transformer · Executes low-level primitive action a_t</text>
+
+  <!-- Top-Down Subgoal Arrows (right side) & Bottom-Up Encoding Arrows (left side) -->
+  <path d="M980 218 L980 240" stroke="#f59e0b" stroke-width="2.4" class="flow" marker-end="url(#wm-arr-a)"/>
+  <path d="M980 300 L980 322" stroke="#f59e0b" stroke-width="2.4" class="flow" marker-end="url(#wm-arr-a)"/>
+  <text x="990" y="234" class="m" fill="#fbbf24" font-size="9.5" font-weight="700">Subgoal</text>
+  <text x="990" y="316" class="m" fill="#fbbf24" font-size="9.5" font-weight="700">Subgoal</text>
+
+  <path d="M645 324 L645 302" stroke="#34d399" stroke-width="2" class="flow" marker-end="url(#wm-arr-g)"/>
+  <path d="M645 242 L645 220" stroke="#34d399" stroke-width="2" class="flow" marker-end="url(#wm-arr-g)"/>
+  <text x="655" y="316" class="m" fill="#6ee7b7" font-size="9.5">Encode ↑</text>
+  <text x="655" y="234" class="m" fill="#6ee7b7" font-size="9.5">Encode ↑</text>
+
+  <!-- WARP-JEPA badge -->
+  <rect x="596" y="396" width="464" height="34" rx="8" fill="#10362f" stroke="#34d399" stroke-width="1.2"/>
+  <text x="828" y="418" text-anchor="middle" class="m" fill="#a7f3d0" font-size="11" font-weight="700">
+    + WARP-JEPA (Nov 2026): 9.6–18.8× Faster Frozen H-JEPA Inference &amp; +33.3pp Success
+  </text>
+</svg>

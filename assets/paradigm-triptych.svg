@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="Three Self-Supervised Learning Paradigms: JEA vs Generative vs JEPA">
+  <style>
+  .f { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes flowDash { to { stroke-dashoffset: -36; } }
+  @keyframes flowDashRev { to { stroke-dashoffset: 36; } }
+  @keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+  @keyframes softFloat { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+  .flow { stroke-dasharray: 7 5; animation: flowDash 1.6s linear infinite; }
+  .flow-slow { stroke-dasharray: 6 6; animation: flowDash 2.6s linear infinite; }
+  .flow-rev { stroke-dasharray: 5 5; animation: flowDashRev 2.2s linear infinite; }
+  .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="pt-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091322"/>
+      <stop offset="55%" stop-color="#0d1c30"/>
+      <stop offset="100%" stop-color="#0a1626"/>
+    </linearGradient>
+    <linearGradient id="pt-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="pt-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="pt-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="pt-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18304d" stroke-width="0.6" opacity="0.42"/>
+    </pattern>
+    <marker id="pt-arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="pt-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="pt-arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="pt-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="430" rx="18" fill="url(#pt-bg)"/>
+  <rect width="1120" height="430" rx="18" fill="url(#pt-grid)"/>
+  <rect x="1" y="1" width="1118" height="428" rx="17" fill="none" stroke="#1e3a5a" stroke-width="1.5"/>
+
+  <text x="32" y="38" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">FIG 02 · THREE PARADIGMS OF SELF-SUPERVISED LEARNING</text>
+  <text x="32" y="66" class="f" fill="#f8fafc" font-size="22" font-weight="800">Why JEPA Bridges Augmentation-Invariance and Pixel Reconstruction</text>
+
+  
+    <g transform="translate(32, 90)">
+      <rect width="348" height="310" rx="14" fill="#0f1f33" stroke="#60a5fa" stroke-width="1.3"/>
+      <text x="20" y="28" class="m" fill="#60a5fa" font-size="10.5" font-weight="700">PARADIGM A · INVARIANCE (JEA)</text>
+      <text x="20" y="54" class="f" fill="#f8fafc" font-size="17" font-weight="800">Joint-Embedding Architecture</text>
+      <text x="20" y="74" class="f" fill="#94a3b8" font-size="11">Siamese · SimCLR · BYOL · DINO · VICReg</text>
+
+      <!-- Mini Flow Box -->
+      <rect x="16" y="90" width="316" height="106" rx="10" fill="#091524" stroke="#1e3754" stroke-width="1"/>
+      <text x="28" y="116" class="m" fill="#e2e8f0" font-size="10.8">View 1 (Aug) → Encoder → s₁</text>
+      <line x1="28" y1="130" x2="316" y2="130" stroke="#60a5fa" stroke-width="1.5" class="flow"/>
+      <text x="28" y="152" class="m" fill="#cbd5e1" font-size="10.8">View 2 (Aug) → Encoder → s₂</text>
+      <rect x="26" y="164" width="296" height="24" rx="6" fill="#10253b" stroke="#60a5fa" stroke-width="0.9"/>
+      <text x="174" y="180" text-anchor="middle" class="m" fill="#60a5fa" font-size="10.5" font-weight="700">Minimize D(s₁, s₂)  +  Repulsion / EMA</text>
+
+      <!-- Tradeoffs -->
+      <text x="20" y="226" class="f" fill="#6ee7b7" font-size="11.5" font-weight="600">+ Strong semantic linear probing</text>
+      <text x="20" y="252" class="f" fill="#fca5a5" font-size="11.2">− Relies on hand-crafted augmentations;</text>
+      <text x="20" y="269" class="f" fill="#fca5a5" font-size="11.2">  blind to aug-erased spatial/color cues</text>
+      
+    </g>
+  
+    <g transform="translate(386, 90)">
+      <rect width="348" height="310" rx="14" fill="#0f1f33" stroke="#f59e0b" stroke-width="1.3"/>
+      <text x="20" y="28" class="m" fill="#f59e0b" font-size="10.5" font-weight="700">PARADIGM B · RECONSTRUCTION</text>
+      <text x="20" y="54" class="f" fill="#f8fafc" font-size="17" font-weight="800">Generative Architecture</text>
+      <text x="20" y="74" class="f" fill="#94a3b8" font-size="11">MAE · VideoMAE · BERT · Autoregressive LLM</text>
+
+      <!-- Mini Flow Box -->
+      <rect x="16" y="90" width="316" height="106" rx="10" fill="#091524" stroke="#1e3754" stroke-width="1"/>
+      <text x="28" y="116" class="m" fill="#e2e8f0" font-size="10.8">Masked Input x → Encoder → Latent</text>
+      <line x1="28" y1="130" x2="316" y2="130" stroke="#f59e0b" stroke-width="1.5" class="flow"/>
+      <text x="28" y="152" class="m" fill="#cbd5e1" font-size="10.8">Latent + z → Heavy Decoder → ŷ (pixels)</text>
+      <rect x="26" y="164" width="296" height="24" rx="6" fill="#10253b" stroke="#f59e0b" stroke-width="0.9"/>
+      <text x="174" y="180" text-anchor="middle" class="m" fill="#f59e0b" font-size="10.5" font-weight="700">Minimize ‖ ŷ − y ‖ in Pixel / Token Space</text>
+
+      <!-- Tradeoffs -->
+      <text x="20" y="226" class="f" fill="#6ee7b7" font-size="11.5" font-weight="600">+ Naturally collapse-free; no augmentations</text>
+      <text x="20" y="252" class="f" fill="#fca5a5" font-size="11.2">− Wastes capacity modeling unpredictable</text>
+      <text x="20" y="269" class="f" fill="#fca5a5" font-size="11.2">  textures, sensor noise &amp; surface phrasing</text>
+      
+    </g>
+  
+    <g transform="translate(740, 90)">
+      <rect width="348" height="310" rx="14" fill="#0d2636" stroke="#2dd4bf" stroke-width="2.2"/>
+      <text x="20" y="28" class="m" fill="#2dd4bf" font-size="10.5" font-weight="700">PARADIGM C · LATENT PREDICTION</text>
+      <text x="20" y="54" class="f" fill="#f8fafc" font-size="17" font-weight="800">JEPA (Joint Embedding Predictive)</text>
+      <text x="20" y="74" class="f" fill="#94a3b8" font-size="11">I-JEPA · V-JEPA 2 · LeJEPA · VL-JEPA · LeWM</text>
+
+      <!-- Mini Flow Box -->
+      <rect x="16" y="90" width="316" height="106" rx="10" fill="#091524" stroke="#1e3754" stroke-width="1"/>
+      <text x="28" y="116" class="m" fill="#e2e8f0" font-size="10.8">Context x → f_θ → s_x → Predictor(s_x, z) → ŝ_y</text>
+      <line x1="28" y1="130" x2="316" y2="130" stroke="#2dd4bf" stroke-width="1.5" class="flow"/>
+      <text x="28" y="152" class="m" fill="#cbd5e1" font-size="10.8">Target y → f̄_θ̄ (EMA / SIGReg) → s_y</text>
+      <rect x="26" y="164" width="296" height="24" rx="6" fill="#10253b" stroke="#2dd4bf" stroke-width="0.9"/>
+      <text x="174" y="180" text-anchor="middle" class="m" fill="#2dd4bf" font-size="10.5" font-weight="700">Minimize D(ŝ_y, s_y) + λ · R_collapse</text>
+
+      <!-- Tradeoffs -->
+      <text x="20" y="226" class="f" fill="#6ee7b7" font-size="11.5" font-weight="600">+ Augmentation-free, discards noise, native MPC</text>
+      <text x="20" y="252" class="f" fill="#fca5a5" font-size="11.2">− Must prevent collapse; needs lightweight</text>
+      <text x="20" y="269" class="f" fill="#fca5a5" font-size="11.2">  decoder only when pixels/text are required</text>
+      <rect x="20" y="282" width="308" height="20" rx="5" fill="#134e4a"/><text x="174" y="296" text-anchor="middle" class="m" fill="#5eead4" font-size="10" font-weight="700">★ BEST FOR WORLD MODELS &amp; NOISY MODALITIES</text>
+    </g>
+  
+</svg>

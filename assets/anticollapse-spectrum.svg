@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 430" width="1120" height="430" role="img" aria-label="JEPA Anti-Collapse Mechanism Spectrum from Heuristic EMA to Provable SIGReg">
+  <style>
+  .f { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes flowDash { to { stroke-dashoffset: -36; } }
+  @keyframes flowDashRev { to { stroke-dashoffset: 36; } }
+  @keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+  @keyframes softFloat { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+  .flow { stroke-dasharray: 7 5; animation: flowDash 1.6s linear infinite; }
+  .flow-slow { stroke-dasharray: 6 6; animation: flowDash 2.6s linear infinite; }
+  .flow-rev { stroke-dasharray: 5 5; animation: flowDashRev 2.2s linear infinite; }
+  .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="ac-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091322"/>
+      <stop offset="55%" stop-color="#0d1c30"/>
+      <stop offset="100%" stop-color="#0a1626"/>
+    </linearGradient>
+    <linearGradient id="ac-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="ac-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="ac-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="ac-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18304d" stroke-width="0.6" opacity="0.42"/>
+    </pattern>
+    <marker id="ac-arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="ac-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="ac-arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="ac-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="430" rx="18" fill="url(#ac-bg)"/>
+  <rect width="1120" height="430" rx="18" fill="url(#ac-grid)"/>
+  <rect x="1" y="1" width="1118" height="428" rx="17" fill="none" stroke="#1e3a5a" stroke-width="1.5"/>
+
+  <text x="32" y="38" class="m" fill="#34d399" font-size="11.5" font-weight="700" letter-spacing="2">FIG 04 · ANTI-COLLAPSE SPECTRUM (HEURISTICS → PROVABLE OBJECTIVES)</text>
+  <text x="32" y="66" class="f" fill="#f8fafc" font-size="22" font-weight="800">How JEPA Defeats Complete, Dimensional &amp; Temporal Representation Collapse</text>
+
+  <!-- Evolution Spine Arrow -->
+  <line x1="60" y1="106" x2="1060" y2="106" stroke="url(#ac-cyan)" stroke-width="2.6" class="flow" marker-end="url(#ac-arr-g)"/>
+  <text x="560" y="98" text-anchor="middle" class="m" fill="#94a3b8" font-size="10.5">EMPIRICAL ASYMMETRY  ────────▶  EXPLICIT REGULARIZATION  ────────▶  PROVABLE IDENTIFIABILITY (NeurIPS 2026)</text>
+
+  
+    <g transform="translate(32, 126)">
+      <rect width="194" height="224" rx="12" fill="#0f2035" stroke="#38bdf8" stroke-width="1.3"/>
+      <text x="14" y="26" class="m" fill="#38bdf8" font-size="11" font-weight="700">01 · 2020–2026</text>
+      <text x="14" y="50" class="f" fill="#f8fafc" font-size="15.5" font-weight="800">EMA + Stop-Grad</text>
+      <text x="14" y="70" class="f" fill="#94a3b8" font-size="10.3">BYOL → I-JEPA → V-JEPA 2.1</text>
+      <rect x="12" y="84" width="170" height="36" rx="7" fill="#091524" stroke="#1e3a5a"/>
+      <text x="97" y="106" text-anchor="middle" class="m" fill="#38bdf8" font-size="9.5" font-weight="700">θ̄ ← mθ̄ + (1-m)θ,  sg(f̄)</text>
+      <text x="14" y="146" class="f" fill="#6ee7b7" font-size="11" font-weight="600">+ Scales to 2B+ ViT-G</text>
+      <text x="14" y="170" class="f" fill="#fca5a5" font-size="10.8">− Heuristic; momentum-sensitive</text>
+      
+    </g>
+  
+    <g transform="translate(248, 126)">
+      <rect width="194" height="224" rx="12" fill="#0f2035" stroke="#a78bfa" stroke-width="1.3"/>
+      <text x="14" y="26" class="m" fill="#a78bfa" font-size="11" font-weight="700">02 · 2021–2026</text>
+      <text x="14" y="50" class="f" fill="#f8fafc" font-size="15.5" font-weight="800">Variance-Covar</text>
+      <text x="14" y="70" class="f" fill="#94a3b8" font-size="10.3">VICReg · MC-JEPA · PLDM · C-JEPA</text>
+      <rect x="12" y="84" width="170" height="36" rx="7" fill="#091524" stroke="#1e3a5a"/>
+      <text x="97" y="106" text-anchor="middle" class="m" fill="#a78bfa" font-size="9.5" font-weight="700">Var(Z)≥γ + Cov(Z)→0</text>
+      <text x="14" y="146" class="f" fill="#6ee7b7" font-size="11" font-weight="600">+ Explicit, no EMA needed</text>
+      <text x="14" y="170" class="f" fill="#fca5a5" font-size="10.8">− 3–6 loss hyperparams to tune</text>
+      
+    </g>
+  
+    <g transform="translate(464, 126)">
+      <rect width="194" height="224" rx="12" fill="#0f2035" stroke="#fbbf24" stroke-width="1.3"/>
+      <text x="14" y="26" class="m" fill="#fbbf24" font-size="11" font-weight="700">03 · 2024–2026</text>
+      <text x="14" y="50" class="f" fill="#f8fafc" font-size="15.5" font-weight="800">Frozen Teacher</text>
+      <text x="14" y="70" class="f" fill="#94a3b8" font-size="10.3">DINO-WM · V-JEPA 2-AC · SALT</text>
+      <rect x="12" y="84" width="170" height="36" rx="7" fill="#091524" stroke="#1e3a5a"/>
+      <text x="97" y="106" text-anchor="middle" class="m" fill="#fbbf24" font-size="9.5" font-weight="700">∇_θ̄ f̄ = 0 (pretrained)</text>
+      <text x="14" y="146" class="f" fill="#6ee7b7" font-size="11" font-weight="600">+ Zero collapse risk; fast</text>
+      <text x="14" y="170" class="f" fill="#fca5a5" font-size="10.8">− Not end-to-end task-adapted</text>
+      
+    </g>
+  
+    <g transform="translate(680, 126)">
+      <rect width="194" height="224" rx="12" fill="#0f2035" stroke="#f472b6" stroke-width="1.3"/>
+      <text x="14" y="26" class="m" fill="#f472b6" font-size="11" font-weight="700">04 · 2024–2026</text>
+      <text x="14" y="50" class="f" fill="#f8fafc" font-size="15.5" font-weight="800">Contrastive InfoNCE</text>
+      <text x="14" y="70" class="f" fill="#94a3b8" font-size="10.3">VL-JEPA · M3-JEPA</text>
+      <rect x="12" y="84" width="170" height="36" rx="7" fill="#091524" stroke="#1e3a5a"/>
+      <text x="97" y="106" text-anchor="middle" class="m" fill="#f472b6" font-size="9.5" font-weight="700">−log exp(s⁺/τ) / Σ exp(s⁻/τ)</text>
+      <text x="14" y="146" class="f" fill="#6ee7b7" font-size="11" font-weight="600">+ Ideal for cross-modal Y-enc</text>
+      <text x="14" y="170" class="f" fill="#fca5a5" font-size="10.8">− Needs batch negatives</text>
+      
+    </g>
+  
+    <g transform="translate(896, 126)">
+      <rect width="194" height="224" rx="12" fill="#0c2927" stroke="#34d399" stroke-width="2.2"/>
+      <text x="14" y="26" class="m" fill="#34d399" font-size="11" font-weight="700">05 · 2025–2026 ★</text>
+      <text x="14" y="50" class="f" fill="#f8fafc" font-size="15.5" font-weight="800">SIGReg &amp; Kernel</text>
+      <text x="14" y="70" class="f" fill="#94a3b8" font-size="10.3">LeJEPA · LeWM · KerJEPA · SADL</text>
+      <rect x="12" y="84" width="170" height="36" rx="7" fill="#091524" stroke="#1e3a5a"/>
+      <text x="97" y="106" text-anchor="middle" class="m" fill="#34d399" font-size="9.5" font-weight="700">L_pred + λ·EP_1D(Z·u, N(0,1))</text>
+      <text x="14" y="146" class="f" fill="#6ee7b7" font-size="11" font-weight="600">+ 1 hyperparam, O(N), provable!</text>
+      <text x="14" y="170" class="f" fill="#fca5a5" font-size="10.8">− Fixed prior may misfit sparse worlds</text>
+      <rect x="12" y="190" width="170" height="22" rx="6" fill="#065f46"/><text x="97" y="205" text-anchor="middle" class="m" fill="#a7f3d0" font-size="9.5" font-weight="700">LOSS CORRELATES W/ PROBE</text>
+    </g>
+  
+
+  <!-- Diagnostic Footer -->
+  <rect x="32" y="366" width="1056" height="44" rx="10" fill="#0d2136" stroke="#1e4060"/>
+  <text x="560" y="393" text-anchor="middle" class="m" fill="#e2e8f0" font-size="11.5">
+    DIAGNOSTIC TRIAD:   ① Per-Dim Std σ_k &gt; 0   ·   ② Effective Rank exp(−Σ p_i log p_i)   ·   ③ Label-Free LiDAR   ·   ⚠ Check Encoder Pre-Projector (SADL)
+  </text>
+</svg>

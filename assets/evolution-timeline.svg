@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" role="img" aria-label="JEPA Evolution Swimlanes from 2022 to 2026">
+  <style>
+  .f { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes flowDash { to { stroke-dashoffset: -36; } }
+  @keyframes flowDashRev { to { stroke-dashoffset: 36; } }
+  @keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+  @keyframes softFloat { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+  .flow { stroke-dasharray: 7 5; animation: flowDash 1.6s linear infinite; }
+  .flow-slow { stroke-dasharray: 6 6; animation: flowDash 2.6s linear infinite; }
+  .flow-rev { stroke-dasharray: 5 5; animation: flowDashRev 2.2s linear infinite; }
+  .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="et-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091322"/>
+      <stop offset="55%" stop-color="#0d1c30"/>
+      <stop offset="100%" stop-color="#0a1626"/>
+    </linearGradient>
+    <linearGradient id="et-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="et-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="et-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="et-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18304d" stroke-width="0.6" opacity="0.42"/>
+    </pattern>
+    <marker id="et-arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="et-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="et-arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="et-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="560" rx="18" fill="url(#et-bg)"/>
+  <rect width="1180" height="560" rx="18" fill="url(#et-grid)"/>
+  <rect x="1" y="1" width="1178" height="558" rx="17" fill="none" stroke="#1e3a5a" stroke-width="1.5"/>
+
+  <text x="34" y="38" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">FIG 03 · TRUE-SCALE JEPA EVOLUTION SWIMLANES (2022-06 → 2026-12-16)</text>
+  <text x="34" y="66" class="f" fill="#f8fafc" font-size="22" font-weight="800">From Position Paper to Provable Objectives, 8B World Models &amp; $1.03B AMI Labs</text>
+
+  <!-- Vertical year grid lines -->
+  <line x1="195" y1="96" x2="195" y2="522" stroke="#1e3a5a" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="201" y="94" class="m" fill="#64748b" font-size="11" font-weight="700">2022</text><line x1="328.9" y1="96" x2="328.9" y2="522" stroke="#1e3a5a" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="334.9" y="94" class="m" fill="#64748b" font-size="11" font-weight="700">2023</text><line x1="528.4" y1="96" x2="528.4" y2="522" stroke="#1e3a5a" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="534.4" y="94" class="m" fill="#64748b" font-size="11" font-weight="700">2024</text><line x1="728.4" y1="96" x2="728.4" y2="522" stroke="#1e3a5a" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="734.4" y="94" class="m" fill="#64748b" font-size="11" font-weight="700">2025</text><line x1="927.9" y1="96" x2="927.9" y2="522" stroke="#1e3a5a" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="933.9" y="94" class="m" fill="#64748b" font-size="11" font-weight="700">2026</text>
+
+  <!-- Current snapshot line -->
+  <line x1="1118.6" y1="90" x2="1118.6" y2="525" stroke="#2dd4bf" stroke-width="1.6" stroke-dasharray="4 3" class="pulse"/>
+  <text x="1112.6" y="94" text-anchor="end" class="m" fill="#2dd4bf" font-size="10.5" font-weight="700">2026-12-16</text>
+
+  <!-- Lanes -->
+  
+      <rect x="24" y="111" width="154" height="68" rx="10" fill="#0d2035" stroke="#a78bfa" stroke-width="1.2"/>
+      <text x="36" y="139" class="f" fill="#f8fafc" font-size="13.5" font-weight="800">Vision &amp; Theory</text>
+      <text x="36" y="159" class="f" fill="#94a3b8" font-size="10.2">EBM · SIGReg · Identifiability</text>
+      <line x1="195" y1="145" x2="1135" y2="145" stroke="#19324e" stroke-width="2"/>
+      <line x1="226.2" y1="145" x2="1102.2" y2="145" stroke="#a78bfa" stroke-width="2.4" class="flow-slow" opacity="0.85"/>
+      
+          <circle cx="226.2" cy="145" r="6.5" fill="#a78bfa" stroke="#a78bfa" stroke-width="2.2"/>
+          <circle cx="226.2" cy="145" r="11" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="226.2" y="123" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">AMI Position</text>
+        
+          <circle cx="413.6" cy="145" r="4.8" fill="#0c1c2e" stroke="#a78bfa" stroke-width="2.2"/>
+          
+          <text x="413.6" y="169" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">EBM Tutorial</text>
+        
+          <circle cx="628.9" cy="145" r="4.8" fill="#0c1c2e" stroke="#a78bfa" stroke-width="2.2"/>
+          
+          <text x="628.9" y="125" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">Implicit Bias</text>
+        
+          <circle cx="900" cy="145" r="6.5" fill="#a78bfa" stroke="#a78bfa" stroke-width="2.2"/>
+          <circle cx="900" cy="145" r="11" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="900" y="123" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">LeJEPA / SIGReg</text>
+        
+          <circle cx="1006.6" cy="145" r="4.8" fill="#0c1c2e" stroke="#a78bfa" stroke-width="2.2"/>
+          
+          <text x="1006.6" y="169" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">Identifiability</text>
+        
+          <circle cx="1092.4" cy="145" r="4.8" fill="#0c1c2e" stroke="#a78bfa" stroke-width="2.2"/>
+          
+          <text x="1092.4" y="125" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">Platonic</text>
+        
+          <circle cx="1102.2" cy="145" r="4.8" fill="#0c1c2e" stroke="#a78bfa" stroke-width="2.2"/>
+          
+          <text x="1102.2" y="169" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">SADL</text>
+        
+    
+      <rect x="24" y="196" width="154" height="68" rx="10" fill="#0d2035" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="36" y="224" class="f" fill="#f8fafc" font-size="13.5" font-weight="800">Image &amp; Video</text>
+      <text x="36" y="244" class="f" fill="#94a3b8" font-size="10.2">I-JEPA · V-JEPA 1/2/2.1</text>
+      <line x1="195" y1="230" x2="1135" y2="230" stroke="#19324e" stroke-width="2"/>
+      <line x1="338.7" y1="230" x2="1111.5" y2="230" stroke="#38bdf8" stroke-width="2.4" class="flow-slow" opacity="0.85"/>
+      
+          <circle cx="338.7" cy="230" r="6.5" fill="#38bdf8" stroke="#38bdf8" stroke-width="2.2"/>
+          <circle cx="338.7" cy="230" r="11" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="338.7" y="210" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">I-JEPA</text>
+        
+          <circle cx="440.4" cy="230" r="4.8" fill="#0c1c2e" stroke="#38bdf8" stroke-width="2.2"/>
+          
+          <text x="440.4" y="254" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">MC-JEPA</text>
+        
+          <circle cx="553" cy="230" r="6.5" fill="#38bdf8" stroke="#38bdf8" stroke-width="2.2"/>
+          <circle cx="553" cy="230" r="11" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="553" y="210" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">V-JEPA</text>
+        
+          <circle cx="561.2" cy="230" r="4.8" fill="#0c1c2e" stroke="#38bdf8" stroke-width="2.2"/>
+          
+          <text x="561.2" y="254" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">IWM</text>
+        
+          <circle cx="754.1" cy="230" r="4.8" fill="#0c1c2e" stroke="#38bdf8" stroke-width="2.2"/>
+          
+          <text x="754.1" y="210" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">IntPhys 98%</text>
+        
+          <circle cx="816.4" cy="230" r="6.5" fill="#38bdf8" stroke="#38bdf8" stroke-width="2.2"/>
+          <circle cx="816.4" cy="230" r="11" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="816.4" y="254" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">V-JEPA 2 (1B)</text>
+        
+          <circle cx="967.8" cy="230" r="6.5" fill="#38bdf8" stroke="#38bdf8" stroke-width="2.2"/>
+          <circle cx="967.8" cy="230" r="11" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="967.8" y="210" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">V-JEPA 2.1 (2B)</text>
+        
+          <circle cx="1111.5" cy="230" r="4.8" fill="#0c1c2e" stroke="#38bdf8" stroke-width="2.2"/>
+          
+          <text x="1111.5" y="254" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">LeVJEPA Laws</text>
+        
+    
+      <rect x="24" y="281" width="154" height="68" rx="10" fill="#0d2035" stroke="#2dd4bf" stroke-width="1.2"/>
+      <text x="36" y="309" class="f" fill="#f8fafc" font-size="13.5" font-weight="800">World Models</text>
+      <text x="36" y="329" class="f" fill="#94a3b8" font-size="10.2">MPC · End-to-End · H-JEPA</text>
+      <line x1="195" y1="315" x2="1135" y2="315" stroke="#19324e" stroke-width="2"/>
+      <line x1="698.3" y1="315" x2="1117.5" y2="315" stroke="#2dd4bf" stroke-width="2.4" class="flow-slow" opacity="0.85"/>
+      
+          <circle cx="698.3" cy="315" r="4.8" fill="#0c1c2e" stroke="#2dd4bf" stroke-width="2.2"/>
+          
+          <text x="698.3" y="295" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">DINO-WM</text>
+        
+          <circle cx="755.7" cy="315" r="4.8" fill="#0c1c2e" stroke="#2dd4bf" stroke-width="2.2"/>
+          
+          <text x="755.7" y="339" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">PLDM</text>
+        
+          <circle cx="816.4" cy="315" r="6.5" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2.2"/>
+          <circle cx="816.4" cy="315" r="11" fill="none" stroke="#2dd4bf" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="816.4" y="295" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">V-JEPA 2-AC</text>
+        
+          <circle cx="926.8" cy="315" r="4.8" fill="#0c1c2e" stroke="#2dd4bf" stroke-width="2.2"/>
+          
+          <text x="926.8" y="339" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">JEPA-WMs</text>
+        
+          <circle cx="966.7" cy="315" r="6.5" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2.2"/>
+          <circle cx="966.7" cy="315" r="11" fill="none" stroke="#2dd4bf" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="966.7" y="295" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">LeWM (15M)</text>
+        
+          <circle cx="1079.3" cy="315" r="6.5" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2.2"/>
+          <circle cx="1079.3" cy="315" r="11" fill="none" stroke="#2dd4bf" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="1079.3" y="293" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">H-JEPA</text>
+        
+          <circle cx="1080.3" cy="315" r="4.8" fill="#0c1c2e" stroke="#2dd4bf" stroke-width="2.2"/>
+          
+          <text x="1080.3" y="339" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">RoboJEPA 8B</text>
+        
+          <circle cx="1117.5" cy="315" r="4.8" fill="#0c1c2e" stroke="#2dd4bf" stroke-width="2.2"/>
+          
+          <text x="1117.5" y="295" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">Drift-JEPA</text>
+        
+    
+      <rect x="24" y="366" width="154" height="68" rx="10" fill="#0d2035" stroke="#f472b6" stroke-width="1.2"/>
+      <text x="36" y="394" class="f" fill="#f8fafc" font-size="13.5" font-weight="800">Language &amp; VLM</text>
+      <text x="36" y="414" class="f" fill="#94a3b8" font-size="10.2">LLM · VLM · Latent CoT</text>
+      <line x1="195" y1="400" x2="1135" y2="400" stroke="#19324e" stroke-width="2"/>
+      <line x1="666.1" y1="400" x2="1109.9" y2="400" stroke="#f472b6" stroke-width="2.4" class="flow-slow" opacity="0.85"/>
+      
+          <circle cx="666.1" cy="400" r="4.8" fill="#0c1c2e" stroke="#f472b6" stroke-width="2.2"/>
+          
+          <text x="666.1" y="380" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">M3-JEPA</text>
+        
+          <circle cx="866.7" cy="400" r="6.5" fill="#f472b6" stroke="#f472b6" stroke-width="2.2"/>
+          <circle cx="866.7" cy="400" r="11" fill="none" stroke="#f472b6" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="866.7" y="380" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">LLM-JEPA</text>
+        
+          <circle cx="916.4" cy="400" r="6.5" fill="#f472b6" stroke="#f472b6" stroke-width="2.2"/>
+          <circle cx="916.4" cy="400" r="11" fill="none" stroke="#f472b6" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="916.4" y="424" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">VL-JEPA</text>
+        
+          <circle cx="922.4" cy="400" r="4.8" fill="#0c1c2e" stroke="#f472b6" stroke-width="2.2"/>
+          
+          <text x="922.4" y="380" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">JEPA-Reasoner</text>
+        
+          <circle cx="1006" cy="400" r="4.8" fill="#0c1c2e" stroke="#f472b6" stroke-width="2.2"/>
+          
+          <text x="1006" y="424" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">DLLM-JEPA</text>
+        
+          <circle cx="1109.9" cy="400" r="6.5" fill="#f472b6" stroke="#f472b6" stroke-width="2.2"/>
+          <circle cx="1109.9" cy="400" r="11" fill="none" stroke="#f472b6" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="1109.9" y="380" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">StepJEPA</text>
+        
+    
+      <rect x="24" y="451" width="154" height="68" rx="10" fill="#0d2035" stroke="#fbbf24" stroke-width="1.2"/>
+      <text x="36" y="479" class="f" fill="#f8fafc" font-size="13.5" font-weight="800">Science &amp; Industry</text>
+      <text x="36" y="499" class="f" fill="#94a3b8" font-size="10.2">Bio · Audio · EO · AMI Labs</text>
+      <line x1="195" y1="485" x2="1135" y2="485" stroke="#19324e" stroke-width="2"/>
+      <line x1="475.9" y1="485" x2="1022.4" y2="485" stroke="#fbbf24" stroke-width="2.4" class="flow-slow" opacity="0.85"/>
+      
+          <circle cx="475.9" cy="485" r="4.8" fill="#0c1c2e" stroke="#fbbf24" stroke-width="2.2"/>
+          
+          <text x="475.9" y="465" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">Graph/A-JEPA</text>
+        
+          <circle cx="591.2" cy="485" r="4.8" fill="#0c1c2e" stroke="#fbbf24" stroke-width="2.2"/>
+          
+          <text x="591.2" y="509" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">Point-JEPA</text>
+        
+          <circle cx="676.5" cy="485" r="4.8" fill="#0c1c2e" stroke="#fbbf24" stroke-width="2.2"/>
+          
+          <text x="676.5" y="465" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">Brain-JEPA</text>
+        
+          <circle cx="720.7" cy="485" r="4.8" fill="#0c1c2e" stroke="#fbbf24" stroke-width="2.2"/>
+          
+          <text x="720.7" y="509" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">AnySat</text>
+        
+          <circle cx="918.6" cy="485" r="6.5" fill="#fbbf24" stroke="#fbbf24" stroke-width="2.2"/>
+          <circle cx="918.6" cy="485" r="11" fill="none" stroke="#fbbf24" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="918.6" y="465" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">AMI Labs Founded</text>
+        
+          <circle cx="945.4" cy="485" r="4.8" fill="#0c1c2e" stroke="#fbbf24" stroke-width="2.2"/>
+          
+          <text x="945.4" y="509" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">EchoJEPA 18M</text>
+        
+          <circle cx="964.5" cy="485" r="6.5" fill="#fbbf24" stroke="#fbbf24" stroke-width="2.2"/>
+          <circle cx="964.5" cy="485" r="11" fill="none" stroke="#fbbf24" stroke-width="1" opacity="0.4" class="pulse"/>
+          <text x="964.5" y="465" text-anchor="middle" class="f" fill="#f8fafc" font-size="11.2" font-weight="700">AMI $1.03B Seed</text>
+        
+          <circle cx="1022.4" cy="485" r="4.8" fill="#0c1c2e" stroke="#fbbf24" stroke-width="2.2"/>
+          
+          <text x="1022.4" y="509" text-anchor="middle" class="f" fill="#cbd5e1" font-size="10.5" font-weight="500">MJEPA</text>
+        
+    
+
+  <text x="34" y="544" class="m" fill="#64748b" font-size="10.5">Filled glowing nodes = Landmark milestones (★5 / Industry inflection) · Replay all 60 events interactively in the Web Observatory</text>
+</svg>

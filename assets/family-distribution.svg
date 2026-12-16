@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" role="img" aria-label="JEPA Horizon Dataset Atlas: 15 Families, Publication Growth, and Top Open-Source Repos">
+  <style>
+  .f { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes flowDash { to { stroke-dashoffset: -36; } }
+  @keyframes flowDashRev { to { stroke-dashoffset: 36; } }
+  @keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+  @keyframes softFloat { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+  .flow { stroke-dasharray: 7 5; animation: flowDash 1.6s linear infinite; }
+  .flow-slow { stroke-dasharray: 6 6; animation: flowDash 2.6s linear infinite; }
+  .flow-rev { stroke-dasharray: 5 5; animation: flowDashRev 2.2s linear infinite; }
+  .pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="fd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091322"/>
+      <stop offset="55%" stop-color="#0d1c30"/>
+      <stop offset="100%" stop-color="#0a1626"/>
+    </linearGradient>
+    <linearGradient id="fd-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="fd-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="fd-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="fd-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18304d" stroke-width="0.6" opacity="0.42"/>
+    </pattern>
+    <marker id="fd-arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="fd-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="fd-arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="fd-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="560" rx="18" fill="url(#fd-bg)"/>
+  <rect width="1180" height="560" rx="18" fill="url(#fd-grid)"/>
+  <rect x="1" y="1" width="1178" height="558" rx="17" fill="none" stroke="#1e3a5a" stroke-width="1.5"/>
+
+  <text x="34" y="38" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">FIG 06 · SSOT EVIDENCE ATLAS (150 CURATED PAPERS · 66 REPOS · AS OF 2026-12-16)</text>
+  <text x="34" y="66" class="f" fill="#f8fafc" font-size="22" font-weight="800">15 Methodology Families, Rapid 2025–2026 Expansion &amp; Open-Source Traction</text>
+
+  <!-- Left: 15 Families horizontal bars -->
+  <rect x="34" y="88" width="600" height="444" rx="14" fill="#0d1e33" stroke="#1e3b5a"/>
+  <text x="54" y="114" class="m" fill="#2dd4bf" font-size="11" font-weight="700">METHODOLOGY FAMILIES (F0–F14)</text>
+  
+      <text x="54" y="145" class="m" fill="#64748b" font-size="10.5" font-weight="700">F0</text>
+      <text x="86" y="145" class="f" fill="#cbd5e1" font-size="11.2">Foundations &amp; Precursors</text>
+      <rect x="292" y="134" width="174" height="14" rx="4" fill="#64748b" opacity="0.9"/>
+      <text x="472" y="145" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">18</text>
+    
+      <text x="54" y="170.5" class="m" fill="#a78bfa" font-size="10.5" font-weight="700">F1</text>
+      <text x="86" y="170.5" class="f" fill="#cbd5e1" font-size="11.2">Theory, Analysis &amp; Object…</text>
+      <rect x="292" y="159.5" width="222" height="14" rx="4" fill="#a78bfa" opacity="0.9"/>
+      <text x="520" y="170.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">23</text>
+    
+      <text x="54" y="196" class="m" fill="#38bdf8" font-size="10.5" font-weight="700">F2</text>
+      <text x="86" y="196" class="f" fill="#cbd5e1" font-size="11.2">Image JEPA</text>
+      <rect x="292" y="185" width="87" height="14" rx="4" fill="#38bdf8" opacity="0.9"/>
+      <text x="385" y="196" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">9</text>
+    
+      <text x="54" y="221.5" class="m" fill="#0ea5e9" font-size="10.5" font-weight="700">F3</text>
+      <text x="86" y="221.5" class="f" fill="#cbd5e1" font-size="11.2">Video JEPA</text>
+      <rect x="292" y="210.5" width="116" height="14" rx="4" fill="#0ea5e9" opacity="0.9"/>
+      <text x="414" y="221.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">12</text>
+    
+      <text x="54" y="247" class="m" fill="#2dd4bf" font-size="10.5" font-weight="700">F4</text>
+      <text x="86" y="247" class="f" fill="#cbd5e1" font-size="11.2">World Models, Planning &amp; …</text>
+      <rect x="292" y="236" width="280" height="14" rx="4" fill="#2dd4bf" opacity="0.9"/>
+      <text x="578" y="247" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">29</text>
+    
+      <text x="54" y="272.5" class="m" fill="#f472b6" font-size="10.5" font-weight="700">F5</text>
+      <text x="86" y="272.5" class="f" fill="#cbd5e1" font-size="11.2">Language &amp; Multimodal</text>
+      <rect x="292" y="261.5" width="87" height="14" rx="4" fill="#f472b6" opacity="0.9"/>
+      <text x="385" y="272.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">9</text>
+    
+      <text x="54" y="298" class="m" fill="#fb923c" font-size="10.5" font-weight="700">F6</text>
+      <text x="86" y="298" class="f" fill="#cbd5e1" font-size="11.2">Audio &amp; Speech</text>
+      <rect x="292" y="287" width="77" height="14" rx="4" fill="#fb923c" opacity="0.9"/>
+      <text x="375" y="298" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">8</text>
+    
+      <text x="54" y="323.5" class="m" fill="#34d399" font-size="10.5" font-weight="700">F7</text>
+      <text x="86" y="323.5" class="f" fill="#cbd5e1" font-size="11.2">3D &amp; Point Clouds</text>
+      <rect x="292" y="312.5" width="39" height="14" rx="4" fill="#34d399" opacity="0.9"/>
+      <text x="337" y="323.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+    
+      <text x="54" y="349" class="m" fill="#60a5fa" font-size="10.5" font-weight="700">F8</text>
+      <text x="86" y="349" class="f" fill="#cbd5e1" font-size="11.2">Graphs &amp; Molecules</text>
+      <rect x="292" y="338" width="29" height="14" rx="4" fill="#60a5fa" opacity="0.9"/>
+      <text x="327" y="349" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">3</text>
+    
+      <text x="54" y="374.5" class="m" fill="#c084fc" font-size="10.5" font-weight="700">F9</text>
+      <text x="86" y="374.5" class="f" fill="#cbd5e1" font-size="11.2">Time Series, Tabular &amp; Tr…</text>
+      <rect x="292" y="363.5" width="68" height="14" rx="4" fill="#c084fc" opacity="0.9"/>
+      <text x="366" y="374.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">7</text>
+    
+      <text x="54" y="400" class="m" fill="#fb7185" font-size="10.5" font-weight="700">F10</text>
+      <text x="86" y="400" class="f" fill="#cbd5e1" font-size="11.2">Medical &amp; Life Sciences</text>
+      <rect x="292" y="389" width="116" height="14" rx="4" fill="#fb7185" opacity="0.9"/>
+      <text x="414" y="400" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">12</text>
+    
+      <text x="54" y="425.5" class="m" fill="#4ade80" font-size="10.5" font-weight="700">F11</text>
+      <text x="86" y="425.5" class="f" fill="#cbd5e1" font-size="11.2">Remote Sensing &amp; EO</text>
+      <rect x="292" y="414.5" width="39" height="14" rx="4" fill="#4ade80" opacity="0.9"/>
+      <text x="337" y="425.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+    
+      <text x="54" y="451" class="m" fill="#facc15" font-size="10.5" font-weight="700">F12</text>
+      <text x="86" y="451" class="f" fill="#cbd5e1" font-size="11.2">JEPA × Generative</text>
+      <rect x="292" y="440" width="39" height="14" rx="4" fill="#facc15" opacity="0.9"/>
+      <text x="337" y="451" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+    
+      <text x="54" y="476.5" class="m" fill="#818cf8" font-size="10.5" font-weight="700">F13</text>
+      <text x="86" y="476.5" class="f" fill="#cbd5e1" font-size="11.2">Cross-industry &amp; Science</text>
+      <rect x="292" y="465.5" width="39" height="14" rx="4" fill="#818cf8" opacity="0.9"/>
+      <text x="337" y="476.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+    
+      <text x="54" y="502" class="m" fill="#94a3b8" font-size="10.5" font-weight="700">F14</text>
+      <text x="86" y="502" class="f" fill="#cbd5e1" font-size="11.2">Surveys &amp; Tutorials</text>
+      <rect x="292" y="491" width="39" height="14" rx="4" fill="#94a3b8" opacity="0.9"/>
+      <text x="337" y="502" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+    
+
+  <!-- Right Top: Yearly Growth -->
+  <rect x="654" y="88" width="492" height="202" rx="14" fill="#0d1e33" stroke="#1e3b5a"/>
+  <text x="674" y="114" class="m" fill="#fbbf24" font-size="11" font-weight="700">CURATED PAPERS BY YEAR (1993 → 2026)</text>
+  
+      <rect x="684" y="222" width="54" height="30" rx="6" fill="#64748b" opacity="0.92"/>
+      <text x="711" y="216" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">16</text>
+      <text x="711" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">≤2022</text>
+    
+      <rect x="772" y="233" width="54" height="19" rx="6" fill="#38bdf8" opacity="0.92"/>
+      <text x="799" y="227" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">10</text>
+      <text x="799" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">2023</text>
+    
+      <rect x="860" y="209" width="54" height="43" rx="6" fill="#818cf8" opacity="0.92"/>
+      <text x="887" y="203" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">23</text>
+      <text x="887" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">2024</text>
+    
+      <rect x="948" y="179" width="54" height="73" rx="6" fill="#2dd4bf" opacity="0.92"/>
+      <text x="975" y="173" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">39</text>
+      <text x="975" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">2025</text>
+    
+      <rect x="1036" y="136" width="54" height="116" rx="6" fill="#f59e0b" opacity="0.92"/>
+      <text x="1063" y="130" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">62</text>
+      <text x="1063" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">2026</text>
+    
+
+  <!-- Right Bottom: Top Open-Source Repos (Live Verified Stars) -->
+  <rect x="654" y="308" width="492" height="224" rx="14" fill="#0d1e33" stroke="#1e3b5a"/>
+  <text x="674" y="334" class="m" fill="#38bdf8" font-size="11" font-weight="700">TOP OPEN-SOURCE JEPA REPOS (LIVE GITHUB STARS · 2026-12-16)</text>
+  
+      <text x="674" y="364" class="m" fill="#e2e8f0" font-size="10.2">facebookresearch/vjepa2</text>
+      <rect x="886" y="354" width="192" height="13" rx="4" fill="url(#fd-cyan)" opacity="0.92"/>
+      <text x="1084" y="364" class="m" fill="#f8fafc" font-size="10.2" font-weight="700">★ 5,007</text>
+    
+      <text x="674" y="388.5" class="m" fill="#e2e8f0" font-size="10.2">lucas-maes/le-wm</text>
+      <rect x="886" y="378.5" width="181" height="13" rx="4" fill="url(#fd-cyan)" opacity="0.92"/>
+      <text x="1073" y="388.5" class="m" fill="#f8fafc" font-size="10.2" font-weight="700">★ 4,712</text>
+    
+      <text x="674" y="413" class="m" fill="#e2e8f0" font-size="10.2">facebookresearch/jepa</text>
+      <rect x="886" y="403" width="163" height="13" rx="4" fill="url(#fd-cyan)" opacity="0.92"/>
+      <text x="1055" y="413" class="m" fill="#f8fafc" font-size="10.2" font-weight="700">★ 4,258</text>
+    
+      <text x="674" y="437.5" class="m" fill="#e2e8f0" font-size="10.2">lightly-ai/lightly</text>
+      <rect x="886" y="427.5" width="147" height="13" rx="4" fill="url(#fd-cyan)" opacity="0.92"/>
+      <text x="1039" y="437.5" class="m" fill="#f8fafc" font-size="10.2" font-weight="700">★ 3,844</text>
+    
+      <text x="674" y="462" class="m" fill="#e2e8f0" font-size="10.2">facebookresearch/ijepa</text>
+      <rect x="886" y="452" width="134" height="13" rx="4" fill="url(#fd-cyan)" opacity="0.92"/>
+      <text x="1026" y="462" class="m" fill="#f8fafc" font-size="10.2" font-weight="700">★ 3,485</text>
+    
+      <text x="674" y="486.5" class="m" fill="#e2e8f0" font-size="10.2">galilai-group/stable-worl…</text>
+      <rect x="886" y="476.5" width="90" height="13" rx="4" fill="url(#fd-cyan)" opacity="0.92"/>
+      <text x="982" y="486.5" class="m" fill="#f8fafc" font-size="10.2" font-weight="700">★ 2,341</text>
+    
+      <text x="674" y="511" class="m" fill="#e2e8f0" font-size="10.2">galilai-group/lejepa</text>
+      <rect x="886" y="501" width="55" height="13" rx="4" fill="url(#fd-cyan)" opacity="0.92"/>
+      <text x="947" y="511" class="m" fill="#f8fafc" font-size="10.2" font-weight="700">★ 1,433</text>
+    
+</svg>

@@ -1,0 +1,1696 @@
+{
+  "families": [
+    {
+      "code": "F0",
+      "nameZh": "先驱与基础",
+      "nameEn": "Foundations & Precursors",
+      "problemZh": "如何不用标签学到好表示？联合嵌入 vs 生成式重建",
+      "representatives": "Siamese、CPC、BYOL、SimSiam、VICReg、DINO、MAE、data2vec、MSN",
+      "targetAndZZh": "两视图嵌入对齐 / 像素重建 / EMA 教师表示",
+      "antiCollapseZh": "对比、EMA+SG、方差-协方差、冗余消减",
+      "benchmarksZh": "ImageNet、Kinetics、LibriSpeech 等",
+      "strengthsZh": "奠定编码器、预测器、EMA 教师、掩码建模等全部“零件”",
+      "limitationsZh": "依赖手工增广（不变性）或在像素/token 空间浪费容量（生成式）"
+    },
+    {
+      "code": "F1",
+      "nameZh": "理论与目标函数",
+      "nameEn": "Theory, Analysis & Objectives",
+      "problemZh": "JEPA 为何不坍塌、学到了什么、如何去掉启发式？",
+      "representatives": "LeJEPA/SIGReg、KerJEPA、Var-JEPA、Rectified LpJEPA、隐式偏置分析、可辨识性与泛化理论、SADL、EB-JEPA",
+      "targetAndZZh": "—（研究目标函数与训练动力学本身）",
+      "antiCollapseZh": "EMA+SG → VICReg → SIGReg/核差异/变分/稀疏分布匹配",
+      "benchmarksZh": "ImageNet、合成数据、世界模型环境",
+      "strengthsZh": "把“经验配方”变成可证明、可调参更少的原则",
+      "limitationsZh": "理论多在线性/理想化假设下成立；与超大规模实践仍有差距"
+    },
+    {
+      "code": "F2",
+      "nameZh": "图像 JEPA",
+      "nameEn": "Image JEPA",
+      "problemZh": "不用增广，能否从图像本身学到语义？",
+      "representatives": "I-JEPA、IWM、StoP、C-JEPA、DMT-JEPA、DSeq-JEPA、TC-JEPA、seq-JEPA",
+      "targetAndZZh": "被掩码目标块表示；z=目标位置 / 变换参数 / 文本",
+      "antiCollapseZh": "EMA+SG（为主）、VICReg（C-JEPA）",
+      "benchmarksZh": "ImageNet-1K/22K、低样本、计数/深度",
+      "strengthsZh": "训练高效、无需手工增广、低层任务更强",
+      "limitationsZh": "线性可分性与稠密/局部语义不及 DINO 系列；掩码策略敏感"
+    },
+    {
+      "code": "F3",
+      "nameZh": "视频 JEPA",
+      "nameEn": "Video JEPA",
+      "problemZh": "能否只靠特征预测从视频学到运动与物理？",
+      "representatives": "MC-JEPA、V-JEPA、VJ-VCR、V-JEPA 2、SALT、V-JEPA 2.1、MotionJEPA、LeVJEPA",
+      "targetAndZZh": "时空掩码区域的特征；z=时空位置",
+      "antiCollapseZh": "EMA+SG、VCR、冻结教师（SALT）、SIGReg（LeVJEPA）",
+      "benchmarksZh": "VideoMix2M/22M、K400、SSv2、EK100、IntPhys",
+      "strengthsZh": "运动理解强、标签高效、涌现直觉物理",
+      "limitationsZh": "需要大规模视频与算力；长时程与稠密特征需专门设计"
+    },
+    {
+      "code": "F4",
+      "nameZh": "世界模型/规划/具身",
+      "nameEn": "World Models, Planning & Embodied",
+      "problemZh": "如何在表示空间预测动作后果并据此规划？",
+      "representatives": "V-JEPA 2-AC、DINO-WM、PLDM、JEPA-WMs、LeWM、HWM、H-JEPA、RoboJEPA、Causal-JEPA、VLA-JEPA、TD-JEPA",
+      "targetAndZZh": "下一时刻/未来潜状态；z=动作（+本体状态）",
+      "antiCollapseZh": "冻结编码器、VICReg+逆动力学、SIGReg、EMA",
+      "benchmarksZh": "DROID、Push-T、PointMaze、Metaworld、Robocasa、Visual AntMaze",
+      "strengthsZh": "无奖励、可零样本规划、计算比像素世界模型低",
+      "limitationsZh": "长程误差累积、潜空间几何与规划器耦合、真实场景泛化"
+    },
+    {
+      "code": "F5",
+      "nameZh": "语言与多模态",
+      "nameEn": "Language & Multimodal",
+      "problemZh": "在语言/视觉-语言中能否用嵌入预测替代 token 生成？",
+      "representatives": "LLM-JEPA、VL-JEPA、M3-JEPA、TI-JEPA、JEPA-Reasoner、BERT-JEPA、DLLM-JEPA、StepJEPA",
+      "targetAndZZh": "另一视图（代码/目标文本）的嵌入；z=文本查询",
+      "antiCollapseZh": "嵌入距离 + LLM 损失、InfoNCE",
+      "benchmarksZh": "NL-RX、GSM8K、Spider、GQA、POPE、视频检索",
+      "strengthsZh": "参数更省、可选择性解码、更抗过拟合",
+      "limitationsZh": "需要成对多视图数据；与成熟 LLM 训练栈的整合仍早期"
+    },
+    {
+      "code": "F6",
+      "nameZh": "音频与语音",
+      "nameEn": "Audio & Speech",
+      "problemZh": "如何在频谱/波形上做潜预测？",
+      "representatives": "A-JEPA、Audio-JEPA、WavJEPA、Stem-JEPA、JEP-KD、MJEPA",
+      "targetAndZZh": "被掩码时频块/波形片段的表示",
+      "antiCollapseZh": "EMA+SG",
+      "benchmarksZh": "AudioSet、ESC-50、语音基准、音乐多轨",
+      "strengthsZh": "避免重建噪声与相位等无关细节",
+      "limitationsZh": "时频结构与图像不同，掩码设计需重新调优"
+    },
+    {
+      "code": "F7",
+      "nameZh": "3D 与点云",
+      "nameEn": "3D & Point Clouds",
+      "problemZh": "无序点云如何定义上下文/目标块？",
+      "representatives": "Point-JEPA、3D-JEPA、CrossJEPA、AD-L-JEPA",
+      "targetAndZZh": "目标点块/BEV 区域表示",
+      "antiCollapseZh": "EMA+SG、冻结 2D 教师",
+      "benchmarksZh": "ModelNet、ScanObjectNN、自动驾驶 LiDAR",
+      "strengthsZh": "免增广、对稀疏点云更稳健",
+      "limitationsZh": "点云序列化与邻域定义影响大；数据规模有限"
+    },
+    {
+      "code": "F8",
+      "nameZh": "图与分子",
+      "nameEn": "Graphs & Molecules",
+      "problemZh": "子图之间如何互相预测？",
+      "representatives": "Graph-JEPA、Polymer-JEPA、PCR",
+      "targetAndZZh": "目标子图表示（可在双曲坐标上）",
+      "antiCollapseZh": "EMA+SG",
+      "benchmarksZh": "TU 图分类、分子性质",
+      "strengthsZh": "缓解标注稀缺",
+      "limitationsZh": "图结构的“掩码”与位置定义仍是难点"
+    },
+    {
+      "code": "F9",
+      "nameZh": "时序/表格/轨迹",
+      "nameEn": "Time Series, Tabular & Trajectories",
+      "problemZh": "时间序列与表格能否摆脱重建与增广？",
+      "representatives": "LaT-PFN、T-JEPA（轨迹/表格）、TS-JEPA、MTS-JEPA、Koopman 解释",
+      "targetAndZZh": "未来片段/特征子集的潜表示",
+      "antiCollapseZh": "EMA+SG",
+      "benchmarksZh": "时序预测/异常检测、表格分类回归",
+      "strengthsZh": "对噪声与混杂变量更鲁棒",
+      "limitationsZh": "易坍塌（尤其表格）；收益依赖任务"
+    },
+    {
+      "code": "F10",
+      "nameZh": "医疗与生命科学",
+      "nameEn": "Medical & Life Sciences",
+      "problemZh": "在标注稀缺、噪声大的医学数据上学通用表示",
+      "representatives": "Brain-JEPA、S-JEPA（EEG）、ECG-JEPA、EchoJEPA、RadJEPA、US-JEPA、JEPA-DNA、Cell-JEPA、ProteinJEPA",
+      "targetAndZZh": "被掩码的时空/序列片段表示",
+      "antiCollapseZh": "EMA+SG 为主",
+      "benchmarksZh": "fMRI、EEG、ECG、超声、胸片、基因组、单细胞",
+      "strengthsZh": "忽略散斑/测量伪影，标签高效",
+      "limitationsZh": "评测协议不统一；临床可信性需更多验证"
+    },
+    {
+      "code": "F11",
+      "nameZh": "遥感与地球观测",
+      "nameEn": "Remote Sensing & EO",
+      "problemZh": "多分辨率多模态遥感如何统一预训练？",
+      "representatives": "SAR-JEPA、AnySat、REJEPA、X-JEPA",
+      "targetAndZZh": "目标区域表示（梯度特征等）",
+      "antiCollapseZh": "EMA+SG",
+      "benchmarksZh": "SAR ATR、多源 EO、遥感检索",
+      "strengthsZh": "抑制散斑噪声，统一多模态",
+      "limitationsZh": "传感器差异大，基准分散"
+    },
+    {
+      "code": "F12",
+      "nameZh": "生成式融合",
+      "nameEn": "JEPA × Generative",
+      "problemZh": "JEPA 能否用于生成或为生成提供约束？",
+      "representatives": "D-JEPA、N-JEPA、JEPA-T、V-JEPA 2 物理奖励",
+      "targetAndZZh": "嵌入空间去噪/预测 + 扩散头",
+      "antiCollapseZh": "—",
+      "benchmarksZh": "ImageNet 生成、文生图、Physics-IQ",
+      "strengthsZh": "把语义表示与生成能力结合",
+      "limitationsZh": "与 JEPA “非生成”初衷存在张力"
+    },
+    {
+      "code": "F13",
+      "nameZh": "跨行业与科学计算",
+      "nameEn": "Cross-industry & Science",
+      "problemZh": "JEPA 作为通用“预测式表示”在各学科的迁移",
+      "representatives": "WirelessJEPA、JEPA for 6G、JetParticle-JEPA、PI-JEPA",
+      "targetAndZZh": "被掩码信号/物理场的潜表示",
+      "antiCollapseZh": "EMA+SG",
+      "benchmarksZh": "无线 IQ、LHC 喷注、油藏仿真",
+      "strengthsZh": "降低对标注/仿真数据的依赖",
+      "limitationsZh": "多为早期探索，复现与对比不足"
+    },
+    {
+      "code": "F14",
+      "nameZh": "综述与教程",
+      "nameEn": "Surveys & Tutorials",
+      "problemZh": "系统梳理 JEPA 与世界模型",
+      "representatives": "SSRN 综述、ACM CSUR 教程、From JEPA to World Models、Neurocomputing 批判性综述",
+      "targetAndZZh": "—",
+      "antiCollapseZh": "—",
+      "benchmarksZh": "—",
+      "strengthsZh": "快速建立全局认知",
+      "limitationsZh": "更新速度追不上 2026 年的论文爆发"
+    }
+  ],
+  "designSpace": [
+    {
+      "method": "I-JEPA",
+      "year": 2023,
+      "modalityZh": "图像",
+      "contextEncoder": "ViT（仅处理上下文 patch）",
+      "targetEncoder": "EMA 编码器（处理全图）",
+      "predictor": "窄 ViT + mask token",
+      "conditionZ": "目标块位置",
+      "masking": "1 个大上下文块 + 4 个目标块",
+      "loss": "L2",
+      "antiCollapse": "EMA+SG",
+      "pretrainData": "ImageNet-1K/22K",
+      "evalProtocol": "线性/低样本/迁移",
+      "keyResult": "ViT-H/14 线性 79.3%，16×A100 <72h"
+    },
+    {
+      "method": "MC-JEPA",
+      "year": 2023,
+      "modalityZh": "视频/图像",
+      "contextEncoder": "共享编码器（卷积网络）",
+      "targetEncoder": "同一编码器（VICReg 分支）",
+      "predictor": "金字塔光流预测器",
+      "conditionZ": "—",
+      "masking": "相邻帧 + 图像增广",
+      "loss": "光流重建 + 一致性 + VICReg",
+      "antiCollapse": "方差-协方差",
+      "pretrainData": "ImageNet + 视频",
+      "evalProtocol": "光流 / 分割",
+      "keyResult": "单一编码器兼顾光流与语义分割"
+    },
+    {
+      "method": "V-JEPA",
+      "year": 2024,
+      "modalityZh": "视频",
+      "contextEncoder": "ViT（tubelet 2×16×16）",
+      "targetEncoder": "EMA y-encoder",
+      "predictor": "12 层 384 维 Transformer",
+      "conditionZ": "时空位置",
+      "masking": "multi-block 时空掩码（~90%）",
+      "loss": "L1",
+      "antiCollapse": "EMA+SG",
+      "pretrainData": "VideoMix2M",
+      "evalProtocol": "冻结 attentive probe",
+      "keyResult": "ViT-H/16@384：K400 81.9 / SSv2 72.2 / IN1K 77.9"
+    },
+    {
+      "method": "IWM",
+      "year": 2024,
+      "modalityZh": "图像",
+      "contextEncoder": "ViT",
+      "targetEncoder": "EMA 编码器",
+      "predictor": "以变换参数为条件的预测器",
+      "conditionZ": "光度/几何变换参数",
+      "masking": "源视图 vs 变换后视图（含掩码）",
+      "loss": "L2",
+      "antiCollapse": "EMA+SG",
+      "pretrainData": "ImageNet",
+      "evalProtocol": "线性 / 预测器微调",
+      "keyResult": "可控地学到不变或等变表示"
+    },
+    {
+      "method": "V-JEPA 2",
+      "year": 2025,
+      "modalityZh": "视频+图像",
+      "contextEncoder": "ViT-g（~1B）",
+      "targetEncoder": "EMA",
+      "predictor": "Transformer 预测器",
+      "conditionZ": "时空位置",
+      "masking": "multi-block + 渐进分辨率",
+      "loss": "L1",
+      "antiCollapse": "EMA+SG",
+      "pretrainData": "VideoMix22M（>100 万小时）",
+      "evalProtocol": "冻结探测 / 对齐 LLM",
+      "keyResult": "SSv2 77.3、EK100 R@5 39.7、PerceptionTest 84.0"
+    },
+    {
+      "method": "V-JEPA 2-AC",
+      "year": 2025,
+      "modalityZh": "机器人视频",
+      "contextEncoder": "冻结 V-JEPA 2 编码器",
+      "targetEncoder": "同一冻结编码器",
+      "predictor": "动作条件预测器",
+      "conditionZ": "动作 + 末端执行器状态",
+      "masking": "历史帧 → 下一帧表示",
+      "loss": "L1 潜预测",
+      "antiCollapse": "冻结编码器",
+      "pretrainData": "DROID（<62 小时）",
+      "evalProtocol": "MPC/CEM 零样本规划",
+      "keyResult": "两实验室 Franka 零样本抓取放置"
+    },
+    {
+      "method": "V-JEPA 2.1",
+      "year": 2026,
+      "modalityZh": "视频+图像",
+      "contextEncoder": "ViT-G（2B）/ 蒸馏 B、L",
+      "targetEncoder": "EMA",
+      "predictor": "预测器 + 多层监督",
+      "conditionZ": "时空位置",
+      "masking": "掩码 + 可见 token 均计损失",
+      "loss": "稠密预测损失 + 深层自监督",
+      "antiCollapse": "EMA+SG",
+      "pretrainData": "VisionMix-163M",
+      "evalProtocol": "稠密探测 / 机器人",
+      "keyResult": "NYUv2 RMSE 0.307、Ego4D STA 7.71 mAP"
+    },
+    {
+      "method": "LeJEPA",
+      "year": 2025,
+      "modalityZh": "图像（通用）",
+      "contextEncoder": "任意骨干（ViT/ResNet/ConvNet）",
+      "targetEncoder": "同一编码器（无教师）",
+      "predictor": "轻量预测器/多视图",
+      "conditionZ": "—",
+      "masking": "多视图",
+      "loss": "预测损失 + λ·SIGReg",
+      "antiCollapse": "SIGReg（各向同性高斯）",
+      "pretrainData": "ImageNet 等 10+ 数据集",
+      "evalProtocol": "冻结线性",
+      "keyResult": "ViT-H/14 IN-1K 线性 79%，约 50 行代码"
+    },
+    {
+      "method": "LLM-JEPA",
+      "year": 2025,
+      "modalityZh": "文本/代码",
+      "contextEncoder": "LLM 本身",
+      "targetEncoder": "LLM 本身（编码另一视图）",
+      "predictor": "LLM + [PRED] token（权重共享）",
+      "conditionZ": "—",
+      "masking": "Text ↔ Code 两视图",
+      "loss": "L_LLM + λ·嵌入距离",
+      "antiCollapse": "生成损失 + 视图对齐",
+      "pretrainData": "NL-RX、GSM8K、Spider 等",
+      "evalProtocol": "微调准确率",
+      "keyResult": "多模型多数据集优于标准微调、抗过拟合"
+    },
+    {
+      "method": "VL-JEPA",
+      "year": 2025,
+      "modalityZh": "视觉-语言",
+      "contextEncoder": "冻结 V-JEPA 2 ViT-L",
+      "targetEncoder": "EmbeddingGemma-300M（Y-Encoder）",
+      "predictor": "Llama-3.2-1B 后 8 层",
+      "conditionZ": "文本查询",
+      "masking": "视觉 + 查询 → 目标文本嵌入",
+      "loss": "InfoNCE",
+      "antiCollapse": "对比（InfoNCE）",
+      "pretrainData": "视频/图像-文本数据",
+      "evalProtocol": "VQA / 检索 / 分类",
+      "keyResult": "可训练参数少 50%，选择性解码 ~2.85× 更少解码"
+    },
+    {
+      "method": "DINO-WM",
+      "year": 2024,
+      "modalityZh": "机器人/控制",
+      "contextEncoder": "冻结 DINOv2",
+      "targetEncoder": "冻结 DINOv2",
+      "predictor": "ViT 动作条件预测器",
+      "conditionZ": "动作",
+      "masking": "当前帧 → 未来 patch 特征",
+      "loss": "L2",
+      "antiCollapse": "冻结编码器",
+      "pretrainData": "离线轨迹",
+      "evalProtocol": "MPC 零样本规划",
+      "keyResult": "确立冻结特征世界模型基线"
+    },
+    {
+      "method": "PLDM",
+      "year": 2025,
+      "modalityZh": "导航",
+      "contextEncoder": "编码器（端到端训练）",
+      "targetEncoder": "同一编码器",
+      "predictor": "动作条件预测器",
+      "conditionZ": "动作",
+      "masking": "轨迹多步预测",
+      "loss": "预测 + VICReg 式 + 逆动力学",
+      "antiCollapse": "方差-协方差 + IDM",
+      "pretrainData": "23 个离线数据集",
+      "evalProtocol": "目标条件规划",
+      "keyResult": "泛化/拼接/数据效率优于离线 RL"
+    },
+    {
+      "method": "LeWM",
+      "year": 2026,
+      "modalityZh": "像素→控制",
+      "contextEncoder": "编码器（端到端训练）",
+      "targetEncoder": "同一编码器（无 EMA）",
+      "predictor": "动作条件预测器",
+      "conditionZ": "动作",
+      "masking": "下一嵌入预测",
+      "loss": "预测 + λ·SIGReg",
+      "antiCollapse": "SIGReg",
+      "pretrainData": "Push-T、OGBench 等",
+      "evalProtocol": "CEM 规划",
+      "keyResult": "15M 参数、单 GPU、规划快至 48×"
+    },
+    {
+      "method": "H-JEPA（分层）",
+      "year": 2026,
+      "modalityZh": "导航/操作",
+      "contextEncoder": "各层编码器",
+      "targetEncoder": "各层潜空间",
+      "predictor": "各层动作条件预测器",
+      "conditionZ": "动作 / 上层子目标",
+      "masking": "多时间尺度预测",
+      "loss": "逐层预测 + 正则",
+      "antiCollapse": "见论文",
+      "pretrainData": "四个仿真环境",
+      "evalProtocol": "自顶向下分层规划",
+      "keyResult": "Visual AntMaze 18%→73%"
+    },
+    {
+      "method": "RoboJEPA",
+      "year": 2026,
+      "modalityZh": "机器人",
+      "contextEncoder": "视频编码器",
+      "targetEncoder": "—",
+      "predictor": "8B 动作条件预测器",
+      "conditionZ": "动作",
+      "masking": "潜展开（imagination）",
+      "loss": "潜预测误差",
+      "antiCollapse": "EMA/冻结（见论文）",
+      "pretrainData": "12 种本体真实数据",
+      "evalProtocol": "规划 + 缩放律",
+      "keyResult": "想象误差随算力呈二阶幂律"
+    },
+    {
+      "method": "SALT",
+      "year": 2025,
+      "modalityZh": "视频",
+      "contextEncoder": "ViT 学生",
+      "targetEncoder": "冻结教师（像素重建预训练）",
+      "predictor": "Transformer 预测器",
+      "conditionZ": "时空位置",
+      "masking": "掩码",
+      "loss": "L1/L2 潜预测",
+      "antiCollapse": "冻结教师",
+      "pretrainData": "视频数据",
+      "evalProtocol": "冻结探测",
+      "keyResult": "免 EMA，算力更省"
+    }
+  ],
+  "models": [
+    {
+      "series": "I-JEPA",
+      "checkpoint": "facebook/ijepa_vith14_1k",
+      "scale": "ViT-H/14",
+      "data": "ImageNet-1K",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/ijepa_vith14_1k",
+      "notesZh": "transformers 可直接加载"
+    },
+    {
+      "series": "I-JEPA",
+      "checkpoint": "facebook/ijepa_vith14_22k",
+      "scale": "ViT-H/14",
+      "data": "ImageNet-22K",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/ijepa_vith14_22k",
+      "notesZh": ""
+    },
+    {
+      "series": "I-JEPA",
+      "checkpoint": "facebook/ijepa_vith16_1k",
+      "scale": "ViT-H/16（448）",
+      "data": "ImageNet-1K",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/ijepa_vith16_1k",
+      "notesZh": ""
+    },
+    {
+      "series": "I-JEPA",
+      "checkpoint": "facebook/ijepa_vitg16_22k",
+      "scale": "ViT-g/16",
+      "data": "ImageNet-22K",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/ijepa_vitg16_22k",
+      "notesZh": ""
+    },
+    {
+      "series": "V-JEPA",
+      "checkpoint": "V-JEPA ViT-L/16、ViT-H/16、ViT-H/16@384",
+      "scale": "0.3B / 0.6B 级",
+      "data": "VideoMix2M",
+      "publisher": "Meta FAIR",
+      "url": "https://github.com/facebookresearch/jepa",
+      "notesZh": "权重见官方仓库"
+    },
+    {
+      "series": "V-JEPA 2",
+      "checkpoint": "facebook/vjepa2-vitl-fpc64-256",
+      "scale": "ViT-L（0.3B）",
+      "data": "VideoMix22M",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/vjepa2-vitl-fpc64-256",
+      "notesZh": "fpc=每片段帧数，256=分辨率"
+    },
+    {
+      "series": "V-JEPA 2",
+      "checkpoint": "facebook/vjepa2-vith-fpc64-256",
+      "scale": "ViT-H（0.7B）",
+      "data": "VideoMix22M",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/vjepa2-vith-fpc64-256",
+      "notesZh": ""
+    },
+    {
+      "series": "V-JEPA 2",
+      "checkpoint": "facebook/vjepa2-vitg-fpc64-256",
+      "scale": "ViT-g（1B）",
+      "data": "VideoMix22M",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/vjepa2-vitg-fpc64-256",
+      "notesZh": ""
+    },
+    {
+      "series": "V-JEPA 2",
+      "checkpoint": "facebook/vjepa2-vitg-fpc64-384",
+      "scale": "ViT-g（1B），384 分辨率",
+      "data": "VideoMix22M",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/facebook/vjepa2-vitg-fpc64-384",
+      "notesZh": ""
+    },
+    {
+      "series": "V-JEPA 2（微调）",
+      "checkpoint": "facebook/vjepa2-vitl-fpc16-256-ssv2 等",
+      "scale": "ViT-L / ViT-g",
+      "data": "SSv2、Diving48 微调",
+      "publisher": "Meta FAIR",
+      "url": "https://huggingface.co/collections/facebook/v-jepa-2",
+      "notesZh": "含 SSv2 与 Diving48 分类头"
+    },
+    {
+      "series": "V-JEPA 2-AC",
+      "checkpoint": "V-JEPA 2-AC 动作条件世界模型",
+      "scale": "冻结 ViT-g + 动作条件预测器",
+      "data": "DROID（<62 小时）",
+      "publisher": "Meta FAIR",
+      "url": "https://github.com/facebookresearch/vjepa2",
+      "notesZh": "机器人规划"
+    },
+    {
+      "series": "V-JEPA 2.1",
+      "checkpoint": "ViT-B / ViT-L（蒸馏）、ViT-g、ViT-G",
+      "scale": "80M / 300M / 1B / 2B",
+      "data": "VisionMix-163M",
+      "publisher": "Meta FAIR",
+      "url": "https://github.com/facebookresearch/vjepa2",
+      "notesZh": "PyTorch Hub 加载"
+    },
+    {
+      "series": "LeWorldModel",
+      "checkpoint": "LeWM checkpoints",
+      "scale": "约 15M",
+      "data": "Push-T、OGBench 等环境数据",
+      "publisher": "LeWM 作者",
+      "url": "https://le-wm.github.io/",
+      "notesZh": "项目页提供权重与数据"
+    },
+    {
+      "series": "JEPA-WMs",
+      "checkpoint": "JEPA-WM checkpoints",
+      "scale": "ViT-L 级编码器 + 预测器",
+      "data": "DROID、Metaworld、Push-T 等",
+      "publisher": "Meta FAIR",
+      "url": "https://github.com/facebookresearch/jepa-wms",
+      "notesZh": "代码、数据与权重"
+    },
+    {
+      "series": "RoboJEPA",
+      "checkpoint": "RoboJEPA",
+      "scale": "预测器 8B",
+      "data": "12 种机器人本体数据",
+      "publisher": "Meta FAIR",
+      "url": "https://github.com/facebookresearch/robo_jepa",
+      "notesZh": "以官方发布为准"
+    },
+    {
+      "series": "VL-JEPA",
+      "checkpoint": "VL-JEPA",
+      "scale": "总计约 1.6B（可训练约 490M 预测器）",
+      "data": "视频/图像-文本",
+      "publisher": "Meta FAIR 等",
+      "url": "https://arxiv.org/abs/2512.10942",
+      "notesZh": "权重发布情况以官方为准"
+    },
+    {
+      "series": "EchoJEPA",
+      "checkpoint": "EchoJEPA",
+      "scale": "—",
+      "data": "1800 万例超声心动图",
+      "publisher": "Bo Wang Lab 等",
+      "url": "https://github.com/bowang-lab/EchoJEPA",
+      "notesZh": "医学专用"
+    },
+    {
+      "series": "H-JEPA",
+      "checkpoint": "jepa-world-models/h-jepa (93 checkpoints)",
+      "scale": "ViT-Tiny + 2-3 Level Latent MLPs (~12.4 GB suite)",
+      "data": "Visual AntMaze, FourRoom, Push-T, DROID",
+      "publisher": "AMI Labs / NYU / Brown / Inria",
+      "url": "https://huggingface.co/jepa-world-models/h-jepa",
+      "notesZh": "AMI Labs 首个公开研究交付物，MIT 协议，支持多层级自顶向下视觉规划"
+    }
+  ],
+  "benchmarks": [
+    {
+      "name": "ImageNet-1K / 22K",
+      "typeZh": "图像分类",
+      "usageZh": "预训练与线性/attentive 探测",
+      "methods": "I-JEPA、IWM、LeJEPA、V-JEPA"
+    },
+    {
+      "name": "Kinetics-400/600/700（K400）",
+      "typeZh": "视频动作识别（偏外观）",
+      "usageZh": "预训练数据与评测",
+      "methods": "V-JEPA 系列"
+    },
+    {
+      "name": "Something-Something v2（SSv2）",
+      "typeZh": "视频动作（偏运动/时序）",
+      "usageZh": "冻结评测核心指标",
+      "methods": "V-JEPA、V-JEPA 2、V-JEPA 2.1"
+    },
+    {
+      "name": "HowTo100M / VideoMix2M / VideoMix22M / VisionMix-163M",
+      "typeZh": "预训练数据混合",
+      "usageZh": "大规模视频（+图像）预训练",
+      "methods": "V-JEPA / V-JEPA 2 / V-JEPA 2.1"
+    },
+    {
+      "name": "AVA",
+      "typeZh": "时空动作定位",
+      "usageZh": "冻结评测",
+      "methods": "V-JEPA"
+    },
+    {
+      "name": "EPIC-KITCHENS-100（EK100）",
+      "typeZh": "第一人称动作预期",
+      "usageZh": "预测能力（R@5）",
+      "methods": "V-JEPA 2、V-JEPA 2.1"
+    },
+    {
+      "name": "Ego4D（STA）",
+      "typeZh": "短期物体交互预期",
+      "usageZh": "预测能力（mAP）",
+      "methods": "V-JEPA 2.1"
+    },
+    {
+      "name": "Diving48",
+      "typeZh": "细粒度动作分类",
+      "usageZh": "微调评测",
+      "methods": "V-JEPA 2"
+    },
+    {
+      "name": "PerceptionTest / TempCompass / TemporalBench / TOMATO",
+      "typeZh": "视频问答",
+      "usageZh": "与 LLM 对齐后的理解评测",
+      "methods": "V-JEPA 2"
+    },
+    {
+      "name": "MVPBench（Minimal Video Pairs）",
+      "typeZh": "抗捷径物理视频问答",
+      "usageZh": "随 V-JEPA 2 发布",
+      "methods": "V-JEPA 2"
+    },
+    {
+      "name": "IntPhys / GRASP / InfLevel / IntPhys 2",
+      "typeZh": "直觉物理（违背预期 VoE）",
+      "usageZh": "零样本物理理解",
+      "methods": "V-JEPA、V-JEPA 2、LeWM"
+    },
+    {
+      "name": "CausalVQA",
+      "typeZh": "物理因果视频问答",
+      "usageZh": "随 V-JEPA 2 发布",
+      "methods": "V-JEPA 2"
+    },
+    {
+      "name": "DROID",
+      "typeZh": "真实机器人操作数据集",
+      "usageZh": "动作条件后训练",
+      "methods": "V-JEPA 2-AC、JEPA-WMs"
+    },
+    {
+      "name": "Robocasa / Metaworld / Push-T / PointMaze / Wall / Two Rooms",
+      "typeZh": "仿真操作与导航环境",
+      "usageZh": "世界模型规划评测",
+      "methods": "JEPA-WMs、PLDM、EB-JEPA、LeWM"
+    },
+    {
+      "name": "OGBench-Cube / Visual AntMaze",
+      "typeZh": "离线目标条件基准",
+      "usageZh": "长程规划",
+      "methods": "LeWM、H-JEPA"
+    },
+    {
+      "name": "NYUv2 / ADE20K / Cityscapes / DAVIS 2017",
+      "typeZh": "深度/语义分割/视频分割",
+      "usageZh": "稠密特征评测",
+      "methods": "V-JEPA 2.1、MC-JEPA"
+    },
+    {
+      "name": "Sintel / KITTI 2015",
+      "typeZh": "光流",
+      "usageZh": "运动估计",
+      "methods": "MC-JEPA"
+    },
+    {
+      "name": "TartanDrive",
+      "typeZh": "越野驾驶导航",
+      "usageZh": "导航规划（ATE）",
+      "methods": "V-JEPA 2.1"
+    },
+    {
+      "name": "Physics-IQ",
+      "typeZh": "视频生成物理合理性",
+      "usageZh": "生成模型物理评测",
+      "methods": "V-JEPA 2 物理奖励"
+    },
+    {
+      "name": "GQA / TallyQA / POPE / POPEv2",
+      "typeZh": "视觉问答与幻觉",
+      "usageZh": "VLM 评测",
+      "methods": "VL-JEPA"
+    },
+    {
+      "name": "NL-RX / GSM8K / Spider / RottenTomatoes",
+      "typeZh": "自然语言/代码/SQL/情感",
+      "usageZh": "LLM 微调评测",
+      "methods": "LLM-JEPA"
+    },
+    {
+      "name": "CIFAR-10 / Moving MNIST",
+      "typeZh": "教学级图像/视频",
+      "usageZh": "快速验证",
+      "methods": "EB-JEPA"
+    },
+    {
+      "name": "AudioSet / ESC-50",
+      "typeZh": "通用音频",
+      "usageZh": "音频表示评测",
+      "methods": "A-JEPA、Audio-JEPA"
+    }
+  ],
+  "learning": [
+    {
+      "type": "official",
+      "typeEn": "Official Releases",
+      "typeZh": "官方发布",
+      "title": "Introducing V-JEPA 2 world model and new benchmarks for physical reasoning",
+      "author": "Meta AI",
+      "date": "2025-06-11",
+      "lang": "en",
+      "url": "https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/",
+      "reasonZh": "V-JEPA 2 / 2-AC 与三项物理基准的官方介绍"
+    },
+    {
+      "type": "official",
+      "typeEn": "Official Releases",
+      "typeZh": "官方发布",
+      "title": "Our New Model Helps AI Think Before it Acts",
+      "author": "Meta Newsroom",
+      "date": "2025-06-11",
+      "lang": "en",
+      "url": "https://about.fb.com/news/2025/06/our-new-model-helps-ai-think-before-it-acts/",
+      "reasonZh": "面向大众的 V-JEPA 2 发布稿"
+    },
+    {
+      "type": "press",
+      "typeEn": "Press & Industry",
+      "typeZh": "媒体报道",
+      "title": "Meta AI researchers unveil I-JEPA, a computer vision model that learns more like humans do",
+      "author": "SiliconANGLE",
+      "date": "2023-06-13",
+      "lang": "en",
+      "url": "https://siliconangle.com/2023/06/13/meta-ai-researchers-unveil-jepa-computer-vision-model-learns-like-humans/",
+      "reasonZh": "I-JEPA 发布当日报道"
+    },
+    {
+      "type": "press",
+      "typeEn": "Press & Industry",
+      "typeZh": "媒体报道",
+      "title": "Meta unveils V-JEPA AI model that improves training by learning from video",
+      "author": "SiliconANGLE",
+      "date": "2024-02-16",
+      "lang": "en",
+      "url": "https://siliconangle.com/2024/02/16/meta-unveils-j-vepa-ai-model-improves-training-learning-video/",
+      "reasonZh": "V-JEPA 发布报道"
+    },
+    {
+      "type": "press",
+      "typeEn": "Press & Industry",
+      "typeZh": "媒体报道",
+      "title": "Yann LeCun's big bet for building intelligent machines",
+      "author": "MIT Technology Review",
+      "date": "2022-06-24",
+      "lang": "en",
+      "url": "https://www.technologyreview.com/2022/06/24/1054817/",
+      "reasonZh": "LeCun 立场论文发布时的深度报道"
+    },
+    {
+      "type": "press",
+      "typeEn": "Press & Industry",
+      "typeZh": "媒体报道",
+      "title": "Yann LeCun's new venture is a contrarian bet against large language models",
+      "author": "MIT Technology Review",
+      "date": "2026-01-22",
+      "lang": "en",
+      "url": "https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs/",
+      "reasonZh": "AMI Labs 与 JEPA 路线"
+    },
+    {
+      "type": "press",
+      "typeEn": "Press & Industry",
+      "typeZh": "媒体报道",
+      "title": "Yann LeCun's AMI Labs raises $1.03B to build world models",
+      "author": "TechCrunch",
+      "date": "2026-03-09",
+      "lang": "en",
+      "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+      "reasonZh": "融资与公司战略"
+    },
+    {
+      "type": "press",
+      "typeEn": "Press & Industry",
+      "typeZh": "媒体报道",
+      "title": "H-JEPA teaches world models to plan at multiple levels of abstraction",
+      "author": "VentureBeat",
+      "date": "2026-10-08",
+      "lang": "en",
+      "url": "https://venturebeat.com/technology/h-jepa-teaches-world-models-to-plan-at-multiple-levels-of-abstraction",
+      "reasonZh": "分层世界模型通俗解读"
+    },
+    {
+      "type": "docs-courses",
+      "typeEn": "Docs & Courses",
+      "typeZh": "文档/课程",
+      "title": "I-JEPA 模型文档",
+      "author": "Hugging Face",
+      "date": "—",
+      "lang": "en",
+      "url": "https://huggingface.co/docs/transformers/model_doc/ijepa",
+      "reasonZh": "transformers 中加载与使用 I-JEPA"
+    },
+    {
+      "type": "docs-courses",
+      "typeEn": "Docs & Courses",
+      "typeZh": "文档/课程",
+      "title": "V-JEPA 2 模型文档",
+      "author": "Hugging Face",
+      "date": "—",
+      "lang": "en",
+      "url": "https://huggingface.co/docs/transformers/model_doc/vjepa2",
+      "reasonZh": "transformers 中加载与使用 V-JEPA 2"
+    },
+    {
+      "type": "docs-courses",
+      "typeEn": "Docs & Courses",
+      "typeZh": "文档/课程",
+      "title": "Computer Vision Course · Unit 13：I-JEPA",
+      "author": "Hugging Face",
+      "date": "—",
+      "lang": "en",
+      "url": "https://huggingface.co/learn/computer-vision-course/unit13/i-jepa",
+      "reasonZh": "I-JEPA 动手教程"
+    },
+    {
+      "type": "docs-courses",
+      "typeEn": "Docs & Courses",
+      "typeZh": "文档/课程",
+      "title": "NYU Deep Learning（DS-GA 1008）",
+      "author": "Yann LeCun、Alfredo Canziani",
+      "date": "—",
+      "lang": "en",
+      "url": "https://atcold.github.io/NYU-DLSP20/",
+      "reasonZh": "能量模型与自监督的系统课程"
+    },
+    {
+      "type": "docs-courses",
+      "typeEn": "Docs & Courses",
+      "typeZh": "文档/课程",
+      "title": "LightlySSL：LeJEPA 示例",
+      "author": "Lightly",
+      "date": "—",
+      "lang": "en",
+      "url": "https://docs.lightly.ai/self-supervised-learning/examples/lejepa.html",
+      "reasonZh": "LeJEPA 的工程化示例"
+    },
+    {
+      "type": "docs-courses",
+      "typeEn": "Docs & Courses",
+      "typeZh": "文档/课程",
+      "title": "stable-pretraining 文档",
+      "author": "galilai-group",
+      "date": "—",
+      "lang": "en",
+      "url": "https://galilai-group.github.io/stable-pretraining/",
+      "reasonZh": "统一的 SSL/世界模型预训练框架"
+    },
+    {
+      "type": "docs-courses",
+      "typeEn": "Docs & Courses",
+      "typeZh": "文档/课程",
+      "title": "worldmodels101 互动课程",
+      "author": "NiluK",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://github.com/NiluK/worldmodels101",
+      "reasonZh": "九章可视化课程，含 JEPA 与潜规划"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "Deep Dive into Yann LeCun's JEPA",
+      "author": "Rohit Bandaru",
+      "date": "—",
+      "lang": "en",
+      "url": "https://rohitbandaru.github.io/blog/JEPA-Deep-Dive/",
+      "reasonZh": "从 EBM 到 I/V/MC-JEPA 的系统长文"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "JEPA: Joint Embedding Predictive Architecture Explained",
+      "author": "Turing Post",
+      "date": "—",
+      "lang": "en",
+      "url": "https://www.turingpost.com/p/jepa",
+      "reasonZh": "概念入门"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "All JEPA Models: 14 Milestones From I-JEPA to ThinkJEPA",
+      "author": "Turing Post",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://www.turingpost.com/p/jepamap",
+      "reasonZh": "JEPA 家族里程碑速览"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "Meta AI's I-JEPA Explained",
+      "author": "Encord",
+      "date": "2023",
+      "lang": "en",
+      "url": "https://encord.com/blog/i-jepa-explained/",
+      "reasonZh": "I-JEPA 图解"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "JEPA Series Part 1: Introduction to I-JEPA",
+      "author": "DebuggerCafe",
+      "date": "2025",
+      "lang": "en",
+      "url": "https://debuggercafe.com/jepa-series-part-1-introduction-to-i-jepa/",
+      "reasonZh": "带代码的系列教程"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "JEPA Architecture Explained: How LeCun's World Model Works",
+      "author": "DataCamp",
+      "date": "—",
+      "lang": "en",
+      "url": "https://www.datacamp.com/blog/jepa-architecture-explained",
+      "reasonZh": "面向工程师的概念讲解"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "The Annotated JEPA",
+      "author": "Elon Litman",
+      "date": "2026-01-27",
+      "lang": "en",
+      "url": "https://elonlit.com/scrivings/the-annotated-jepa/",
+      "reasonZh": "仿 Annotated Transformer 的逐行实现讲解"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "The Geometry of JEPA: What's Behind the Missing Patch?",
+      "author": "Sid Kiblawi",
+      "date": "—",
+      "lang": "en",
+      "url": "https://sidkiblawi.com/posts/the-geometry-of-jepa/",
+      "reasonZh": "几何视角理解 I-JEPA"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "JEPA from Scratch: Predicting in Latent Space",
+      "author": "sesen.ai",
+      "date": "—",
+      "lang": "en",
+      "url": "https://sesen.ai/blog/jepa-from-scratch-latent-space",
+      "reasonZh": "从零实现"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "I-JEPA: The First Human-Like Computer Vision Model",
+      "author": "AI Papers Academy",
+      "date": "2023",
+      "lang": "en",
+      "url": "https://aipapersacademy.com/i-jepa-a-human-like-computer-vision-model/",
+      "reasonZh": "论文精读"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "How Meta AI's Human-Like V-JEPA Works?",
+      "author": "AI Papers Academy",
+      "date": "2024",
+      "lang": "en",
+      "url": "https://aipapersacademy.com/v-jepa/",
+      "reasonZh": "论文精读"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "V-JEPA 2 explained: from I-JEPA to robot planning",
+      "author": "OpenRobotics",
+      "date": "2026-12-01",
+      "lang": "en",
+      "url": "https://www.openrobotics.dev/blog/v-jepa-2",
+      "reasonZh": "从 I-JEPA 到 V-JEPA 2.1 的机器人视角"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "LeCun's World Models: JEPA, LeJEPA, LeWorldModel & H-JEPA",
+      "author": "Yassine Alouini",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://yassinealouini.github.io/blog/posts/lecun-world-models.html",
+      "reasonZh": "2026 年新进展串讲"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "LeJEPA: Prediction Needs a Non-Collapsing Representation",
+      "author": "Alessio Borgi",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://alessioborgi.github.io/blog/jepa/lejepa/",
+      "reasonZh": "LeJEPA/SIGReg 解读"
+    },
+    {
+      "type": "aggregators",
+      "typeEn": "Paper Aggregators",
+      "typeZh": "论文聚合",
+      "title": "JEPA World：每篇 JEPA 论文的通俗摘要",
+      "author": "jepaworld.ai",
+      "date": "每日更新",
+      "lang": "en",
+      "url": "https://jepaworld.ai/papers/",
+      "reasonZh": "追踪新论文（AI 摘要，需核对原文）"
+    },
+    {
+      "type": "videos",
+      "typeEn": "Videos & Talks",
+      "typeZh": "视频讲座",
+      "title": "Self-Supervised Learning, JEPA, World Models, and the future of AI",
+      "author": "Yann LeCun",
+      "date": "—",
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=yUmDRxV0krg",
+      "reasonZh": "LeCun 系统阐述 JEPA 与世界模型"
+    },
+    {
+      "type": "videos",
+      "typeEn": "Videos & Talks",
+      "typeZh": "视频讲座",
+      "title": "Objective-Driven AI: Towards AI systems that can learn, remember, reason, and plan",
+      "author": "Yann LeCun",
+      "date": "2024",
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=MiqLoAZFRSE",
+      "reasonZh": "目标驱动 AI 与 AMI 架构"
+    },
+    {
+      "type": "videos",
+      "typeEn": "Videos & Talks",
+      "typeZh": "视频讲座",
+      "title": "JEPA - A Path Towards Autonomous Machine Intelligence (Paper Explained)",
+      "author": "Yannic Kilcher",
+      "date": "2022",
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=jSdHmImyUjk",
+      "reasonZh": "立场论文逐段讲解"
+    },
+    {
+      "type": "videos",
+      "typeEn": "Videos & Talks",
+      "typeZh": "视频讲座",
+      "title": "V-JEPA: Revisiting Feature Prediction ... (Explained)",
+      "author": "Yannic Kilcher",
+      "date": "2024",
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=7UkJPwz_N_0",
+      "reasonZh": "V-JEPA 讲解"
+    },
+    {
+      "type": "videos",
+      "typeEn": "Videos & Talks",
+      "typeZh": "视频讲座",
+      "title": "Lex Fridman Podcast #416：Yann LeCun",
+      "author": "Lex Fridman",
+      "date": "2024",
+      "lang": "en",
+      "url": "https://lexfridman.com/yann-lecun-3/",
+      "reasonZh": "LLM 局限与 JEPA 动机"
+    },
+    {
+      "type": "videos",
+      "typeEn": "Videos & Talks",
+      "typeZh": "视频讲座",
+      "title": "Yann LeCun's $1B Bet Against LLMs [Part 1]",
+      "author": "Welch Labs",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=kYkIdXwW2AE",
+      "reasonZh": "访谈 + 高质量可视化"
+    },
+    {
+      "type": "videos",
+      "typeEn": "Videos & Talks",
+      "typeZh": "视频讲座",
+      "title": "Yann LeCun's $1B Bet Against LLMs [Part 2]",
+      "author": "Welch Labs",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=v_jDvpEGTIg",
+      "reasonZh": "访谈 + 高质量可视化"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "盘点｜4年JEPA进化之路，12篇核心突破",
+      "author": "知乎",
+      "date": "2026",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/1994180751378367474",
+      "reasonZh": "中文脉络梳理"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "从理论到实践，解析JEPA",
+      "author": "知乎 · 周钰坤",
+      "date": "—",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/2032761050634909590",
+      "reasonZh": "理论到实践"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "JEPA：联合嵌入预测架构——通往世界模型的非生成之路",
+      "author": "知乎",
+      "date": "—",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/2074959211109278805",
+      "reasonZh": "入门科普"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "利用联合嵌入预测架构从图像中进行自监督学习（I-JEPA）",
+      "author": "知乎 · Johnson7788",
+      "date": "2023",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/639446627",
+      "reasonZh": "I-JEPA 论文中文导读"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "【论文精读】I-JEPA",
+      "author": "CSDN",
+      "date": "2024",
+      "lang": "zh",
+      "url": "https://blog.csdn.net/weixin_44934783/article/details/136463605",
+      "reasonZh": "I-JEPA 精读"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "Meta V-JEPA 2深度解读：1M小时视频训练出能规划的世界模型",
+      "author": "知乎",
+      "date": "2026",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/2050914060212949726",
+      "reasonZh": "V-JEPA 2 深度解读"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "V-JEPA && V-JEPA 2：基于特征空间的世界模型",
+      "author": "知乎",
+      "date": "2026",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/2002123612602273962",
+      "reasonZh": "视频 JEPA 串讲"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "LeJEPA 论文详解（最前沿——人工智能杰出论文详解）",
+      "author": "知乎",
+      "date": "2026",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/2004580643103868286",
+      "reasonZh": "LeJEPA 详解"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "SIGReg 详细理解 | LeJEPA",
+      "author": "知乎",
+      "date": "2026",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/2095180114770380368",
+      "reasonZh": "SIGReg 推导"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "杨立昆给世界模型补上了数学证明",
+      "author": "知乎",
+      "date": "2026",
+      "lang": "zh",
+      "url": "https://zhuanlan.zhihu.com/p/2054300645352591493",
+      "reasonZh": "2026 理论进展解读"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "联合嵌入预测架构（JEPA）：从理论构想到世界模型的实践之路",
+      "author": "CSDN",
+      "date": "2026",
+      "lang": "zh",
+      "url": "https://blog.csdn.net/lovely_yoshino/article/details/156492135",
+      "reasonZh": "全景式梳理"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "世界模型开始做减法？LeCun团队和清华团队给出两种思路",
+      "author": "腾讯新闻",
+      "date": "2026-03-24",
+      "lang": "zh",
+      "url": "https://news.qq.com/rain/a/20260324A05PPG00",
+      "reasonZh": "LeWM 等新闻解读"
+    },
+    {
+      "type": "zh-dives",
+      "typeEn": "Chinese Deep Dives",
+      "typeZh": "中文解读",
+      "title": "V-JEPA 2：自监督视频模型实现理解、预测与规划（中文页）",
+      "author": "alphaXiv",
+      "date": "—",
+      "lang": "zh",
+      "url": "https://www.alphaxiv.org/zh/abs/2506.09985",
+      "reasonZh": "论文中文摘要与讨论"
+    },
+    {
+      "type": "surveys",
+      "typeEn": "Surveys & Tutorials",
+      "typeZh": "综述/教程",
+      "title": "A Survey on Joint Embedding Predictive Architectures and World Models",
+      "author": "Brotee 等（SSRN）",
+      "date": "2025",
+      "lang": "en",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5772122",
+      "reasonZh": "综述 + 自动更新论文列表"
+    },
+    {
+      "type": "surveys",
+      "typeEn": "Surveys & Tutorials",
+      "typeZh": "综述/教程",
+      "title": "Tutorial on JEPA: Foundations, Applications, and Future Directions",
+      "author": "Monemi 等（ACM CSUR）",
+      "date": "2025–2026",
+      "lang": "en",
+      "url": "https://dl.acm.org/doi/10.1145/3872435",
+      "reasonZh": "教程型综述"
+    },
+    {
+      "type": "surveys",
+      "typeEn": "Surveys & Tutorials",
+      "typeZh": "综述/教程",
+      "title": "From Joint-Embedding Prediction to World Models: A Survey",
+      "author": "Song、Wang 等",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://catqing521.github.io/jepa-world-models-survey/dist/",
+      "reasonZh": "世界模型视角综述"
+    },
+    {
+      "type": "surveys",
+      "typeEn": "Surveys & Tutorials",
+      "typeZh": "综述/教程",
+      "title": "Predicting representations, modeling worlds, recovering causes",
+      "author": "Neurocomputing",
+      "date": "2026",
+      "lang": "en",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0925231226026779",
+      "reasonZh": "批判性综述"
+    },
+    {
+      "type": "lists",
+      "typeEn": "Curated Lists",
+      "typeZh": "资源列表",
+      "title": "Awesome JEPA（人工核验）",
+      "author": "AbdelStark",
+      "date": "2026-06",
+      "lang": "en",
+      "url": "https://github.com/AbdelStark/awesome-jepa",
+      "reasonZh": "高质量入口"
+    },
+    {
+      "type": "lists",
+      "typeEn": "Curated Lists",
+      "typeZh": "资源列表",
+      "title": "Awesome JEPA（每日自动更新，440+ 篇）",
+      "author": "AI-in-Transportation-Lab",
+      "date": "2026-12",
+      "lang": "en",
+      "url": "https://github.com/AI-in-Transportation-Lab/awesome-jepa",
+      "reasonZh": "追踪最新论文"
+    },
+    {
+      "type": "blogs",
+      "typeEn": "Technical Blogs",
+      "typeZh": "技术博客",
+      "title": "H-JEPA Source-Code Reading & Nine Critical Caveats",
+      "author": "Humanoid Hub",
+      "date": "2026-10",
+      "lang": "en",
+      "url": "https://humanoidpaper.co/en/knowledge/h-jepa",
+      "reasonZh": "AMI Labs 首个公开技术报告 H-JEPA 的源码精读与九大关键局限剖析"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "JEPA",
+      "fullEn": "Joint Embedding Predictive Architecture",
+      "descZh": "联合嵌入预测架构：在表示空间中由上下文表示预测目标表示"
+    },
+    {
+      "term": "H-JEPA",
+      "fullEn": "Hierarchical JEPA",
+      "descZh": "分层 JEPA：多层、多时间尺度的预测与规划（LeCun 2022 提出）"
+    },
+    {
+      "term": "I-JEPA",
+      "fullEn": "Image-based JEPA",
+      "descZh": "图像 JEPA（Assran et al., CVPR 2023）"
+    },
+    {
+      "term": "V-JEPA",
+      "fullEn": "Video JEPA",
+      "descZh": "视频 JEPA（Bardes et al., TMLR 2024）"
+    },
+    {
+      "term": "V-JEPA 2-AC",
+      "fullEn": "V-JEPA 2 Action-Conditioned",
+      "descZh": "V-JEPA 2 的动作条件世界模型版本"
+    },
+    {
+      "term": "MC-JEPA",
+      "fullEn": "Motion-Content JEPA",
+      "descZh": "运动与内容联合学习的 JEPA"
+    },
+    {
+      "term": "A-JEPA",
+      "fullEn": "Audio JEPA",
+      "descZh": "音频 JEPA"
+    },
+    {
+      "term": "VL-JEPA",
+      "fullEn": "Vision-Language JEPA",
+      "descZh": "视觉-语言 JEPA"
+    },
+    {
+      "term": "LLM-JEPA",
+      "fullEn": "Large Language Model JEPA",
+      "descZh": "把 JEPA 目标引入大语言模型训练"
+    },
+    {
+      "term": "LeJEPA",
+      "fullEn": "Latent-Euclidean JEPA",
+      "descZh": "以 SIGReg 约束潜嵌入为各向同性高斯的 JEPA"
+    },
+    {
+      "term": "LeWM",
+      "fullEn": "LeWorldModel",
+      "descZh": "端到端从像素训练的 JEPA 世界模型"
+    },
+    {
+      "term": "IWM",
+      "fullEn": "Image World Model",
+      "descZh": "图像世界模型：以变换为条件的 JEPA"
+    },
+    {
+      "term": "EB-JEPA",
+      "fullEn": "Energy-Based JEPA (library)",
+      "descZh": "Meta FAIR 的轻量能量式 JEPA 开源库"
+    },
+    {
+      "term": "PLDM",
+      "fullEn": "Planning with Latent Dynamics Models",
+      "descZh": "基于潜动力学模型的规划"
+    },
+    {
+      "term": "DINO-WM",
+      "fullEn": "DINO World Model",
+      "descZh": "基于冻结 DINOv2 特征的世界模型"
+    },
+    {
+      "term": "AMI",
+      "fullEn": "Advanced Machine Intelligence",
+      "descZh": "高级机器智能（LeCun 的目标，亦为 AMI Labs 名称来源）"
+    },
+    {
+      "term": "EBM",
+      "fullEn": "Energy-Based Model",
+      "descZh": "能量模型：用标量能量刻画输入兼容性"
+    },
+    {
+      "term": "SSL",
+      "fullEn": "Self-Supervised Learning",
+      "descZh": "自监督学习"
+    },
+    {
+      "term": "EMA",
+      "fullEn": "Exponential Moving Average",
+      "descZh": "指数滑动平均（目标编码器更新方式）"
+    },
+    {
+      "term": "SG",
+      "fullEn": "Stop-Gradient",
+      "descZh": "停止梯度：目标分支不回传梯度"
+    },
+    {
+      "term": "VICReg",
+      "fullEn": "Variance-Invariance-Covariance Regularization",
+      "descZh": "方差-不变性-协方差正则"
+    },
+    {
+      "term": "VCR",
+      "fullEn": "Variance-Covariance Regularization",
+      "descZh": "方差-协方差正则（VJ-VCR 等使用）"
+    },
+    {
+      "term": "SIGReg",
+      "fullEn": "Sketched Isotropic Gaussian Regularization",
+      "descZh": "草图化各向同性高斯正则：随机一维投影 + 正态性检验"
+    },
+    {
+      "term": "InfoNCE",
+      "fullEn": "Info Noise-Contrastive Estimation",
+      "descZh": "基于噪声对比估计的对比损失"
+    },
+    {
+      "term": "CPC",
+      "fullEn": "Contrastive Predictive Coding",
+      "descZh": "对比预测编码"
+    },
+    {
+      "term": "BYOL",
+      "fullEn": "Bootstrap Your Own Latent",
+      "descZh": "无负样本的自举潜表示学习"
+    },
+    {
+      "term": "MAE",
+      "fullEn": "Masked Autoencoder",
+      "descZh": "掩码自编码器（像素重建）"
+    },
+    {
+      "term": "MIM",
+      "fullEn": "Masked Image Modeling",
+      "descZh": "掩码图像建模"
+    },
+    {
+      "term": "DINO",
+      "fullEn": "self-DIstillation with NO labels",
+      "descZh": "无标签自蒸馏"
+    },
+    {
+      "term": "iBOT",
+      "fullEn": "image BERT pre-training with Online Tokenizer",
+      "descZh": "带在线分词器的图像 BERT 预训练"
+    },
+    {
+      "term": "MSN",
+      "fullEn": "Masked Siamese Networks",
+      "descZh": "掩码孪生网络"
+    },
+    {
+      "term": "JEA",
+      "fullEn": "Joint-Embedding Architecture",
+      "descZh": "联合嵌入架构（孪生/不变性方法）"
+    },
+    {
+      "term": "ViT",
+      "fullEn": "Vision Transformer",
+      "descZh": "视觉 Transformer"
+    },
+    {
+      "term": "MPC",
+      "fullEn": "Model Predictive Control",
+      "descZh": "模型预测控制（滚动时域规划）"
+    },
+    {
+      "term": "CEM",
+      "fullEn": "Cross-Entropy Method",
+      "descZh": "交叉熵法（基于采样的优化/规划）"
+    },
+    {
+      "term": "MPPI",
+      "fullEn": "Model Predictive Path Integral",
+      "descZh": "模型预测路径积分控制"
+    },
+    {
+      "term": "IDM",
+      "fullEn": "Inverse Dynamics Model",
+      "descZh": "逆动力学模型：由前后状态推断动作"
+    },
+    {
+      "term": "VoE",
+      "fullEn": "Violation of Expectation",
+      "descZh": "违背预期范式（发展心理学评测方法）"
+    },
+    {
+      "term": "VLM",
+      "fullEn": "Vision-Language Model",
+      "descZh": "视觉-语言模型"
+    },
+    {
+      "term": "VLA",
+      "fullEn": "Vision-Language-Action model",
+      "descZh": "视觉-语言-动作模型"
+    },
+    {
+      "term": "LLM",
+      "fullEn": "Large Language Model",
+      "descZh": "大语言模型"
+    },
+    {
+      "term": "MLLM",
+      "fullEn": "Multimodal Large Language Model",
+      "descZh": "多模态大语言模型"
+    },
+    {
+      "term": "RL",
+      "fullEn": "Reinforcement Learning",
+      "descZh": "强化学习"
+    },
+    {
+      "term": "TD",
+      "fullEn": "Temporal Difference",
+      "descZh": "时序差分学习"
+    },
+    {
+      "term": "MLM",
+      "fullEn": "Masked Language Modeling",
+      "descZh": "掩码语言建模"
+    },
+    {
+      "term": "NTP",
+      "fullEn": "Next-Token Prediction",
+      "descZh": "下一 token 预测"
+    },
+    {
+      "term": "MoE",
+      "fullEn": "Mixture of Experts",
+      "descZh": "混合专家"
+    },
+    {
+      "term": "AdaLN",
+      "fullEn": "Adaptive Layer Normalization",
+      "descZh": "自适应层归一化（条件注入方式）"
+    },
+    {
+      "term": "RoPE",
+      "fullEn": "Rotary Position Embedding",
+      "descZh": "旋转位置编码"
+    },
+    {
+      "term": "LoRA",
+      "fullEn": "Low-Rank Adaptation",
+      "descZh": "低秩适配微调"
+    },
+    {
+      "term": "PFN",
+      "fullEn": "Prior-data Fitted Network",
+      "descZh": "先验数据拟合网络"
+    },
+    {
+      "term": "BEV",
+      "fullEn": "Bird's-Eye View",
+      "descZh": "鸟瞰视角表示"
+    },
+    {
+      "term": "SAR",
+      "fullEn": "Synthetic Aperture Radar",
+      "descZh": "合成孔径雷达"
+    },
+    {
+      "term": "ATR",
+      "fullEn": "Automatic Target Recognition",
+      "descZh": "自动目标识别"
+    },
+    {
+      "term": "EO",
+      "fullEn": "Earth Observation",
+      "descZh": "对地观测"
+    },
+    {
+      "term": "CBIR",
+      "fullEn": "Content-Based Image Retrieval",
+      "descZh": "基于内容的图像检索"
+    },
+    {
+      "term": "EEG / ECG / fMRI",
+      "fullEn": "Electroencephalography / Electrocardiography / functional MRI",
+      "descZh": "脑电 / 心电 / 功能磁共振"
+    },
+    {
+      "term": "FAIR",
+      "fullEn": "Fundamental AI Research (Meta)",
+      "descZh": "Meta 基础人工智能研究院"
+    },
+    {
+      "term": "SSv2 / K400 / EK100 / IN-1K",
+      "fullEn": "Something-Something v2 / Kinetics-400 / EPIC-KITCHENS-100 / ImageNet-1K",
+      "descZh": "常用视频/图像基准缩写"
+    },
+    {
+      "term": "STA",
+      "fullEn": "Short-Term object interaction Anticipation",
+      "descZh": "短期物体交互预期（Ego4D 任务）"
+    },
+    {
+      "term": "ATE",
+      "fullEn": "Absolute Trajectory Error",
+      "descZh": "绝对轨迹误差"
+    },
+    {
+      "term": "RMSE",
+      "fullEn": "Root Mean Square Error",
+      "descZh": "均方根误差"
+    },
+    {
+      "term": "R@5",
+      "fullEn": "Recall at 5",
+      "descZh": "前 5 召回率"
+    },
+    {
+      "term": "mAP",
+      "fullEn": "mean Average Precision",
+      "descZh": "平均精度均值"
+    },
+    {
+      "term": "LiDAR（指标）",
+      "fullEn": "Linear Discriminant Analysis Rank",
+      "descZh": "Apple 提出的无标签表示质量指标（非激光雷达）"
+    },
+    {
+      "term": "TMLR",
+      "fullEn": "Transactions on Machine Learning Research",
+      "descZh": "机器学习研究汇刊"
+    },
+    {
+      "term": "CoRL",
+      "fullEn": "Conference on Robot Learning",
+      "descZh": "机器人学习会议"
+    }
+  ]
+}

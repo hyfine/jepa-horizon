@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use JEPA Horizon's curated dataset, taxonomy, or diagrams in your research or engineering, please cite it as below."
+title: "JEPA Horizon: An Evidence-Grounded Bilingual Atlas & Interactive Observatory of Joint Embedding Predictive Architectures and World Models (1993–2026)"
+type: dataset
+authors:
+  - alias: hyfine
+version: "2026.12.16"
+date-released: "2026-12-16"
+url: "https://hyfine.github.io/jepa-horizon/"
+repository-code: "https://github.com/hyfine/jepa-horizon"
+license: MIT
+keywords:
+  - JEPA
+  - Joint Embedding Predictive Architecture
+  - World Models
+  - Self-Supervised Learning
+  - V-JEPA
+  - LeJEPA
+  - SIGReg
+  - H-JEPA
+  - Representation Learning
