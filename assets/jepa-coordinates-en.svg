@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860" role="img" aria-label="Five Independent Coordinates to Read Any JEPA Paper">
+  <defs>
+    <style>
+      .co-s { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .co-f { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif; }
+      .co-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <linearGradient id="co-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060f1d"/>
+      <stop offset="100%" stop-color="#0c1b30"/>
+    </linearGradient>
+    <radialGradient id="co-glow" cx="84%" cy="14%" r="52%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="co-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12243b"/>
+      <stop offset="100%" stop-color="#0d1b2e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="860" rx="24" fill="url(#co-bg)"/>
+  <rect width="1280" height="860" rx="24" fill="url(#co-glow)"/>
+  <rect x="1" y="1" width="1278" height="858" rx="23" fill="none" stroke="#1f3650" stroke-width="1.5"/>
+
+  <text x="640" y="54" text-anchor="middle" class="co-f" fill="#f8fafc" font-size="30" font-weight="700">
+    Five Independent Coordinates to Read Any JEPA Paper
+  </text>
+  <text x="640" y="86" text-anchor="middle" class="co-s" fill="#95adc5" font-size="14.5">
+    Domain branch (A–F), anti-collapse objective, and world-model planning readiness are orthogonal — never conflate them.
+  </text>
+
+  <text x="36" y="132" class="co-m" fill="#2dd4bf" font-size="13" font-weight="800" letter-spacing="1.4">
+    1 · DOMAIN &amp; CANOPY BRANCH (A–F SIX TRUNKS)
+  </text>
+
+  
+    <g transform="translate(34, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#a78bfa"/>
+      <text x="18" y="36" class="co-m" fill="#a78bfa" font-size="24" font-weight="800">A</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">Theory &amp; Objectives</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">Energy &amp; Collapse</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">SIGReg · Identifiability</text>
+    </g>
+    <g transform="translate(238, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#38bdf8"/>
+      <text x="18" y="36" class="co-m" fill="#38bdf8" font-size="24" font-weight="800">B</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">Image &amp; Spatial</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">Multi-Block Masks</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">I-JEPA · IWM · Hiera</text>
+    </g>
+    <g transform="translate(442, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#2dd4bf"/>
+      <text x="18" y="36" class="co-m" fill="#2dd4bf" font-size="24" font-weight="800">C</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">Video &amp; Physics</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">90% Tube Masking</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">V-JEPA 2.1 · VoE 98%</text>
+    </g>
+    <g transform="translate(646, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#fbbf24"/>
+      <text x="18" y="36" class="co-m" fill="#fbbf24" font-size="24" font-weight="800">D</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">World Models</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">Action Rollout MPC</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">LeWM · H-JEPA · Drift</text>
+    </g>
+    <g transform="translate(850, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#f472b6"/>
+      <text x="18" y="36" class="co-m" fill="#f472b6" font-size="24" font-weight="800">E</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">Language &amp; VLM</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">Text-Embed Pred</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">VL-JEPA · StepJEPA</text>
+    </g>
+    <g transform="translate(1054, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#4ade80"/>
+      <text x="18" y="36" class="co-m" fill="#4ade80" font-size="24" font-weight="800">F</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">Science &amp; Cross</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">Noisy Signals</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">Brain · Echo · DNA · 6G</text>
+    </g>
+
+  
+    <g transform="translate(34, 336)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#38bdf8"/>
+      <text x="24" y="49" class="co-s" fill="#38bdf8" font-size="18" font-weight="750">2 · View Geometry (x, y, z)</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">What is masked or predicted, and what uncertainty does z carry?</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">Spatial blocks, 90% video tubes, 7-DoF actions (AdaLN), text queries, or stochastic latent z ~ p(z).</text>
+    </g>
+    <g transform="translate(34, 436)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#2dd4bf"/>
+      <text x="24" y="49" class="co-s" fill="#2dd4bf" font-size="18" font-weight="750">3 · Anti-Collapse Regime</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">How does the objective prevent constant, dimensional, or temporal collapse?</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">EMA+SG (V-JEPA 2.1), VICReg (PLDM), frozen teachers (SALT), InfoNCE (VL-JEPA), or provable SIGReg (LeJEPA/LeWM).</text>
+    </g>
+    <g transform="translate(34, 536)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#fbbf24"/>
+      <text x="24" y="49" class="co-s" fill="#fbbf24" font-size="18" font-weight="750">4 · Inference &amp; Action Loop</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">Does it stop at frozen probing, or close a Mode-2 planning / selective-decoding loop?</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">Attentive probe ≠ flat CEM rollout (&lt;25 steps) ≠ multi-timescale H-JEPA ≠ amortized proposers (WARP / INTACT).</text>
+    </g>
+    <g transform="translate(34, 636)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#f472b6"/>
+      <text x="24" y="49" class="co-s" fill="#f472b6" font-size="18" font-weight="750">5 · Evidence, Drift &amp; Budget</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">Do gains survive OOD rollouts, real-world diversity, and realistic GPU budgets?</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">Check sim saturation (JEPA-WMs), DROID slow-feature collapse (IDM), rollout decay (Drift-JEPA), and GPU scale.</text>
+    </g>
+
+  <line x1="34" y1="766" x2="1246" y2="766" stroke="#1c324a"/>
+  <text x="640" y="798" text-anchor="middle" class="co-s" fill="#b8cce0" font-size="14" font-weight="600">
+    I-JEPA (SSL) · V-JEPA 2.1 (Video &amp; Physics) · LeJEPA (Provable Reg) · VL-JEPA (Embedding VLM) · LeWM / H-JEPA (Latent Planning)
+  </text>
+  <text x="640" y="826" text-anchor="middle" class="co-m" fill="#7c96b0" font-size="12">
+    JEPA Horizon Original Coordinate System · Primary-source evidence &amp; explicit failure boundaries
+  </text>
+</svg>

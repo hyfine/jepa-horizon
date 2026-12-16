@@ -1,12 +1,6 @@
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b></p>
 
-<p align="center">
-  <a href="https://hyfine.github.io/jepa-horizon/">
-    <img src="assets/mark.svg" width="80" height="80" alt="JEPA Horizon emblem">
-  </a>
-</p>
-
-<h1 align="center">JEPA Horizon · 联合嵌入预测架构与世界模型全景观测台</h1>
+<a href="https://hyfine.github.io/jepa-horizon/"><img src="assets/jepa-hero-banner.svg" alt="JEPA Horizon — 在表示空间预测，主动丢弃噪声，在潜空间规划世界"></a>
 
 <!-- AUTO:BADGES:START -->
 <p align="center">
@@ -21,44 +15,51 @@
 <!-- AUTO:BADGES:END -->
 
 <p align="center">
-  <strong>在表示空间预测，主动丢弃不可预测的像素噪声，在潜空间中规划世界。</strong><br>
-  <em>面向 JEPA（Joint Embedding Predictive Architecture）与潜世界模型的循证双语全景图谱与交互式观测台（1993–2026）。</em>
+  <a href="https://hyfine.github.io/jepa-horizon/"><strong>🌐 打开交互式观测台</strong></a> ·
+  <a href="https://hyfine.github.io/jepa-horizon/#growth-tree-stage"><strong>🌳 活体 JEPA 生长演化树</strong></a> ·
+  <a href="https://hyfine.github.io/jepa-horizon/#arch-lab"><strong>⚡ 动态架构实验室</strong></a> ·
+  <a href="docs/papers/README.md"><strong>📖 6 篇原图论文精读（29 张原图）</strong></a> ·
+  <a href="docs/deep-dive-survey.zh-CN.md"><strong>📑 万字深度综述</strong></a> ·
+  <a href="CATALOG.md"><strong>📚 全量总目录（150 论文 · 66 仓库）</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://hyfine.github.io/jepa-horizon/"><strong>打开交互式观测台 →</strong></a> ·
-  <a href="https://hyfine.github.io/jepa-horizon/#arch-lab">动态架构实验室</a> ·
-  <a href="docs/papers/README.md">经典与前沿论文精读库（6 篇 · 29 张原图）</a> ·
-  <a href="CATALOG.md">全量总目录（150 论文 · 66 仓库）</a> ·
-  <a href="docs/deep-dive-survey.zh-CN.md">万字深度综述全文</a> ·
-  <a href="docs/architecture-guide.zh-CN.md">架构与工程实践指南</a> ·
-  <a href="docs/reading-roadmap.zh-CN.md">分层学习路线图</a> ·
-  <a href="#自动检索与日常更新ai-skill">AI 自动更新 Skill</a>
-</p>
+# JEPA Horizon · 联合嵌入预测架构与世界模型观测台
 
-[![JEPA 核心能量架构动态流图：上下文编码器 f_theta、条件变量 z、潜空间预测器 g_phi、目标编码器 EMA/SIGReg 与能量最小化。](assets/hero-jepa-core.svg)](https://hyfine.github.io/jepa-horizon/#arch-lab)
+> **面向 JEPA（Joint Embedding Predictive Architecture）与潜世界模型的一手循证观测台**：系统梳理从像素重建与手工增广到表示空间预测、单超参可证明防坍塌（`SIGReg`）以及多时间尺度分层规划（`H-JEPA`）的完整演进，涵盖 **150 篇核验论文**、**66 个实时核验开源仓库**、**15 大方法论家族**、**18 组公开权重**与 **6 篇带一手原图的里程碑深度精读** —— 零外部依赖、100% 离线可构建。
 
-> **为什么 JEPA 被称为自监督学习的第三大范式？** 生成式重建（MAE、像素世界模型）被迫为树叶纹理、散斑噪声和同义措辞耗费巨量算力；联合嵌入不变性方法（SimCLR、DINO）依赖手工数据增广，难以跨模态迁移。**JEPA 将预测完全放在学到的抽象表示空间内完成**——实现超 MAE 10 倍训练效率、零样本直觉物理涌现（IntPhys `98%`）、单卡像素端到端世界模型（`LeWM`）与真实机械臂零样本规划（`V-JEPA 2-AC`、`H-JEPA`）。[体验交互式架构实验室 →](https://hyfine.github.io/jepa-horizon/#arch-lab)
+### 10 秒快速导航
+
+| 如果你想…… | 直接前往 | 你将获得 |
+|---|---|---|
+| **一眼看清 JEPA 四年全景** | [交互式活体生长树](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [五大独立分析坐标](#视觉全景jepa-生长演化树与五大独立坐标) | 61 个核心里程碑沿 6 条主干（`A–F`）与 8 个纪元向上生长 + 拆解任意 JEPA 论文的 5 个正交坐标 |
+| **吃透核心公式与防坍塌机制** | [动态架构实验室](https://hyfine.github.io/jepa-horizon/#arch-lab) · [架构与工程指南](docs/architecture-guide.zh-CN.md) | 6 大蓝图实时动态切换、`SIGReg` PyTorch 示意代码与三指标坍塌诊断 |
+| **图文精读经典与前沿原论文** | [6 篇原图深度精读库](docs/papers/README.md) · [万字中文综述](docs/deep-dive-survey.zh-CN.md) | 29 张直接提取自 LeCun 2022 PDF 与 arXiv 原文的清晰原图（逐图标注完整出处） |
+| **挑选今天就能跑的开源代码与权重** | [66 个开源仓库与 18 组权重](https://hyfine.github.io/jepa-horizon/#ecosystem) · [全量总目录](CATALOG.md) | 实时 GitHub Star、开源协议与 `transformers` / `lejepa` / `H-JEPA` 60 秒上手代码 |
 
 ---
 
-## 为什么构建 JEPA Horizon
+## 视觉全景：JEPA 生长演化树与五大独立坐标
 
-自 Yann LeCun 2022 年 6 月发表 AMI 立场论文以来，JEPA 已爆发式扩展至 **15 个方法论家族**（覆盖图像、视频、具身世界模型、大语言模型潜推理、医学超声、基因组、遥感与 6G 无线），但研究者与工程师常面临四大痛点：
+前往 [交互式活体生长树](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) 点击 **▶ 生长回放**、按 `A–F` 六大主干或 `★5` 里程碑筛选，点击树冠上任意节点即可展开论文档案、代码链接与原图精读入口。
 
-1. **命名撞车严重**：`C-JEPA`、`S-JEPA`、`T-JEPA`、`H-JEPA`、`MJEPA`、`VJEPA` 各自指向 **2–3 篇完全不同的论文**，极易引用出错。
-2. **防坍塌路线快速演进**：从启发式 `EMA + Stop-Gradient`（`I-JEPA`/`V-JEPA 2.1`）、`VICReg`（`PLDM`）、冻结教师（`DINO-WM`/`SALT`）、`InfoNCE`（`VL-JEPA`），跃迁至单超参可证明的 `SIGReg`（`LeJEPA`/`LeWM`）与 `SADL` 几何修复。
-3. **长程规划的真实边界**：清晰区分短程 MPC（`V-JEPA 2-AC`）、25 步后展开坍塌（`Short Hops, Long Plans`）、分层子目标规划（`H-JEPA`）、摊销提议加速（`WARP-JEPA`）与漂移恢复训练（`Drift-JEPA`）。
-4. **告别过时的静态列表**：本项目采用 **零依赖单一数据源（SSOT）架构**，一条 `npm run build` 自动校验全部数据、生成 6 张动态 SVG、更新中英文 README、导出 JSON/CSV 并同步至 GitHub Pages 交互观测台，配套 **AI 自动全网检索更新 Skill** 持续演进。
+[![JEPA 活体生长演化树 · 六大主干全景图谱（1993 → 2026-12-16）。](assets/jepa-growth-tree-zh.svg)](https://hyfine.github.io/jepa-horizon/#growth-tree-stage)
 
-> **精选图文论文精读库（`docs/papers/`，收录 29 张带完整出处的原论文高清图）：**
-> - [**#1 Yann LeCun (2022) 立场论文精读**](docs/papers/lecun-2022-ami-jepa.md) — 截取 62 页 OpenReview 原稿 7 张经典图（六模块 AMI、Mode-2 规划、四类架构坍塌对比、JEPA 与非对比四准则、H-JEPA 蓝图）。
-> - [**#2 I-JEPA 精读（CVPR 2023）**](docs/papers/i-jepa-2023.md) — 3 张原论文图解析 Multi-Block 掩码与表示空间 vs 像素空间 26.2pp 消融差距。
-> - [**#3 V-JEPA 2 & 2-AC 精读（Meta FAIR 2025）**](docs/papers/v-jepa-2-2025.md) — 4 张原论文图拆解百万小时视频缩放、300M 块因果动作预测器与 Franka 真机零样本抓取。
-> - [**#4 LeJEPA & SIGReg 精读（2025-11）**](docs/papers/lejepa-sigreg-2025.md) — 4 张原论文图讲透单超参线性复杂度各向同性高斯正则与无标签模型选择。
-> - [**#5 VL-JEPA 精读（Meta FAIR 2025-12）**](docs/papers/vl-jepa-2025.md) — 3 张核心原图对比嵌入预测 vs Token 生成（少 50% 可训练参数、减少 2.85× 解码）。
-> - [**#6 2026 双雄精读：LeWM & AMI Labs H-JEPA**](docs/papers/h-jepa-lewm-2026.md) — 8 张原论文高清图深度联读单卡 15M 像素世界模型与三层分层长程规划（Visual AntMaze 18%→73.3%）。
-> — [进入完整论文精读索引 →](docs/papers/README.md)
+[![阅读任意 JEPA 论文的五个独立坐标：研究主干 A-F、视图几何与条件 z、防坍塌机制谱系、推理与行动闭环、证据边界与算力成本。](assets/jepa-coordinates-zh.svg)](https://hyfine.github.io/jepa-horizon/#coordinates)
+
+---
+
+## 精选原图论文深度精读库（29 张一手原论文高清图）
+
+[`docs/papers/`](docs/papers/README.md) 中每篇精读均将 OpenReview / arXiv 一手原图归档本地并严格标注作者、标题、会议年份、原图编号与出处链接：
+
+| # | 精读文档 | 核心论文 | 收录原论文图 |
+|---:|---|---|---|
+| 1 | [**Yann LeCun (2022) 立场论文精读**](docs/papers/lecun-2022-ami-jepa.md) | *A Path Towards Autonomous Machine Intelligence* (OpenReview v0.9.2) | **7 张 PDF 裁切原图**：六模块 AMI（Fig. 2）、Mode-2 规划（Fig. 4）、坍塌对比（Fig. 10）、JEPA 与四准则（Fig. 12–13）、H-JEPA（Fig. 15–16） |
+| 2 | [**I-JEPA 精读**](docs/papers/i-jepa-2023.md) | `arXiv:2301.08243` · CVPR 2023（Meta FAIR） | **3 张原图**：完整架构、Multi-Block 掩码示例、RCDM 预测器语义可视化 |
+| 3 | [**V-JEPA 2 &amp; 2-AC 精读**](docs/papers/v-jepa-2-2025.md) | `arXiv:2506.09985` · Meta FAIR（2025-06） | **4 张原图**：两阶段总览、300M 块因果动作预测器、MPC 规划、Franka 真机零样本抓取 |
+| 4 | [**LeJEPA &amp; SIGReg 精读**](docs/papers/lejepa-sigreg-2025.md) | `arXiv:2511.08544` · Balestriero &amp; LeCun（2025-11） | **4 张原图**：SIGReg 流形草图正则、训练损失-下游精度热力图、末层涌现物体分割 |
+| 5 | [**VL-JEPA 精读**](docs/papers/vl-jepa-2025.md) | `arXiv:2512.10942` · Meta FAIR / HKUST（2025-12） | **3 张原图**：与 Token VLM 架构对照、受控对比（少 50% 可训练参数）、2.85× 选择性解码 |
+| 6 | [**2026 双雄：LeWM &amp; AMI Labs H-JEPA**](docs/papers/h-jepa-lewm-2026.md) | `arXiv:2603.19312` &amp; `arXiv:2610.06805`（2026 前沿） | **8 张原图**：LeWM 极简双损失管线、世界模型分类、48× 规划与 Cube 展开 + H-JEPA 三层 AntMaze（18%→73.3%）、跨层抽象探测、代价热力图与 DROID IDM |
 
 ---
 
@@ -80,27 +81,13 @@
 
 ---
 
-## 自监督学习三大范式对比
+## 核心范式、防坍塌谱系与潜世界模型规划闭环
 
 [![自监督三大范式动态对比：JEA 不变性架构 vs 生成式像素重建 vs JEPA 潜空间预测。](assets/paradigm-triptych.svg)](https://hyfine.github.io/jepa-horizon/#arch-lab)
 
----
-
-## 2022–2026 多轨演化时间线
-
-[![JEPA 2022-2026 真实日历比例五轨演化泳道图。](assets/evolution-timeline.svg)](https://hyfine.github.io/jepa-horizon/#timeline)
-
-前往 [交互式时间线回放 →](https://hyfine.github.io/jepa-horizon/#timeline) 一键播放从 1993 孪生网络到 2026 年 12 月的 **60 个里程碑事件**。
-
----
-
-## 防坍塌谱系与潜世界模型规划闭环
-
 [![JEPA 防坍塌机制演进谱系动态图。](assets/anticollapse-spectrum.svg)](https://hyfine.github.io/jepa-horizon/#arch-lab)
 
-[![潜空间世界模型扁平 MPC 展开与 H-JEPA 三层分层自顶向下规划动态对比图。](assets/world-model-planning.svg)](https://hyfine.github.io/jepa-horizon/#design-space)
-
-完整数学推导、坍塌三指标诊断（逐维标准差 / 有效秩 / `LiDAR` / `SADL`）与 PyTorch 示意伪代码请阅读 [`docs/architecture-guide.zh-CN.md`](docs/architecture-guide.zh-CN.md) 与万字深度综述 [`docs/deep-dive-survey.zh-CN.md`](docs/deep-dive-survey.zh-CN.md)。
+[![潜空间世界模型扁平 MPC 展开与 H-JEPA 三层分层自顶向下规划动态对比图。](assets/world-model-planning.svg)](https://hyfine.github.io/jepa-horizon/#coordinates)
 
 ---
 
@@ -120,8 +107,6 @@
 | 9 | 2026 | [**LeWorldModel（LeWM）**](https://arxiv.org/abs/2603.19312) | F4 世界模型/规划/具身 | 首个从原始像素端到端稳定训练的 JEPA 世界模型（15M 参数、单 GPU、仅两项损失），规划最高提速 48 倍。 | [GitHub ↗](https://github.com/lucas-maes/le-wm) |
 | 10 | 2026 | [**H-JEPA（分层世界模型）**](https://arxiv.org/abs/2610.06805) | F4 世界模型/规划/具身 | AMI Labs 首个公开成果：端到端分层世界模型与自顶向下子目标规划，Visual AntMaze 成功率从 18% 跃升至 73.3%。 | [GitHub ↗](https://github.com/kevinghst/H-JEPA) |
 <!-- AUTO:TOP10:END -->
-
-前往 [交互式论文全景检索 →](https://hyfine.github.io/jepa-horizon/#papers) 或 [`CATALOG.md`](CATALOG.md) 按家族（`F0`–`F14`）、年份、谱系、推荐度与代码筛选全部 **150 篇核验论文**。
 
 ---
 
@@ -144,7 +129,7 @@
 | [**`facebookresearch/jepa-wms`**](https://github.com/facebookresearch/jepa-wms) | Meta FAIR | JEPA-WMs | **536** | `见仓库` | 世界模型设计消融与规划基线 |
 <!-- AUTO:TOP_REPOS:END -->
 
-[![JEPA 15 大方法论家族分布、逐年论文爆发曲线与 Top 开源仓库星标统计图。](assets/family-distribution.svg)](https://hyfine.github.io/jepa-horizon/#families)
+[![JEPA 15 大方法论家族分布、逐年论文爆发曲线与 Top 开源仓库星标统计图。](assets/family-distribution.svg)](https://hyfine.github.io/jepa-horizon/#ecosystem)
 
 ### 60 秒上手代码
 
@@ -166,32 +151,14 @@ python main_hjepa.py --config-name ant_hjepa_l3 seed=42
 
 ---
 
-## 可扩展架构与本地构建
-
-本仓库采用零外部依赖的 SSOT（Single Source of Truth）工程架构（`Node >= 20` 原生 ESM），后续补充任意新论文、新仓库、新权重只需更新 `data/` 中的 JSON/MJS，再执行构建即可自动同步全部产物：
-
-```bash
-# 校验数据并生成全部 6 张动态 SVG、bundle.js、CATALOG.md、术语表、JSON/CSV 及双语 README 自动区块
-npm run build
-
-# 校验构建一致性、运行单元测试与仓库链接健康检查
-npm run check && npm test && npm run audit:health
-```
-
----
-
 ## 自动检索与日常更新（AI Skill）
 
-仓库内置专用 AI Agent 自动维护 Skill —— **[`jepa-horizon-update`](.github/skills/jepa-horizon-update/SKILL.md)**（配套字段规范与审计清单见 [`references/update-checklist.md`](.github/skills/jepa-horizon-update/references/update-checklist.md)），支持 AI 编程助手自动完成：全网检索 `asOf` 之后的最新 arXiv JEPA 论文 / GitHub 新仓库 / 官方博客 → 通过 GitHub API 刷新仓库星标 → 写入双语 SSOT 数据 → 全局审计与重构 → 确定性重建全部动态 SVG、页面与文档 → 全量测试通过后提交推送。
+仓库内置专用 AI Agent 自动维护 Skill —— **[`jepa-horizon-update`](.github/skills/jepa-horizon-update/SKILL.md)**（字段规范见 [`references/update-checklist.md`](.github/skills/jepa-horizon-update/references/update-checklist.md)），一键驱动 AI 助手自动检索 `asOf` 以来最新 arXiv JEPA 论文与 GitHub 仓库、刷新实时 Star、补充原图深度精读、重建全部 11 张动态 SVG 与中英文文档并通过全量测试后自动推送。
 
 ```bash
-# 可选：安装到全局 Copilot CLI / VS Code 用户技能目录
-mkdir -p ~/.copilot/skills
-cp -r .github/skills/jepa-horizon-update ~/.copilot/skills/jepa-horizon-update
+# 本地校验 SSOT 数据并重建全部 11 张动态 SVG、观测台数据与文档
+npm run build && npm run check && npm test && npm run audit:health
 ```
-
-之后只需对 AI 助手说：
-> *「运行 `jepa-horizon-update`，检索 `asOf` 以来最新的 JEPA 论文、开源仓库与星标变化，更新数据与动态图，通过全部检查后推送。」*
 
 ---
 

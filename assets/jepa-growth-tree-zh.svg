@@ -1,0 +1,892 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1980 1320" width="1980" height="1320" role="img" aria-label="JEPA 活体生长演化树 · 六大主干全景图谱（1993 → 2026-12-16）">
+  <defs>
+    <style>
+      .gt-s { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .gt-f { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif; }
+      .gt-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes gtPulse { 0%,100% { opacity: 0.25; } 50% { opacity: 0.85; } }
+      .gt-pulse { animation: gtPulse 2.6s ease-in-out infinite; }
+      .gt-node { cursor: pointer; transition: opacity 0.2s; }
+    </style>
+    <linearGradient id="gt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060e1b"/>
+      <stop offset="55%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#071221"/>
+    </linearGradient>
+    <radialGradient id="gt-root-glow" cx="52.7%" cy="94%" r="32%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060e1b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gt-root-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d3138"/>
+      <stop offset="100%" stop-color="#172448"/>
+    </linearGradient>
+    <marker id="gt-axis-arr" viewBox="0 0 10 10" refX="5" refY="2" markerWidth="7" markerHeight="7" orient="0">
+      <path d="M1 9 L5 1 L9 9 z" fill="#2dd4bf"/>
+    </marker>
+    
+    <linearGradient id="gt-tr-A" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#a78bfa" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="gt-tr-B" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="gt-tr-C" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#2dd4bf" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="gt-tr-D" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#fbbf24" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="gt-tr-E" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#f472b6" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="gt-tr-F" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#4ade80" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0.98"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1980" height="1320" rx="24" fill="url(#gt-bg)"/>
+  <rect width="1980" height="1320" rx="24" fill="url(#gt-root-glow)"/>
+  <rect x="1" y="1" width="1978" height="1318" rx="23" fill="none" stroke="#1e3652" stroke-width="1.5"/>
+
+  <!-- Subtle energy contours radiating from the root seed -->
+  <g fill="none" stroke="#2dd4bf" opacity="0.11">
+    <ellipse cx="1044" cy="1236" rx="460" ry="70"/>
+    <ellipse cx="1044" cy="1236" rx="640" ry="102"/>
+  </g>
+
+  <!-- Clean Two-Line Editorial Header (Zero Collision!) -->
+  <text x="116" y="38" class="gt-f" fill="#f8fafc" font-size="25" font-weight="700">JEPA 活体生长演化树 · 六大主干全景图谱（1993 → 2026-12-16）</text>
+  <text x="116" y="64" class="gt-s" fill="#92abc4" font-size="13">从 1993 孪生网络与 LeCun 2022 立场论文生根发芽，经 8 个发表密度校准时间纪元生长为 150 篇核验文献（精选 61 个里程碑节点 · 发光环 = ★5 核心突破）</text>
+
+  <!-- Left Vertical Chronological Axis -->
+  <line x1="100" y1="1214" x2="100" y2="124" stroke="#2dd4bf" stroke-opacity="0.72" stroke-width="2.4" marker-end="url(#gt-axis-arr)"/>
+  <text x="55" y="114" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="12" font-weight="800" letter-spacing="1.4">时间 ↑</text>
+
+  <!-- Era Grid Lines & Pills -->
+  
+    <g>
+      <line x1="108" y1="1058" x2="1956" y2="1058" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="1046" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="1062.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">≤2022</text>
+    </g>
+    <g>
+      <line x1="108" y1="938" x2="1956" y2="938" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="926" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="942.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">2023</text>
+    </g>
+    <g>
+      <line x1="108" y1="848" x2="1956" y2="848" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="836" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="852.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">2024 H1</text>
+    </g>
+    <g>
+      <line x1="108" y1="748" x2="1956" y2="748" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="736" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="752.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">2024 H2</text>
+    </g>
+    <g>
+      <line x1="108" y1="652" x2="1956" y2="652" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="640" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="656.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">2025 H1</text>
+    </g>
+    <g>
+      <line x1="108" y1="522" x2="1956" y2="522" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="510" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="526.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">2025 H2</text>
+    </g>
+    <g>
+      <line x1="108" y1="352" x2="1956" y2="352" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="340" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="356.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">2026 H1</text>
+    </g>
+    <g>
+      <line x1="108" y1="158" x2="1956" y2="158" stroke="#1a3049" stroke-width="1.2" stroke-dasharray="6 7"/>
+      <rect x="16" y="146" width="78" height="24" rx="12" fill="#0d1d31" stroke="#223a56" stroke-width="1.2"/>
+      <text x="55" y="162.5" text-anchor="middle" class="gt-m" fill="#93adc7" font-size="11.5" font-weight="700">2026 H2</text>
+    </g>
+
+  <!-- 6 Organic Rising Trunks -->
+  
+    <g class="gt-trunk" data-trunk="A">
+      <path d="M 1044 1236 C 1044 1176 278 1196 278 1142 L 278 150"
+            fill="none" stroke="url(#gt-tr-A)" stroke-width="10.5" stroke-linecap="round"/>
+      <path d="M 268 158 L 278 136 L 288 158 Z" fill="#a78bfa" opacity="0.95"/>
+      <g transform="translate(278, 108)">
+        <rect x="-140" y="-23" width="280" height="46" rx="12" fill="#0d1e33" stroke="#a78bfa" stroke-width="1.7"/>
+        <rect x="-124" y="-23" width="48" height="3.5" rx="2" fill="#a78bfa"/>
+        <text x="0" y="-1" text-anchor="middle" class="gt-s" fill="#f8fafc" font-size="14.5" font-weight="800">
+          <tspan fill="#a78bfa">A · </tspan>理论与防坍塌目标
+        </text>
+        <text x="0" y="16" text-anchor="middle" class="gt-s" fill="#8ca6c0" font-size="10.5">能量模型 · SIGReg · 可辨识性</text>
+      </g>
+    </g>
+    <g class="gt-trunk" data-trunk="B">
+      <path d="M 1044 1236 C 1044 1176 590 1196 590 1142 L 590 150"
+            fill="none" stroke="url(#gt-tr-B)" stroke-width="10.5" stroke-linecap="round"/>
+      <path d="M 580 158 L 590 136 L 600 158 Z" fill="#38bdf8" opacity="0.95"/>
+      <g transform="translate(590, 108)">
+        <rect x="-140" y="-23" width="280" height="46" rx="12" fill="#0d1e33" stroke="#38bdf8" stroke-width="1.7"/>
+        <rect x="-124" y="-23" width="48" height="3.5" rx="2" fill="#38bdf8"/>
+        <text x="0" y="-1" text-anchor="middle" class="gt-s" fill="#f8fafc" font-size="14.5" font-weight="800">
+          <tspan fill="#38bdf8">B · </tspan>图像与空间视觉
+        </text>
+        <text x="0" y="16" text-anchor="middle" class="gt-s" fill="#8ca6c0" font-size="10.5">块掩码 · 变换世界模型 · 跨域检测</text>
+      </g>
+    </g>
+    <g class="gt-trunk" data-trunk="C">
+      <path d="M 1044 1236 C 1044 1176 902 1196 902 1142 L 902 150"
+            fill="none" stroke="url(#gt-tr-C)" stroke-width="10.5" stroke-linecap="round"/>
+      <path d="M 892 158 L 902 136 L 912 158 Z" fill="#2dd4bf" opacity="0.95"/>
+      <g transform="translate(902, 108)">
+        <rect x="-140" y="-23" width="280" height="46" rx="12" fill="#0d1e33" stroke="#2dd4bf" stroke-width="1.7"/>
+        <rect x="-124" y="-23" width="48" height="3.5" rx="2" fill="#2dd4bf"/>
+        <text x="0" y="-1" text-anchor="middle" class="gt-s" fill="#f8fafc" font-size="14.5" font-weight="800">
+          <tspan fill="#2dd4bf">C · </tspan>视频与直觉物理
+        </text>
+        <text x="0" y="16" text-anchor="middle" class="gt-s" fill="#8ca6c0" font-size="10.5">特征预测 · 物理直觉 · 缩放定律</text>
+      </g>
+    </g>
+    <g class="gt-trunk" data-trunk="D">
+      <path d="M 1044 1236 C 1044 1176 1214 1196 1214 1142 L 1214 150"
+            fill="none" stroke="url(#gt-tr-D)" stroke-width="10.5" stroke-linecap="round"/>
+      <path d="M 1204 158 L 1214 136 L 1224 158 Z" fill="#fbbf24" opacity="0.95"/>
+      <g transform="translate(1214, 108)">
+        <rect x="-140" y="-23" width="280" height="46" rx="12" fill="#0d1e33" stroke="#fbbf24" stroke-width="1.7"/>
+        <rect x="-124" y="-23" width="48" height="3.5" rx="2" fill="#fbbf24"/>
+        <text x="0" y="-1" text-anchor="middle" class="gt-s" fill="#f8fafc" font-size="14.5" font-weight="800">
+          <tspan fill="#fbbf24">D · </tspan>世界模型与长程规划
+        </text>
+        <text x="0" y="16" text-anchor="middle" class="gt-s" fill="#8ca6c0" font-size="10.5">单卡端到端 · 分层规划 · 具身控制</text>
+      </g>
+    </g>
+    <g class="gt-trunk" data-trunk="E">
+      <path d="M 1044 1236 C 1044 1176 1526 1196 1526 1142 L 1526 150"
+            fill="none" stroke="url(#gt-tr-E)" stroke-width="10.5" stroke-linecap="round"/>
+      <path d="M 1516 158 L 1526 136 L 1536 158 Z" fill="#f472b6" opacity="0.95"/>
+      <g transform="translate(1526, 108)">
+        <rect x="-140" y="-23" width="280" height="46" rx="12" fill="#0d1e33" stroke="#f472b6" stroke-width="1.7"/>
+        <rect x="-124" y="-23" width="48" height="3.5" rx="2" fill="#f472b6"/>
+        <text x="0" y="-1" text-anchor="middle" class="gt-s" fill="#f8fafc" font-size="14.5" font-weight="800">
+          <tspan fill="#f472b6">E · </tspan>语言潜推理与多模态
+        </text>
+        <text x="0" y="16" text-anchor="middle" class="gt-s" fill="#8ca6c0" font-size="10.5">嵌入预测 VLM · 步级潜推理</text>
+      </g>
+    </g>
+    <g class="gt-trunk" data-trunk="F">
+      <path d="M 1044 1236 C 1044 1176 1812 1196 1812 1142 L 1812 150"
+            fill="none" stroke="url(#gt-tr-F)" stroke-width="10.5" stroke-linecap="round"/>
+      <path d="M 1802 158 L 1812 136 L 1822 158 Z" fill="#4ade80" opacity="0.95"/>
+      <g transform="translate(1812, 108)">
+        <rect x="-140" y="-23" width="280" height="46" rx="12" fill="#0d1e33" stroke="#4ade80" stroke-width="1.7"/>
+        <rect x="-124" y="-23" width="48" height="3.5" rx="2" fill="#4ade80"/>
+        <text x="0" y="-1" text-anchor="middle" class="gt-s" fill="#f8fafc" font-size="14.5" font-weight="800">
+          <tspan fill="#4ade80">F · </tspan>跨模态科学、医疗与生成
+        </text>
+        <text x="0" y="16" text-anchor="middle" class="gt-s" fill="#8ca6c0" font-size="10.5">脑/心/超声/基因 · 音频 · 遥感 · 3D</text>
+      </g>
+    </g>
+
+  <!-- 61 Curated Method Twigs & Pills -->
+  
+    <g class="gt-node" data-paper-id="P004" data-trunk="A" data-date="2020-06-13" data-star="0">
+      <path d="M 273 1118.1 Q 266.0 1117.1 259 1112.1"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="1118.1" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="167.0" y="1097.1" width="92.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="176.0" y="1116.4" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">BYOL</text>
+      <rect x="223.0" y="1104.1" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="238.0" y="1115.1" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">DM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P009" data-trunk="A" data-date="2021-05-11" data-star="0">
+      <path d="M 283 1098.8 Q 290.0 1097.8 297 1092.8"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="1098.8" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="297.0" y="1077.8" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="306.0" y="1097.1" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">VICReg</text>
+      <rect x="359.0" y="1084.8" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="374.0" y="1095.8" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P015" data-trunk="A" data-date="2022-11-20" data-star="0">
+      <path d="M 273 1066.4 Q 266.0 1065.4 259 1060.4"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="1066.4" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="138.0" y="1045.4" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="147.0" y="1064.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">Slow Feat</text>
+      <rect x="223.0" y="1052.4" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="238.0" y="1063.4" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P017" data-trunk="B" data-date="2023-01-19" data-star="1">
+      <path d="M 585 1058.1 Q 578.0 1057.1 571 1052.1"
+            fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="1058.1" r="5.2" fill="#38bdf8" stroke="#38bdf8" stroke-width="2"/>
+      <circle cx="590" cy="1058.1" r="9.5" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="473.0" y="1037.1" width="98.0" height="30" rx="9"
+            fill="#12263f" stroke="#38bdf8" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="482.0" y="1056.4" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">I-JEPA</text>
+      <rect x="535.0" y="1044.1" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="550.0" y="1055.1" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P020" data-trunk="A" data-date="2023-06-05" data-star="0">
+      <path d="M 283 1012.9 Q 290.0 1011.9 297 1006.9"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="1012.9" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="297.0" y="991.9" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="306.0" y="1011.2" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">EBM Guide</text>
+      <rect x="382.0" y="998.9" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="397.0" y="1009.9" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P021" data-trunk="C" data-date="2023-07-24" data-star="0">
+      <path d="M 897 996.7 Q 890.0 995.7 883 990.7"
+            fill="none" stroke="#2dd4bf" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="996.7" r="3.6" fill="#091525" stroke="#2dd4bf" stroke-width="2"/>
+      
+      <rect x="777.0" y="975.7" width="106.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#2dd4bf" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="786.0" y="995.0" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">MC-JEPA</text>
+      <rect x="847.0" y="982.7" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="862.0" y="993.7" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P022" data-trunk="B" data-date="2023-07-31" data-star="0">
+      <path d="M 595 994.4 Q 602.0 993.4 609 988.4"
+            fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="994.4" r="3.6" fill="#091525" stroke="#38bdf8" stroke-width="2"/>
+      
+      <rect x="609.0" y="973.4" width="92.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="618.0" y="992.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">StoP</text>
+      <rect x="665.0" y="980.4" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="680.0" y="991.4" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P023" data-trunk="F" data-date="2023-09-27" data-star="0">
+      <path d="M 1807 975.3 Q 1800.0 974.3 1793 969.3"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="975.3" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1665.0" y="954.3" width="128.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1674.0" y="973.6" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">Graph-JEPA</text>
+      <rect x="1757.0" y="961.3" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1772.0" y="972.3" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P025" data-trunk="F" data-date="2023-11-27" data-star="0">
+      <path d="M 1817 955.2 Q 1824.0 954.2 1831 949.2"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="955.2" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1831.0" y="934.2" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1840.0" y="953.5" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">A-JEPA</text>
+      <rect x="1893.0" y="941.2" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1908.0" y="952.2" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P026" data-trunk="A" data-date="2023-12-07" data-star="0">
+      <path d="M 273 951.9 Q 266.0 950.9 259 945.9"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="951.9" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="167.0" y="930.9" width="92.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="176.0" y="950.2" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">LiDAR</text>
+      <rect x="223.0" y="937.9" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="238.0" y="948.9" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">APPL</text>
+    </g>
+    <g class="gt-node" data-paper-id="P027" data-trunk="C" data-date="2024-02-15" data-star="1">
+      <path d="M 907 921.6 Q 914.0 920.6 921 915.6"
+            fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="921.6" r="5.2" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2"/>
+      <circle cx="902" cy="921.6" r="9.5" fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="921.0" y="900.6" width="98.0" height="30" rx="9"
+            fill="#12263f" stroke="#2dd4bf" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="930.0" y="919.9" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">V-JEPA</text>
+      <rect x="983.0" y="907.6" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="998.0" y="918.6" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P028" data-trunk="B" data-date="2024-03-01" data-star="1">
+      <path d="M 585 914.2 Q 578.0 913.2 571 908.2"
+            fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="914.2" r="5.2" fill="#38bdf8" stroke="#38bdf8" stroke-width="2"/>
+      <circle cx="590" cy="914.2" r="9.5" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="479.0" y="893.2" width="92.0" height="30" rx="9"
+            fill="#12263f" stroke="#38bdf8" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="488.0" y="912.5" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">IWM</text>
+      <rect x="535.0" y="900.2" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="550.0" y="911.2" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P031" data-trunk="F" data-date="2024-04-25" data-star="0">
+      <path d="M 1807 886.8 Q 1800.0 885.8 1793 880.8"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="886.8" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1665.0" y="865.8" width="128.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1674.0" y="885.1" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">Point-JEPA</text>
+      <rect x="1757.0" y="872.8" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1772.0" y="883.8" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P034" data-trunk="B" data-date="2024-05-28" data-star="0">
+      <path d="M 595 870.4 Q 602.0 869.4 609 864.4"
+            fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="870.4" r="3.6" fill="#091525" stroke="#38bdf8" stroke-width="2"/>
+      
+      <rect x="609.0" y="849.4" width="113.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="618.0" y="868.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">DMT-JEPA</text>
+      <rect x="686.0" y="856.4" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="701.0" y="867.4" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">CMU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P036" data-trunk="A" data-date="2024-07-03" data-star="0">
+      <path d="M 283 852.9 Q 290.0 851.9 297 846.9"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="852.9" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="297.0" y="831.9" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="306.0" y="851.2" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">Imp. Bias</text>
+      <rect x="382.0" y="838.9" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="397.0" y="849.9" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">APPL</text>
+    </g>
+    <g class="gt-node" data-paper-id="P039" data-trunk="E" data-date="2024-09-09" data-star="0">
+      <path d="M 1521 815.7 Q 1514.0 814.7 1507 809.7"
+            fill="none" stroke="#f472b6" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="815.7" r="3.6" fill="#091525" stroke="#f472b6" stroke-width="2"/>
+      
+      <rect x="1401.0" y="794.7" width="106.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1410.0" y="814.0" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">M3-JEPA</text>
+      <rect x="1471.0" y="801.7" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1486.0" y="812.7" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P041" data-trunk="F" data-date="2024-09-28" data-star="1">
+      <path d="M 1817 805.4 Q 1824.0 804.4 1831 799.4"
+            fill="none" stroke="#4ade80" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="805.4" r="5.2" fill="#4ade80" stroke="#4ade80" stroke-width="2"/>
+      <circle cx="1812" cy="805.4" r="9.5" fill="none" stroke="#4ade80" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1831.0" y="784.4" width="128.0" height="30" rx="9"
+            fill="#12263f" stroke="#4ade80" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1840.0" y="803.7" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">Brain-JEPA</text>
+      <rect x="1923.0" y="791.4" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1938.0" y="802.4" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P043" data-trunk="F" data-date="2024-10-02" data-star="0">
+      <path d="M 1807 803.2 Q 1800.0 802.2 1793 797.2"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="803.2" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1695.0" y="782.2" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1704.0" y="801.5" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">D-JEPA</text>
+      <rect x="1757.0" y="789.2" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1772.0" y="800.2" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P044" data-trunk="F" data-date="2024-10-07" data-star="0">
+      <path d="M 1817 763.4 Q 1824.0 762.4 1831 757.4"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="763.4" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1831.0" y="742.4" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1840.0" y="761.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">T-JEPA</text>
+      <rect x="1893.0" y="749.4" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1908.0" y="760.4" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P046" data-trunk="A" data-date="2024-10-25" data-star="0">
+      <path d="M 273 790.6 Q 266.0 789.6 259 784.6"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="790.6" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="161.0" y="769.6" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="170.0" y="788.9" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">C-JEPA</text>
+      <rect x="223.0" y="776.6" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="238.0" y="787.6" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">CMU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P047" data-trunk="D" data-date="2024-11-07" data-star="1">
+      <path d="M 1209 783.5 Q 1202.0 782.5 1195 777.5"
+            fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="783.5" r="5.2" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="1214" cy="783.5" r="9.5" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1089.0" y="762.5" width="106.0" height="30" rx="9"
+            fill="#12263f" stroke="#fbbf24" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1098.0" y="781.8" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">DINO-WM</text>
+      <rect x="1159.0" y="769.5" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1174.0" y="780.5" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P048" data-trunk="C" data-date="2024-12-14" data-star="0">
+      <path d="M 897 763.3 Q 890.0 762.3 883 757.3"
+            fill="none" stroke="#2dd4bf" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="763.3" r="3.6" fill="#091525" stroke="#2dd4bf" stroke-width="2"/>
+      
+      <rect x="785.0" y="742.3" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#2dd4bf" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="794.0" y="761.6" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">VJ-VCR</text>
+      <rect x="847.0" y="749.3" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="862.0" y="760.3" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P049" data-trunk="F" data-date="2024-12-18" data-star="0">
+      <path d="M 1807 761.1 Q 1800.0 760.1 1793 755.1"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="761.1" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1695.0" y="740.1" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1704.0" y="759.4" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">AnySat</text>
+      <rect x="1757.0" y="747.1" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1772.0" y="758.1" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P051" data-trunk="F" data-date="2025-01-09" data-star="0">
+      <path d="M 1817 721.4 Q 1824.0 720.4 1831 715.4"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="721.4" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1831.0" y="700.4" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1840.0" y="719.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">AD-L-JEPA</text>
+      <rect x="1916.0" y="707.4" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1931.0" y="718.4" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P055" data-trunk="C" data-date="2025-02-17" data-star="1">
+      <path d="M 907 728.9 Q 914.0 727.9 921 722.9"
+            fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="728.9" r="5.2" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2"/>
+      <circle cx="902" cy="728.9" r="9.5" fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="921.0" y="707.9" width="136.0" height="30" rx="9"
+            fill="#12263f" stroke="#2dd4bf" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="930.0" y="727.2" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">IntPhys 98%</text>
+      <rect x="1021.0" y="714.9" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="1036.0" y="725.9" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P056" data-trunk="D" data-date="2025-02-20" data-star="0">
+      <path d="M 1219 727.3 Q 1226.0 726.3 1233 721.3"
+            fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="727.3" r="3.6" fill="#091525" stroke="#fbbf24" stroke-width="2"/>
+      
+      <rect x="1233.0" y="706.3" width="92.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#fbbf24" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1242.0" y="725.6" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">PLDM</text>
+      <rect x="1289.0" y="713.3" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1304.0" y="724.3" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P058" data-trunk="E" data-date="2025-03-09" data-star="0">
+      <path d="M 1531 718.3 Q 1538.0 717.3 1545 712.3"
+            fill="none" stroke="#f472b6" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="718.3" r="3.6" fill="#091525" stroke="#f472b6" stroke-width="2"/>
+      
+      <rect x="1545.0" y="697.3" width="106.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1554.0" y="716.6" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">TI-JEPA</text>
+      <rect x="1615.0" y="704.3" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1630.0" y="715.3" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P061" data-trunk="B" data-date="2025-05-06" data-star="0">
+      <path d="M 585 687.3 Q 578.0 686.3 571 681.3"
+            fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="687.3" r="3.6" fill="#091525" stroke="#38bdf8" stroke-width="2"/>
+      
+      <rect x="458.0" y="666.3" width="113.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="467.0" y="685.6" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">seq-JEPA</text>
+      <rect x="535.0" y="673.3" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="550.0" y="684.3" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P062" data-trunk="C" data-date="2025-06-11" data-star="1">
+      <path d="M 897 668.1 Q 890.0 667.1 883 662.1"
+            fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="668.1" r="5.2" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2"/>
+      <circle cx="902" cy="668.1" r="9.5" fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="770.0" y="647.1" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#2dd4bf" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="779.0" y="666.4" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">V-JEPA 2</text>
+      <rect x="847.0" y="654.1" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="862.0" y="665.1" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P068" data-trunk="E" data-date="2025-09-11" data-star="1">
+      <path d="M 1521 606.9 Q 1514.0 605.9 1507 600.9"
+            fill="none" stroke="#f472b6" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="606.9" r="5.2" fill="#f472b6" stroke="#f472b6" stroke-width="2"/>
+      <circle cx="1526" cy="606.9" r="9.5" fill="none" stroke="#f472b6" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1394.0" y="585.9" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#f472b6" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1403.0" y="605.2" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">LLM-JEPA</text>
+      <rect x="1471.0" y="592.9" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1486.0" y="603.9" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P071" data-trunk="F" data-date="2025-09-27" data-star="0">
+      <path d="M 1807 595.5 Q 1800.0 594.5 1793 589.5"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="595.5" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1687.0" y="574.5" width="106.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1696.0" y="593.8" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">WavJEPA</text>
+      <rect x="1757.0" y="581.5" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1772.0" y="592.5" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P072" data-trunk="C" data-date="2025-09-29" data-star="0">
+      <path d="M 907 594.1 Q 914.0 593.1 921 588.1"
+            fill="none" stroke="#2dd4bf" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="594.1" r="3.6" fill="#091525" stroke="#2dd4bf" stroke-width="2"/>
+      
+      <rect x="921.0" y="573.1" width="92.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#2dd4bf" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="930.0" y="592.4" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">SALT</text>
+      <rect x="977.0" y="580.1" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="992.0" y="591.1" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">APPL</text>
+    </g>
+    <g class="gt-node" data-paper-id="P074" data-trunk="D" data-date="2025-10-01" data-star="0">
+      <path d="M 1209 592.6 Q 1202.0 591.6 1195 586.6"
+            fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="592.6" r="3.6" fill="#091525" stroke="#fbbf24" stroke-width="2"/>
+      
+      <rect x="1089.0" y="571.6" width="106.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#fbbf24" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1098.0" y="590.9" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">TD-JEPA</text>
+      <rect x="1159.0" y="578.6" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1174.0" y="589.6" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P078" data-trunk="A" data-date="2025-11-11" data-star="1">
+      <path d="M 283 563.5 Q 290.0 562.5 297 557.5"
+            fill="none" stroke="#a78bfa" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="563.5" r="5.2" fill="#a78bfa" stroke="#a78bfa" stroke-width="2"/>
+      <circle cx="278" cy="563.5" r="9.5" fill="none" stroke="#a78bfa" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="297.0" y="542.5" width="98.0" height="30" rx="9"
+            fill="#12263f" stroke="#a78bfa" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="306.0" y="561.8" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">LeJEPA</text>
+      <rect x="359.0" y="549.5" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="374.0" y="560.5" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P080" data-trunk="B" data-date="2025-11-21" data-star="0">
+      <path d="M 595 556.4 Q 602.0 555.4 609 550.4"
+            fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="556.4" r="3.6" fill="#091525" stroke="#38bdf8" stroke-width="2"/>
+      
+      <rect x="609.0" y="535.4" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="618.0" y="554.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">DSeq-JEPA</text>
+      <rect x="694.0" y="542.4" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="709.0" y="553.4" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P084" data-trunk="E" data-date="2025-12-11" data-star="1">
+      <path d="M 1531 542.2 Q 1538.0 541.2 1545 536.2"
+            fill="none" stroke="#f472b6" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="542.2" r="5.2" fill="#f472b6" stroke="#f472b6" stroke-width="2"/>
+      <circle cx="1526" cy="542.2" r="9.5" fill="none" stroke="#f472b6" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1545.0" y="521.2" width="106.0" height="30" rx="9"
+            fill="#12263f" stroke="#f472b6" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1554.0" y="540.5" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">VL-JEPA</text>
+      <rect x="1615.0" y="528.2" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1630.0" y="539.2" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P086" data-trunk="E" data-date="2025-12-22" data-star="0">
+      <path d="M 1521 534.4 Q 1514.0 533.4 1507 528.4"
+            fill="none" stroke="#f472b6" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="534.4" r="3.6" fill="#091525" stroke="#f472b6" stroke-width="2"/>
+      
+      <rect x="1394.0" y="513.4" width="113.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1403.0" y="532.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">Reasoner</text>
+      <rect x="1471.0" y="520.4" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1486.0" y="531.4" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P088" data-trunk="D" data-date="2025-12-30" data-star="1">
+      <path d="M 1219 528.7 Q 1226.0 527.7 1233 522.7"
+            fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="528.7" r="5.2" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="1214" cy="528.7" r="9.5" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1233.0" y="507.7" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#fbbf24" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1242.0" y="527.0" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">JEPA-WMs</text>
+      <rect x="1310.0" y="514.7" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1325.0" y="525.7" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P091" data-trunk="E" data-date="2026-01-01" data-star="0">
+      <path d="M 1531 500.2 Q 1538.0 499.2 1545 494.2"
+            fill="none" stroke="#f472b6" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="500.2" r="3.6" fill="#091525" stroke="#f472b6" stroke-width="2"/>
+      
+      <rect x="1545.0" y="479.2" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1554.0" y="498.5" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">BERT-JEPA</text>
+      <rect x="1630.0" y="486.2" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1645.0" y="497.2" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P097" data-trunk="F" data-date="2026-02-02" data-star="1">
+      <path d="M 1817 497.8 Q 1824.0 496.8 1831 491.8"
+            fill="none" stroke="#4ade80" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="497.8" r="5.2" fill="#4ade80" stroke="#4ade80" stroke-width="2"/>
+      <circle cx="1812" cy="497.8" r="9.5" fill="none" stroke="#4ade80" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1831.0" y="476.8" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#4ade80" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1840.0" y="496.1" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">EchoJEPA</text>
+      <rect x="1908.0" y="483.8" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1923.0" y="494.8" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">UHN</text>
+    </g>
+    <g class="gt-node" data-paper-id="P099" data-trunk="A" data-date="2026-02-03" data-star="0">
+      <path d="M 273 496.8 Q 266.0 495.8 259 490.8"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="496.8" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="153.0" y="475.8" width="106.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="162.0" y="495.1" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">EB-JEPA</text>
+      <rect x="223.0" y="482.8" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="238.0" y="493.8" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P101" data-trunk="D" data-date="2026-02-10" data-star="0">
+      <path d="M 1209 490.2 Q 1202.0 489.2 1195 484.2"
+            fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="490.2" r="3.6" fill="#091525" stroke="#fbbf24" stroke-width="2"/>
+      
+      <rect x="1082.0" y="469.2" width="113.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#fbbf24" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1091.0" y="488.5" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">VLA-JEPA</text>
+      <rect x="1159.0" y="476.2" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1174.0" y="487.2" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P102" data-trunk="D" data-date="2026-02-11" data-star="0">
+      <path d="M 1219 486.7 Q 1226.0 485.7 1233 480.7"
+            fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="486.7" r="3.6" fill="#091525" stroke="#fbbf24" stroke-width="2"/>
+      
+      <rect x="1233.0" y="465.7" width="136.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#fbbf24" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1242.0" y="485.0" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">Causal-JEPA</text>
+      <rect x="1333.0" y="472.7" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1348.0" y="483.7" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P103" data-trunk="F" data-date="2026-02-19" data-star="0">
+      <path d="M 1807 481.7 Q 1800.0 480.7 1793 475.7"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="481.7" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1680.0" y="460.7" width="113.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1689.0" y="480.0" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">JEPA-DNA</text>
+      <rect x="1757.0" y="467.7" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1772.0" y="478.7" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">NVDA</text>
+    </g>
+    <g class="gt-node" data-paper-id="P108" data-trunk="D" data-date="2026-03-13" data-star="1">
+      <path d="M 1209 448.2 Q 1202.0 447.2 1195 442.2"
+            fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="448.2" r="5.2" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="1214" cy="448.2" r="9.5" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1082.0" y="427.2" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#fbbf24" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1091.0" y="446.5" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">LeWM 15M</text>
+      <rect x="1159.0" y="434.2" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1174.0" y="445.2" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">MILA</text>
+    </g>
+    <g class="gt-node" data-paper-id="P109" data-trunk="C" data-date="2026-03-15" data-star="1">
+      <path d="M 897 459.1 Q 890.0 458.1 883 453.1"
+            fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="459.1" r="5.2" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2"/>
+      <circle cx="902" cy="459.1" r="9.5" fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="755.0" y="438.1" width="128.0" height="30" rx="9"
+            fill="#12263f" stroke="#2dd4bf" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="764.0" y="457.4" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">V-JEPA 2.1</text>
+      <rect x="847.0" y="445.1" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="862.0" y="456.1" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P115" data-trunk="B" data-date="2026-05-05" data-star="0">
+      <path d="M 585 410.9 Q 578.0 409.9 571 404.9"
+            fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="410.9" r="3.6" fill="#091525" stroke="#38bdf8" stroke-width="2"/>
+      
+      <rect x="465.0" y="389.9" width="106.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="474.0" y="409.2" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">TC-JEPA</text>
+      <rect x="535.0" y="396.9" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="550.0" y="407.9" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">APPL</text>
+    </g>
+    <g class="gt-node" data-paper-id="P118" data-trunk="E" data-date="2026-05-24" data-star="0">
+      <path d="M 1521 392.9 Q 1514.0 391.9 1507 386.9"
+            fill="none" stroke="#f472b6" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="392.9" r="3.6" fill="#091525" stroke="#f472b6" stroke-width="2"/>
+      
+      <rect x="1386.0" y="371.9" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1395.0" y="391.2" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">DLLM-JEPA</text>
+      <rect x="1471.0" y="378.9" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1486.0" y="389.9" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P119" data-trunk="A" data-date="2026-05-25" data-star="1">
+      <path d="M 283 392.0 Q 290.0 391.0 297 386"
+            fill="none" stroke="#a78bfa" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="392.0" r="5.2" fill="#a78bfa" stroke="#a78bfa" stroke-width="2"/>
+      <circle cx="278" cy="392.0" r="9.5" fill="none" stroke="#a78bfa" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="297.0" y="371.0" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#a78bfa" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="306.0" y="390.3" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">Identif.</text>
+      <rect x="374.0" y="378.0" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="389.0" y="389.0" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">AMI</text>
+    </g>
+    <g class="gt-node" data-paper-id="P122" data-trunk="F" data-date="2026-06-23" data-star="0">
+      <path d="M 1817 364.6 Q 1824.0 363.6 1831 358.6"
+            fill="none" stroke="#4ade80" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1812" cy="364.6" r="3.6" fill="#091525" stroke="#4ade80" stroke-width="2"/>
+      
+      <rect x="1831.0" y="343.6" width="92.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#4ade80" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1840.0" y="362.9" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">MJEPA</text>
+      <rect x="1887.0" y="350.6" width="30" height="16" rx="4.5" fill="#4ade80" fill-opacity="0.18"/>
+      <text x="1902.0" y="361.6" text-anchor="middle" class="gt-m" fill="#4ade80" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P127" data-trunk="D" data-date="2026-07-28" data-star="0">
+      <path d="M 1219 329.4 Q 1226.0 328.4 1233 323.4"
+            fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="329.4" r="3.6" fill="#091525" stroke="#fbbf24" stroke-width="2"/>
+      
+      <rect x="1233.0" y="308.4" width="98.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#fbbf24" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1242.0" y="327.7" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">INTACT</text>
+      <rect x="1295.0" y="315.4" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1310.0" y="326.4" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">ZJU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P132" data-trunk="C" data-date="2026-09-20" data-star="0">
+      <path d="M 907 272.1 Q 914.0 271.1 921 266.1"
+            fill="none" stroke="#2dd4bf" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="272.1" r="3.6" fill="#091525" stroke="#2dd4bf" stroke-width="2"/>
+      
+      <rect x="921.0" y="251.1" width="128.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#2dd4bf" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="930.0" y="270.4" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">MotionJEPA</text>
+      <rect x="1013.0" y="258.1" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="1028.0" y="269.1" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P137" data-trunk="D" data-date="2026-10-05" data-star="1">
+      <path d="M 1209 256.2 Q 1202.0 255.2 1195 250.2"
+            fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="256.2" r="5.2" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="1214" cy="256.2" r="9.5" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1067.0" y="235.2" width="128.0" height="30" rx="9"
+            fill="#12263f" stroke="#fbbf24" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1076.0" y="254.5" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">H-JEPA 73%</text>
+      <rect x="1159.0" y="242.2" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1174.0" y="253.2" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">AMI</text>
+    </g>
+    <g class="gt-node" data-paper-id="P138" data-trunk="D" data-date="2026-10-07" data-star="1">
+      <path d="M 1219 254.1 Q 1226.0 253.1 1233 248.1"
+            fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="254.1" r="5.2" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="1214" cy="254.1" r="9.5" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1233.0" y="233.1" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#fbbf24" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1242.0" y="252.4" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">RoboJEPA</text>
+      <rect x="1310.0" y="240.1" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1325.0" y="251.1" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">META</text>
+    </g>
+    <g class="gt-node" data-paper-id="P141" data-trunk="A" data-date="2026-10-29" data-star="0">
+      <path d="M 273 230.8 Q 266.0 229.8 259 224.8"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="230.8" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="146.0" y="209.8" width="113.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="155.0" y="229.1" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">Platonic</text>
+      <rect x="223.0" y="216.8" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="238.0" y="227.8" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P148" data-trunk="D" data-date="2026-11-07" data-star="0">
+      <path d="M 1209 214.2 Q 1202.0 213.2 1195 208.2"
+            fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="214.2" r="3.6" fill="#091525" stroke="#fbbf24" stroke-width="2"/>
+      
+      <rect x="1074.0" y="193.2" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#fbbf24" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="1083.0" y="212.5" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">WARP-JEPA</text>
+      <rect x="1159.0" y="200.2" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1174.0" y="211.2" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P143" data-trunk="A" data-date="2026-11-16" data-star="0">
+      <path d="M 283 211.7 Q 290.0 210.7 297 205.7"
+            fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="278" cy="211.7" r="3.6" fill="#091525" stroke="#a78bfa" stroke-width="2"/>
+      
+      <rect x="297.0" y="190.7" width="92.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="306.0" y="210.0" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">SADL</text>
+      <rect x="353.0" y="197.7" width="30" height="16" rx="4.5" fill="#a78bfa" fill-opacity="0.18"/>
+      <text x="368.0" y="208.7" text-anchor="middle" class="gt-m" fill="#a78bfa" font-size="8.2" font-weight="800">ZJU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P145" data-trunk="E" data-date="2026-11-30" data-star="1">
+      <path d="M 1531 196.9 Q 1538.0 195.9 1545 190.9"
+            fill="none" stroke="#f472b6" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1526" cy="196.9" r="5.2" fill="#f472b6" stroke="#f472b6" stroke-width="2"/>
+      <circle cx="1526" cy="196.9" r="9.5" fill="none" stroke="#f472b6" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1545.0" y="175.9" width="113.0" height="30" rx="9"
+            fill="#12263f" stroke="#f472b6" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1554.0" y="195.2" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">StepJEPA</text>
+      <rect x="1622.0" y="182.9" width="30" height="16" rx="4.5" fill="#f472b6" fill-opacity="0.18"/>
+      <text x="1637.0" y="193.9" text-anchor="middle" class="gt-m" fill="#f472b6" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P149" data-trunk="B" data-date="2026-12-03" data-star="0">
+      <path d="M 595 193.7 Q 602.0 192.7 609 187.7"
+            fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="590" cy="193.7" r="3.6" fill="#091525" stroke="#38bdf8" stroke-width="2"/>
+      
+      <rect x="609.0" y="172.7" width="121.0" height="30" rx="9"
+            fill="#0c1b2e" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.68"/>
+      <text x="618.0" y="192.0" class="gt-s" fill="#dce8f5" font-size="11" font-weight="600">HieraJEPA</text>
+      <rect x="694.0" y="179.7" width="30" height="16" rx="4.5" fill="#38bdf8" fill-opacity="0.18"/>
+      <text x="709.0" y="190.7" text-anchor="middle" class="gt-m" fill="#38bdf8" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+    <g class="gt-node" data-paper-id="P146" data-trunk="C" data-date="2026-12-03" data-star="1">
+      <path d="M 897 193.7 Q 890.0 192.7 883 187.7"
+            fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="902" cy="193.7" r="5.2" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="2"/>
+      <circle cx="902" cy="193.7" r="9.5" fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="777.0" y="172.7" width="106.0" height="30" rx="9"
+            fill="#12263f" stroke="#2dd4bf" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="786.0" y="192.0" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">LeVJEPA</text>
+      <rect x="847.0" y="179.7" width="30" height="16" rx="4.5" fill="#2dd4bf" fill-opacity="0.18"/>
+      <text x="862.0" y="190.7" text-anchor="middle" class="gt-m" fill="#2dd4bf" font-size="8.2" font-weight="800">NYU</text>
+    </g>
+    <g class="gt-node" data-paper-id="P150" data-trunk="D" data-date="2026-12-14" data-star="1">
+      <path d="M 1219 182.0 Q 1226.0 181.0 1233 176"
+            fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-opacity="0.88" stroke-linecap="round"/>
+      <circle cx="1214" cy="182.0" r="5.2" fill="#fbbf24" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="1214" cy="182.0" r="9.5" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.45" class="gt-pulse"/>
+      <rect x="1233.0" y="161.0" width="128.0" height="30" rx="9"
+            fill="#12263f" stroke="#fbbf24" stroke-width="1.9" stroke-opacity="0.98"/>
+      <text x="1242.0" y="180.3" class="gt-s" fill="#ffffff" font-size="11.6" font-weight="750">Drift-JEPA</text>
+      <rect x="1325.0" y="168.0" width="30" height="16" rx="4.5" fill="#fbbf24" fill-opacity="0.18"/>
+      <text x="1340.0" y="179.0" text-anchor="middle" class="gt-m" fill="#fbbf24" font-size="8.2" font-weight="800">COMM</text>
+    </g>
+
+  <!-- Root Seed Pedestal -->
+  <g transform="translate(1044, 1236)">
+    <rect x="-476" y="-38" width="952" height="74" rx="18" fill="url(#gt-root-card)" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="0" y="-8" text-anchor="middle" class="gt-s" fill="#ffffff" font-size="16" font-weight="800">
+      思想根基：1993 Siamese → 2018 CPC → 2020 BYOL → 2021 VICReg → 2022-06 Yann LeCun AMI 立场论文
+    </text>
+    <text x="0" y="18" text-anchor="middle" class="gt-m" fill="#99f6e4" font-size="12">
+      核心主张：放弃像素/Token 重建，以能量模型在学到的抽象表示空间中预测并规划 · 分支表达研究谱系归类
+    </text>
+  </g>
+
+  <!-- Legend Footer -->
+  <text x="1952" y="1296" text-anchor="end" class="gt-m" fill="#64748b" font-size="11">
+    META=FAIR · AMI=AMI Labs · NYU=LeCun/Balestriero · APPL=Apple MLR · ZJU=3DV · NVDA=BioNeMo · MILA=Mila
+  </text>
+</svg>

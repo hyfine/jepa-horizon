@@ -1,12 +1,6 @@
-<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文 →</a></p>
 
-<p align="center">
-  <a href="https://hyfine.github.io/jepa-horizon/">
-    <img src="assets/mark.svg" width="80" height="80" alt="JEPA Horizon emblem">
-  </a>
-</p>
-
-<h1 align="center">JEPA Horizon</h1>
+<a href="https://hyfine.github.io/jepa-horizon/"><img src="assets/jepa-hero-banner.svg" alt="JEPA Horizon — Predict in representation space, discard pixel noise, plan in latent worlds"></a>
 
 <!-- AUTO:BADGES:START -->
 <p align="center">
@@ -21,44 +15,50 @@
 <!-- AUTO:BADGES:END -->
 
 <p align="center">
-  <strong>Predict in representation space. Discard unpredictable pixel noise. Plan inside latent world models.</strong><br>
-  <em>An evidence-grounded bilingual atlas &amp; interactive observatory of Joint Embedding Predictive Architectures (JEPA) and World Models (1993–2026).</em>
+  <a href="https://hyfine.github.io/jepa-horizon/"><strong>🌐 Live Interactive Observatory</strong></a> ·
+  <a href="https://hyfine.github.io/jepa-horizon/#growth-tree-stage"><strong>🌳 Interactive Growth Tree</strong></a> ·
+  <a href="https://hyfine.github.io/jepa-horizon/#arch-lab"><strong>⚡ Architecture Lab</strong></a> ·
+  <a href="docs/papers/README.md"><strong>📖 6 Illustrated Deep Dives (29 Orig. Figs)</strong></a> ·
+  <a href="CATALOG.md"><strong>📚 Master Catalog (150 Papers · 66 Repos)</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://hyfine.github.io/jepa-horizon/"><strong>Open Interactive Observatory →</strong></a> ·
-  <a href="https://hyfine.github.io/jepa-horizon/#arch-lab">Interactive Architecture Lab</a> ·
-  <a href="docs/papers/README.md">Illustrated Paper Deep Dives (6 Landmarks · 29 Orig. Figs)</a> ·
-  <a href="CATALOG.md">Master Catalog (150 Papers · 66 Repos)</a> ·
-  <a href="docs/architecture-guide.en.md">Architecture Guide</a> ·
-  <a href="docs/deep-dive-survey.zh-CN.md">Full Chinese Deep-Dive Survey</a> ·
-  <a href="docs/reading-roadmap.en.md">Reading Roadmap</a> ·
-  <a href="#autonomous-updates--refactoring-ai-skill">AI Auto-Update Skill</a>
-</p>
+# JEPA Horizon
 
-[![Animated JEPA Core Architecture: Context Encoder f_theta, Condition Variable z, Latent Predictor g_phi, Target Encoder EMA/SIGReg, and Energy Minimization.](assets/hero-jepa-core.svg)](https://hyfine.github.io/jepa-horizon/#arch-lab)
+> **One primary-source observatory for Joint Embedding Predictive Architectures (JEPA) and Latent World Models:** tracking the shift from pixel reconstruction and hand-crafted augmentations to representation-space prediction, provable anti-collapse (`SIGReg`), and hierarchical latent planning (`H-JEPA`) across **150 verified papers**, **66 live-audited open-source repos**, **15 methodology families**, **18 public weight suites**, and **6 illustrated landmark deep dives** — 100% offline with zero external runtime dependencies.
 
-> **Why JEPA is the third pillar of self-supervised learning:** Generative reconstruction (MAE, pixel world models) wastes model capacity modeling unpredictable textures and noise; invariance methods (SimCLR, DINO) rely on hand-crafted augmentations that fail to transfer across modalities. **JEPA predicts targets entirely inside an abstract latent representation space**—enabling >10× training speedups, emergent intuitive physics (`98%` zero-shot on IntPhys), 1-GPU end-to-end world models (`LeWM`), and zero-shot real-robot planning (`V-JEPA 2-AC`, `H-JEPA`). [Launch Interactive Lab →](https://hyfine.github.io/jepa-horizon/#arch-lab)
+### Start here in 10 seconds
+
+| If you want to… | Go directly to | What you get |
+|---|---|---|
+| **See the whole JEPA landscape at once** | [Interactive Living Growth Tree](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [5 Independent Coordinates](#visual-panorama-growth-tree--five-independent-coordinates) | 61 landmarks rising across 6 trunks (`A–F`) & 8 eras + 5 orthogonal lenses to dissect any JEPA paper |
+| **Master core mechanisms & equations** | [Interactive Architecture Lab](https://hyfine.github.io/jepa-horizon/#arch-lab) · [Architecture Guide](docs/architecture-guide.en.md) | Live animated blueprints (`I-JEPA` → `V-JEPA 2.1` → `LeJEPA` → `VL-JEPA` → `LeWM` → `H-JEPA`), PyTorch `SIGReg` & collapse diagnostics |
+| **Read landmark papers with original figures** | [6 Illustrated Paper Deep Dives](docs/papers/README.md) · [Full Chinese Survey](docs/deep-dive-survey.zh-CN.md) | 29 attributed original figures extracted directly from LeCun 2022 PDF & arXiv papers |
+| **Pick codebases & checkpoints to run today** | [66 Live-Audited Repos & 18 Weight Suites](https://hyfine.github.io/jepa-horizon/#ecosystem) · [Master Catalog](CATALOG.md) | Live GitHub star counts, licenses, `transformers` / `lejepa` / `H-JEPA` 60-second quickstarts |
 
 ---
 
-## Why This Repository Exists
+## Visual Panorama: Growth Tree & Five Independent Coordinates
 
-JEPA research has exploded from Yann LeCun's June 2022 position paper into **15 research families** spanning vision, video, robotics, language latent reasoning, genomics, echocardiography, radar, and 6G wireless—yet newcomers and practitioners face four recurring friction points:
+Explore the [interactive living growth tree](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) (press **▶ Grow Canopy**, filter by trunk `A–F` or `★5` landmarks, and click any pill for a full paper dossier + deep-dive link).
 
-1. **Fragmented literature & acronym collisions** — `C-JEPA`, `S-JEPA`, `T-JEPA`, `H-JEPA`, `MJEPA`, and `VJEPA` each refer to **2–3 completely different papers**.
-2. **Heuristic-to-provable shift** — Understanding when to use `EMA + Stop-Gradient` (`I-JEPA`/`V-JEPA 2.1`), `VICReg` (`PLDM`), frozen teachers (`DINO-WM`/`SALT`), `InfoNCE` (`VL-JEPA`), or single-hyperparameter provable `SIGReg` (`LeJEPA`/`LeWM`).
-3. **World-model planning reality vs hype** — Separating short-horizon MPC (`V-JEPA 2-AC`), long-horizon rollout collapse (`Short Hops, Long Plans`), hierarchical subgoals (`H-JEPA`), amortized proposers (`WARP-JEPA`), and drift recovery (`Drift-JEPA`).
-4. **Static awesome-lists go stale** — **JEPA Horizon** is built on a validated **Single Source of Truth (`data/`)** with zero external dependencies, deterministic animated SVG generation, machine-readable JSON/CSV exports, automated CI health checks, and a built-in **AI Auto-Update Skill**.
+[![JEPA Living Growth Tree · Six-Trunk Research Canopy from 1993 Siamese Networks and LeCun 2022 Manifesto through December 2026.](assets/jepa-growth-tree.svg)](https://hyfine.github.io/jepa-horizon/#growth-tree-stage)
 
-> **Featured Illustrated Paper Deep Dives (`docs/papers/`, 29 Attributed Original Paper Figures):**
-> - [**#1 Yann LeCun (2022) Position Paper (`docs/papers/lecun-2022-ami-jepa.md`)**](docs/papers/lecun-2022-ami-jepa.md) — 7 original figures cropped from the 62-page OpenReview PDF (6-module AMI architecture, Mode-2 MPC, collapse taxonomy, JEPA & 4 non-contrastive criteria, H-JEPA planning).
-> - [**#2 I-JEPA (`docs/papers/i-jepa-2023.md`)**](docs/papers/i-jepa-2023.md) — CVPR 2023 image JEPA with 3 original arXiv figures (architecture, multi-block masks, RCDM semantic visualizations).
-> - [**#3 V-JEPA 2 & 2-AC (`docs/papers/v-jepa-2-2025.md`)**](docs/papers/v-jepa-2-2025.md) — 1M-hour video scaling + real Franka robot zero-shot MPC with 4 original Meta FAIR figures.
-> - [**#4 LeJEPA & SIGReg (`docs/papers/lejepa-sigreg-2025.md`)**](docs/papers/lejepa-sigreg-2025.md) — Provable 1-hyperparameter isotropic Gaussian sketching with 4 original figures + NeurIPS 2026 identifiability.
-> - [**#5 VL-JEPA (`docs/papers/vl-jepa-2025.md`)**](docs/papers/vl-jepa-2025.md) — Continuous text-embedding prediction VLM with all 3 original figures (-50% trainable params, 2.85× fewer decodes).
-> - [**#6 LeWorldModel & H-JEPA (`docs/papers/h-jepa-lewm-2026.md`)**](docs/papers/h-jepa-lewm-2026.md) — 2026 frontier double-feature with 8 original figures (1-GPU 15M LeWM + AMI Labs' 3-level H-JEPA lifting AntMaze 18%→73.3%).
-> — [Browse full deep-dive index →](docs/papers/README.md)
+[![Five Independent Coordinates to Read Any JEPA Paper: Domain Trunk A-F, View Geometry (x,y,z), Anti-Collapse Regime, Inference/Action Loop, and Evidence/Drift/Budget.](assets/jepa-coordinates-en.svg)](https://hyfine.github.io/jepa-horizon/#coordinates)
+
+---
+
+## Featured Illustrated Paper Deep Dives (29 Attributed Original Figures)
+
+Every deep dive in [`docs/papers/`](docs/papers/README.md) archives original high-resolution figures directly from OpenReview / arXiv with explicit per-figure academic citations:
+
+| # | Deep Dive | Paper &amp; Venue | Original Figures Included |
+|---:|---|---|---|
+| 1 | [**Yann LeCun (2022) AMI Position Paper**](docs/papers/lecun-2022-ami-jepa.md) | *A Path Towards Autonomous Machine Intelligence* (OpenReview v0.9.2) | **7 PDF-cropped figures**: 6-module AMI (Fig. 2), Mode-2 MPC (Fig. 4), Collapse taxonomy (Fig. 10), JEPA &amp; 4 criteria (Fig. 12–13), H-JEPA planning (Fig. 15–16) |
+| 2 | [**I-JEPA**](docs/papers/i-jepa-2023.md) | `arXiv:2301.08243` · CVPR 2023 (Meta FAIR) | **3 figures**: Architecture (Fig. 3), Multi-Block masks (Fig. 4), RCDM predictor visualizations (Fig. 6) |
+| 3 | [**V-JEPA 2 &amp; V-JEPA 2-AC**](docs/papers/v-jepa-2-2025.md) | `arXiv:2506.09985` · Meta FAIR (Jun 2025) | **4 figures**: 2-stage overview, 300M block-causal predictor, MPC planning, real Franka robot pick-and-place |
+| 4 | [**LeJEPA &amp; SIGReg**](docs/papers/lejepa-sigreg-2025.md) | `arXiv:2511.08544` · Balestriero &amp; LeCun (Nov 2025) | **4 figures**: SIGReg manifold sketching (Fig. 2), loss-vs-probe selection plane (Fig. 10), emergent segmentation (Fig. 13) |
+| 5 | [**VL-JEPA**](docs/papers/vl-jepa-2025.md) | `arXiv:2512.10942` · Meta FAIR / HKUST (Dec 2025) | **3 figures**: Architecture vs token VLM (Fig. 2), fair comparison (-50% params, Fig. 3), 2.85× selective decoding (Fig. 4) |
+| 6 | [**LeWorldModel &amp; AMI Labs H-JEPA**](docs/papers/h-jepa-lewm-2026.md) | `arXiv:2603.19312` &amp; `arXiv:2610.06805` (2026 Frontier) | **8 figures**: LeWM 2-loss pipeline, WM taxonomy, 48× CEM planning, Cube rollout + H-JEPA 3-level AntMaze (18%→73.3%), depth probes, cost heatmaps &amp; DROID IDM |
 
 ---
 
@@ -80,27 +80,13 @@ JEPA research has exploded from Yann LeCun's June 2022 position paper into **15 
 
 ---
 
-## Three Self-Supervised Paradigms at a Glance
+## Core Mechanism, Anti-Collapse Spectrum &amp; World Model Planning
 
 [![Animated comparison of Joint-Embedding Architecture (Invariance), Generative Reconstruction, and JEPA Latent Prediction.](assets/paradigm-triptych.svg)](https://hyfine.github.io/jepa-horizon/#arch-lab)
 
----
-
-## Evolution Swimlanes (2022–2026)
-
-[![True-Scale JEPA Evolution Swimlanes across Vision & Theory, Image & Video, World Models, Language & VLM, and Science & Industry.](assets/evolution-timeline.svg)](https://hyfine.github.io/jepa-horizon/#timeline)
-
-Replay all **60 chronological milestones** from 1993 Siamese Networks through December 2026 in the [Interactive Timeline Replay →](https://hyfine.github.io/jepa-horizon/#timeline)
-
----
-
-## Anti-Collapse Spectrum & Latent World Model Planning
-
 [![Animated Anti-Collapse Spectrum tracing EMA+SG, VICReg, Frozen Teachers, InfoNCE, and Provable SIGReg.](assets/anticollapse-spectrum.svg)](https://hyfine.github.io/jepa-horizon/#arch-lab)
 
-[![Animated Latent World Model Mode-2 MPC Rollout vs 3-Level H-JEPA Hierarchical Top-Down Planning.](assets/world-model-planning.svg)](https://hyfine.github.io/jepa-horizon/#design-space)
-
-Read the mathematical details, collapse diagnostics (`per-dim std`, `effective rank`, `LiDAR`, `SADL`), and PyTorch pseudocode in [`docs/architecture-guide.en.md`](docs/architecture-guide.en.md) or the full Chinese survey [`docs/deep-dive-survey.zh-CN.md`](docs/deep-dive-survey.zh-CN.md).
+[![Animated Latent World Model Mode-2 MPC Rollout vs 3-Level H-JEPA Hierarchical Top-Down Planning.](assets/world-model-planning.svg)](https://hyfine.github.io/jepa-horizon/#coordinates)
 
 ---
 
@@ -120,8 +106,6 @@ Read the mathematical details, collapse diagnostics (`per-dim std`, `effective r
 | 9 | 2026 | [**LeWorldModel（LeWM）**](https://arxiv.org/abs/2603.19312) | F4 World Models, Planning & Embodied | First stable end-to-end JEPA world model from raw pixels (15M params, 1 GPU, 2 losses: prediction + SIGReg), up to 48× faster planning. | [GitHub ↗](https://github.com/lucas-maes/le-wm) |
 | 10 | 2026 | [**H-JEPA（分层世界模型）**](https://arxiv.org/abs/2610.06805) | F4 World Models, Planning & Embodied | AMI Labs' first open release realizing LeCun's H-JEPA: multi-timescale top-down subgoal planning lifts Visual AntMaze from 18% to 73.3%. | [GitHub ↗](https://github.com/kevinghst/H-JEPA) |
 <!-- AUTO:TOP10:END -->
-
-Explore and filter all **150 verified papers** by family (`F0`–`F14`), year, research lineage, anti-collapse strategy, and open code in the [Interactive Paper Explorer →](https://hyfine.github.io/jepa-horizon/#papers) or [`CATALOG.md`](CATALOG.md).
 
 ---
 
@@ -144,7 +128,7 @@ Explore and filter all **150 verified papers** by family (`F0`–`F14`), year, r
 | [**`facebookresearch/jepa-wms`**](https://github.com/facebookresearch/jepa-wms) | Meta FAIR | JEPA-WMs | **536** | `见仓库` | 世界模型设计消融与规划基线 |
 <!-- AUTO:TOP_REPOS:END -->
 
-[![JEPA Horizon Dataset Atlas: 15 Methodology Families, Yearly Publication Growth, and Top Open-Source Repos.](assets/family-distribution.svg)](https://hyfine.github.io/jepa-horizon/#families)
+[![JEPA Horizon Dataset Atlas: 15 Methodology Families, Yearly Publication Growth, and Top Open-Source Repos.](assets/family-distribution.svg)](https://hyfine.github.io/jepa-horizon/#ecosystem)
 
 ### 60-Second Quickstart
 
@@ -166,53 +150,19 @@ python main_hjepa.py --config-name ant_hjepa_l3 seed=42
 
 ---
 
-## Repository Architecture & Extensibility
+## Autonomous Updates &amp; Refactoring (AI Skill)
 
-`jepa-horizon` uses a **zero-dependency, Single Source of Truth (SSOT)** architecture (`Node >= 20`, pure ESM) so adding newly published JEPA papers, repos, checkpoints, or benchmarks takes seconds and automatically updates every table, SVG, export, and web view:
-
-```text
-data/
-  papers.json          # 150 verified papers (EN + ZH metadata, arXiv/GitHub URLs)
-  repos.json           # 66 live-audited open-source repos
-  timeline.json        # 60 chronological milestones (1993–2026)
-  resources.json       # 15 families, 16 design-space rows, 18 checkpoints, 23 benchmarks, 57 learning links, 67 glossary terms
-  catalog.mjs          # Unified data loader + lineages, Top-10, naming conflicts
-  insights.mjs         # Q4 pulse, 6 interactive architecture blueprints, 7-paradigm matrix, decision compass, open problems
-scripts/
-  build.mjs            # Strict schema validation + deterministic generation of SVGs, bundle.js, CATALOG.md, glossaries, exports & README blocks
-  render-svgs.mjs      # 6 animated publication-grade SVG renderers
-  audit-health.mjs     # Relative link integrity, metadata parity & live URL probe
-tests/
-  horizon.test.mjs     # Node built-in test suite verifying data, SVG, build & UI contracts
-```
+This repository ships with a dedicated AI agent skill — **[`jepa-horizon-update`](.github/skills/jepa-horizon-update/SKILL.md)** (schema &amp; audit rules in [`references/update-checklist.md`](.github/skills/jepa-horizon-update/references/update-checklist.md)) — enabling AI coding assistants to autonomously search arXiv/GitHub/Hugging Face for new JEPA papers &amp; repos since `asOf`, refresh live GitHub stars, add illustrated deep dives, rebuild all 11 deterministic SVGs &amp; bilingual docs, run every test gate, and push cleanly.
 
 ```bash
-# Validate data & regenerate all SVGs, bundle.js, CATALOG.md, exports, and README blocks
-npm run build
-
-# Verify deterministic build parity, run test suite & audit repo health
-npm run check && npm test && npm run audit:health
+# Validate SSOT data, regenerate all 11 SVGs, bundle.js, CATALOG.md, exports & README blocks
+npm run build && npm run check && npm test && npm run audit:health
 ```
 
 ---
 
-## Autonomous Updates & Refactoring (AI Skill)
+## Citation &amp; License
 
-This repository includes a dedicated AI agent skill — **[`jepa-horizon-update`](.github/skills/jepa-horizon-update/SKILL.md)** (with exact schemas & audit rules in [`references/update-checklist.md`](.github/skills/jepa-horizon-update/references/update-checklist.md)) — enabling AI coding assistants (GitHub Copilot, Claude Code, etc.) to autonomously search arXiv/GitHub/blogs for the latest JEPA papers & repos since `asOf`, refresh live GitHub stars, update SSOT JSON/MJS data, audit & refactor the codebase, rebuild all SVGs & bilingual docs, run every test gate, and push cleanly.
-
-```bash
-# Optional: install globally for GitHub Copilot CLI / VS Code user skills
-mkdir -p ~/.copilot/skills
-cp -r .github/skills/jepa-horizon-update ~/.copilot/skills/jepa-horizon-update
-```
-
-Then simply prompt your coding agent:
-> *"Run `jepa-horizon-update` to fetch the latest JEPA papers, open-source repos, and star counts since `asOf`, rebuild all SVGs and docs, run all tests, and push."*
-
----
-
-## Citation & License
-
-- **Code & Observatory (`scripts/`, `assets/`, `index.html`)**: [MIT License](LICENSE)
-- **Curated Data, Survey & Documentation (`data/`, `docs/`, `CATALOG.md`)**: [CC BY 4.0](LICENSE)
+- **Code &amp; Observatory (`scripts/`, `assets/`, `index.html`)**: [MIT License](LICENSE)
+- **Curated Data, Survey &amp; Documentation (`data/`, `docs/`, `CATALOG.md`)**: [CC BY 4.0](LICENSE)
 - **Citation**: See [`CITATION.cff`](CITATION.cff)

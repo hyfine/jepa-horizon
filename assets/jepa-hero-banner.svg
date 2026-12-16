@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 430" width="1440" height="430" role="img" aria-label="JEPA Horizon — Predict in representation space, discard pixel noise, plan in latent worlds">
+  <defs>
+    <style>
+      .hb-s { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .hb-f { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif; }
+      .hb-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes hbFlow { to { stroke-dashoffset: -40; } }
+      @keyframes hbPulse { 0%,100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+      .hb-flow { stroke-dasharray: 8 6; animation: hbFlow 1.7s linear infinite; }
+      .hb-pulse { animation: hbPulse 2.8s ease-in-out infinite; }
+    </style>
+    <linearGradient id="hb-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="52%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#071222"/>
+    </linearGradient>
+    <radialGradient id="hb-aura-teal" cx="76%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050b16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hb-aura-violet" cx="18%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050b16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hb-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <marker id="hb-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="hb-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="430" rx="22" fill="url(#hb-bg)"/>
+  <rect width="1440" height="430" rx="22" fill="url(#hb-aura-teal)"/>
+  <rect width="1440" height="430" rx="22" fill="url(#hb-aura-violet)"/>
+  <rect x="1" y="1" width="1438" height="428" rx="21" fill="none" stroke="#1d3552" stroke-width="1.5"/>
+
+  <!-- Subtle topographic energy-well contours on right hemisphere -->
+  <g fill="none" stroke="#2dd4bf" opacity="0.18">
+    <ellipse cx="1110" cy="215" rx="250" ry="155" stroke-width="1"/>
+    <ellipse cx="1110" cy="215" rx="195" ry="120" stroke-width="1.1"/>
+    <ellipse cx="1110" cy="215" rx="140" ry="86" stroke-width="1.2"/>
+    <ellipse cx="1110" cy="215" rx="88" ry="54" stroke-width="1.4" stroke="#fbbf24" opacity="0.5"/>
+    <ellipse cx="1110" cy="215" rx="42" ry="26" stroke-width="1.6" stroke="#2dd4bf" opacity="0.8"/>
+  </g>
+
+  <!-- Left Editorial Identity -->
+  <rect x="52" y="40" width="424" height="30" rx="15" fill="#0d233a" stroke="#1f4668"/>
+  <circle cx="71" cy="55" r="4.5" fill="#2dd4bf" class="hb-pulse"/>
+  <text x="85" y="59" class="hb-m" fill="#7dd3fc" font-size="11.5" font-weight="700" letter-spacing="1.4">EVIDENCE-GROUNDED OBSERVATORY · 2026-12-16</text>
+
+  <text x="52" y="136" class="hb-f" fill="#f8fafc" font-size="60" font-weight="700" letter-spacing="-1">JEPA <tspan fill="url(#hb-accent)">Horizon</tspan></text>
+  <text x="52" y="176" class="hb-s" fill="#e2e8f0" font-size="18.5" font-weight="650">Predict in representation space. Discard pixel noise. Plan in latent worlds.</text>
+  <text x="52" y="206" class="hb-s" fill="#94a3b8" font-size="13.8">Joint Embedding Predictive Architectures &amp; World Models (1993–2026) · Bilingual Atlas &amp; Growth Tree</text>
+
+  <!-- Formula Strip -->
+  <rect x="52" y="234" width="668" height="46" rx="11" fill="#0b1c30" stroke="#1e3d5d"/>
+  <text x="72" y="262" class="hb-m" fill="#cbd5e1" font-size="13.5">
+    <tspan fill="#2dd4bf" font-weight="700">E(x, y, z)</tspan> = D( g_φ( f_θ(x), z ), sg( f_target(y) ) )  +  <tspan fill="#a78bfa" font-weight="700">λ · SIGReg(Z)</tspan>
+  </text>
+
+  <!-- Live KPI Pill Strip -->
+  <g transform="translate(52, 304)">
+    <rect x="0" y="0" width="148" height="72" rx="12" fill="#0d2036" stroke="#223e5c"/>
+    <text x="18" y="34" class="hb-m" fill="#38bdf8" font-size="26" font-weight="800">150</text>
+    <text x="18" y="56" class="hb-s" fill="#94a3b8" font-size="11.5">Verified Papers</text>
+
+    <rect x="162" y="0" width="148" height="72" rx="12" fill="#0d2036" stroke="#223e5c"/>
+    <text x="180" y="34" class="hb-m" fill="#2dd4bf" font-size="26" font-weight="800">66</text>
+    <text x="180" y="56" class="hb-s" fill="#94a3b8" font-size="11.5">Live-Audited Repos</text>
+
+    <rect x="324" y="0" width="148" height="72" rx="12" fill="#0d2036" stroke="#223e5c"/>
+    <text x="342" y="34" class="hb-m" fill="#a78bfa" font-size="26" font-weight="800">15</text>
+    <text x="342" y="56" class="hb-s" fill="#94a3b8" font-size="11.5">Research Families</text>
+
+    <rect x="486" y="0" width="182" height="72" rx="12" fill="#0d2036" stroke="#223e5c"/>
+    <text x="504" y="34" class="hb-m" fill="#fbbf24" font-size="26" font-weight="800">6 · 29</text>
+    <text x="504" y="56" class="hb-s" fill="#94a3b8" font-size="11.5">Deep Dives · Orig. Figs</text>
+  </g>
+
+  <!-- Right Hemisphere: Iconic Animated Latent Energy Topology -->
+  <!-- Context x -> f_theta -->
+  <rect x="794" y="76" width="154" height="74" rx="12" fill="#0c243b" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="871" y="102" text-anchor="middle" class="hb-m" fill="#38bdf8" font-size="10.5" font-weight="700">CONTEXT x</text>
+  <text x="871" y="128" text-anchor="middle" class="hb-m" fill="#f8fafc" font-size="14.5" font-weight="700">Enc(x) → s_x</text>
+
+  <!-- Condition z -->
+  <rect x="984" y="42" width="148" height="54" rx="10" fill="#1c163a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="1058" y="64" text-anchor="middle" class="hb-m" fill="#c4b5fd" font-size="10" font-weight="700">CONDITION z</text>
+  <text x="1058" y="83" text-anchor="middle" class="hb-s" fill="#e2e8f0" font-size="11.5">Pos · Action · Query</text>
+
+  <!-- Predictor -->
+  <rect x="974" y="130" width="168" height="80" rx="13" fill="#13264a" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="1058" y="156" text-anchor="middle" class="hb-m" fill="#5eead4" font-size="10.5" font-weight="700">PREDICTOR / WM</text>
+  <text x="1058" y="182" text-anchor="middle" class="hb-m" fill="#ffffff" font-size="14.5" font-weight="700">g_φ(s_x, z) → ŝ_y</text>
+
+  <!-- Target y -> f_bar -->
+  <rect x="794" y="280" width="154" height="74" rx="12" fill="#241c13" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="871" y="306" text-anchor="middle" class="hb-m" fill="#fbbf24" font-size="10.5" font-weight="700">TARGET y</text>
+  <text x="871" y="332" text-anchor="middle" class="hb-m" fill="#f8fafc" font-size="14.5" font-weight="700">Tgt(y) → s_y</text>
+
+  <!-- EMA / SIGReg vertical bridge -->
+  <line x1="871" y1="150" x2="871" y2="278" stroke="#fbbf24" stroke-width="1.6" class="hb-flow" marker-end="url(#hb-arr-a)"/>
+  <rect x="808" y="198" width="126" height="30" rx="8" fill="#122134" stroke="#fbbf24" stroke-width="1"/>
+  <text x="871" y="217" text-anchor="middle" class="hb-m" fill="#fde68a" font-size="9.8" font-weight="700">EMA / SIGReg</text>
+
+  <!-- Energy Well Focal Node -->
+  <rect x="1198" y="164" width="194" height="106" rx="16" fill="#0b2833" stroke="#2dd4bf" stroke-width="2.2"/>
+  <circle cx="1220" cy="187" r="5" fill="#2dd4bf" class="hb-pulse"/>
+  <text x="1233" y="191" class="hb-m" fill="#5eead4" font-size="10.5" font-weight="700">ENERGY MINIMUM</text>
+  <text x="1295" y="220" text-anchor="middle" class="hb-m" fill="#ffffff" font-size="16" font-weight="700">D( ŝ_y , s_y )</text>
+  <text x="1295" y="246" text-anchor="middle" class="hb-m" fill="#6ee7b7" font-size="10.5">Low E = Plausible World</text>
+
+  <!-- Animated Bezier Flows -->
+  <path d="M948 113 C964 113 956 168 972 168" fill="none" stroke="#38bdf8" stroke-width="2.4" class="hb-flow" marker-end="url(#hb-arr)"/>
+  <path d="M1058 96 L1058 128" fill="none" stroke="#a78bfa" stroke-width="2" class="hb-flow"/>
+  <path d="M1142 170 C1170 170 1170 202 1196 202" fill="none" stroke="#2dd4bf" stroke-width="2.6" class="hb-flow" marker-end="url(#hb-arr)"/>
+  <path d="M948 317 C1080 317 1118 236 1196 236" fill="none" stroke="#fbbf24" stroke-width="2.4" class="hb-flow" marker-end="url(#hb-arr-a)"/>
+
+  <!-- Flowing luminous orbs -->
+  <circle r="4.5" fill="#38bdf8">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M948,113 C964,113 956,168 972,168 L1142,170 C1170,170 1170,202 1196,202"/>
+  </circle>
+  <circle r="4.5" fill="#fbbf24">
+    <animateMotion dur="3.0s" repeatCount="indefinite" path="M948,317 C1080,317 1118,236 1196,236"/>
+  </circle>
+
+  <!-- Bottom milestone ticker on right -->
+  <text x="1095" y="388" text-anchor="middle" class="hb-m" fill="#64748b" font-size="10.8">I-JEPA · V-JEPA 2.1 · LeJEPA · VL-JEPA · LeWM · AMI Labs H-JEPA · WARP · Drift-JEPA</text>
+</svg>

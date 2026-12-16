@@ -7,6 +7,7 @@ import {
 import { latestPulse, archBlueprints, recommendations, openProblems, paperDeepDives } from '../data/insights.mjs';
 import { validateData, validateSvgContent, runBuild } from '../scripts/build.mjs';
 import { buildAllSVGs } from '../scripts/render-svgs.mjs';
+import { buildPanoramaSVGs, layoutGrowthTree } from '../scripts/render-panorama.mjs';
 
 const root = new URL('../', import.meta.url);
 
@@ -38,14 +39,42 @@ test('Newly verified Q4 2026 breakthroughs are indexed with primary URLs', () =>
   }
 });
 
-test('All 6 animated SVGs render cleanly with zero NaN/undefined', () => {
-  const svgs = buildAllSVGs({
-    asOf, paperCount: papers.length, repoCount: repos.length, papers, repos, families
-  });
-  assert.equal(Object.keys(svgs).length, 6);
-  for (const [name, content] of Object.entries(svgs)) {
+test('All 11 SVGs (6 core + 5 visual panorama) render cleanly with zero NaN/undefined', () => {
+  const ctx = {
+    asOf, paperCount: papers.length, repoCount: repos.length, familyCount: families.length, papers, repos, families
+  };
+  const coreSvgs = buildAllSVGs(ctx);
+  const panoSvgs = buildPanoramaSVGs(ctx);
+  assert.equal(Object.keys(coreSvgs).length, 6);
+  assert.equal(Object.keys(panoSvgs).length, 5);
+  for (const [name, content] of Object.entries({ ...coreSvgs, ...panoSvgs })) {
     assert.doesNotThrow(() => validateSvgContent(name, content));
+  }
+  for (const [name, content] of Object.entries(coreSvgs)) {
     assert.match(content, /@keyframes|animateMotion/, `Expected animation in ${name}`);
+  }
+});
+
+test('Growth Tree layout has zero pill overlaps and zero text overflows', () => {
+  const nodes = layoutGrowthTree(papers);
+  assert.ok(nodes.length >= 60);
+  const boxes = nodes.map(n => {
+    const isLeft = n.side === 'left';
+    const chipW = 30;
+    const pillW = Math.min(138, Math.max(92, Math.ceil(n.label.length * 7.6 + chipW + 22)));
+    const xEnd = isLeft ? n.trunkX - 19 : n.trunkX + 19;
+    const pillX = isLeft ? xEnd - pillW : xEnd;
+    const availW = pillW - 9 - chipW - 10;
+    const estW = n.label.length * (n.star ? 6.6 : 6.1);
+    assert.ok(estW <= availW, `Text overflow on Growth Tree pill ${n.label}`);
+    return { label: n.label, x1: pillX, y1: n.y - 15, x2: pillX + pillW, y2: n.y + 15 };
+  });
+  for (let i = 0; i < boxes.length; i++) {
+    for (let j = i + 1; j < boxes.length; j++) {
+      const a = boxes[i], b = boxes[j];
+      const hit = a.x1 < b.x2 + 6 && a.x2 + 6 > b.x1 && a.y1 < b.y2 + 4 && a.y2 + 4 > b.y1;
+      assert.equal(hit, false, `Growth Tree pill overlap: ${a.label} <-> ${b.label}`);
+    }
   }
 });
 
@@ -61,6 +90,8 @@ test('Interactive observatory HTML has zero external CDN runtime dependencies', 
   assert.doesNotMatch(html, /https?:\/\/(cdn\.|unpkg\.|cdnjs\.|fonts\.googleapis)/i);
   assert.match(html, /assets\/bundle\.js/);
   assert.match(html, /assets\/app\.js/);
+  assert.match(html, /id="live-growth-tree"/);
+  assert.match(html, /id="gt-dossier"/);
   assert.match(html, /id="live-blueprint-svg"/);
   assert.match(html, /id="replay-slider"/);
   assert.match(html, /id="paper-search"/);

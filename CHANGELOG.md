@@ -2,6 +2,18 @@
 
 All notable snapshot updates and architectural improvements to **JEPA Horizon** are documented in this file.
 
+## [2026.12.16] — Visual Panorama Upgrade (Growth Tree + 5 Coordinates + Editorial Observatory)
+
+### Upgraded
+- **Original JEPA Visual Panorama (`scripts/render-panorama.mjs`, 5 new deterministic SVGs -> 11 total):**
+  - Wide animated **Energy-Well Hero Banner** (`jepa-hero-banner.svg`).
+  - Bilingual **Living JEPA Growth Tree** (`jepa-growth-tree.svg` & `jepa-growth-tree-zh.svg`, 1980×1320): 6 organic trunks (`A`–`F`), 8 density-calibrated time eras, 61 curated landmark nodes with upward-curving botanical Bézier twigs, institution tags, and mathematically guaranteed zero pill overlap / zero text overflow.
+  - Bilingual **Five Independent Coordinates** (`jepa-coordinates-en.svg` & `jepa-coordinates-zh.svg`, 1280×860) for orthogonal JEPA paper analysis.
+- **Editorial Observatory Upgrade (`index.html`, `assets/style.css`, `assets/app.js`):**
+  - Upgraded to Obsidian Observatory Dark + Warm Archival Ivory Light themes with serif display typography.
+  - Added **Interactive Living Growth Tree** directly on the homepage with `▶ Grow Canopy` chronological replay, trunk & `★5` filters, and clickable paper dossiers linking straight to arXiv, GitHub, and illustrated deep dives.
+  - Upgraded `README.md` & `README.zh-CN.md` with full-width hero banner, 10-second routing table, and Visual Panorama section.
+
 ## [2026.12.16] — Initial Public Release + Illustrated Paper Deep-Dive Library
 
 ### Added

@@ -9,6 +9,7 @@ import {
   pulseWindow, latestPulse, archBlueprints, paradigmMatrix, recommendations, openProblems, paperDeepDives
 } from '../data/insights.mjs';
 import { buildAllSVGs } from './render-svgs.mjs';
+import { buildPanoramaSVGs, GROWTH_TRUNKS, layoutGrowthTree } from './render-panorama.mjs';
 
 const root = new URL('../', import.meta.url);
 
@@ -345,19 +346,24 @@ export async function runBuild({ checkOnly = false } = {}) {
     asOf,
     paperCount: papers.length,
     repoCount: repos.length,
+    familyCount: families.length,
     papers,
     repos,
     families
   };
 
-  // 1. SVGs
-  const svgs = buildAllSVGs(ctx);
+  // 1. SVGs (6 core + 5 panorama = 11 deterministic SVGs)
+  const svgs = {
+    ...buildAllSVGs(ctx),
+    ...buildPanoramaSVGs(ctx)
+  };
   for (const [relPath, content] of Object.entries(svgs)) {
     validateSvgContent(relPath, content);
     await emitOrCheck(relPath, content + '\n', checkOnly);
   }
 
   // 2. Browser zero-fetch bundle
+  const growthTreeNodes = layoutGrowthTree(papers);
   const bundlePayload = {
     asOf,
     repoUrl,
@@ -375,6 +381,10 @@ export async function runBuild({ checkOnly = false } = {}) {
       year2026: papers.filter(p => p.year === 2026).length,
       totalStarsTop: repos.reduce((acc, r) => acc + (r.stars || 0), 0)
     },
+    growthTrunks: GROWTH_TRUNKS,
+    growthTreeNodes,
+    growthTreeSvgEn: svgs['assets/jepa-growth-tree.svg'],
+    growthTreeSvgZh: svgs['assets/jepa-growth-tree-zh.svg'],
     lineages,
     stages,
     families,

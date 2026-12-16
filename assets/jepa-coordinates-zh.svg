@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860" role="img" aria-label="Five Independent Coordinates to Read Any JEPA Paper">
+  <defs>
+    <style>
+      .co-s { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .co-f { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif; }
+      .co-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <linearGradient id="co-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060f1d"/>
+      <stop offset="100%" stop-color="#0c1b30"/>
+    </linearGradient>
+    <radialGradient id="co-glow" cx="84%" cy="14%" r="52%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="co-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12243b"/>
+      <stop offset="100%" stop-color="#0d1b2e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="860" rx="24" fill="url(#co-bg)"/>
+  <rect width="1280" height="860" rx="24" fill="url(#co-glow)"/>
+  <rect x="1" y="1" width="1278" height="858" rx="23" fill="none" stroke="#1f3650" stroke-width="1.5"/>
+
+  <text x="640" y="54" text-anchor="middle" class="co-f" fill="#f8fafc" font-size="30" font-weight="700">
+    阅读任意 JEPA 论文的五个独立坐标
+  </text>
+  <text x="640" y="86" text-anchor="middle" class="co-s" fill="#95adc5" font-size="14.5">
+    模态分支（A–F）、防坍塌机制与世界模型规划能力彼此正交——切勿将“用了 JEPA 命名”直接等同于可规划世界模型。
+  </text>
+
+  <text x="36" y="132" class="co-m" fill="#2dd4bf" font-size="13" font-weight="800" letter-spacing="1.4">
+    1 · 研究领域与主干分支（A–F 六大树干）
+  </text>
+
+  
+    <g transform="translate(34, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#a78bfa"/>
+      <text x="18" y="36" class="co-m" fill="#a78bfa" font-size="24" font-weight="800">A</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">理论与目标函数</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">能量模型与坍塌</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">SIGReg · 线性可辨识</text>
+    </g>
+    <g transform="translate(238, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#38bdf8"/>
+      <text x="18" y="36" class="co-m" fill="#38bdf8" font-size="24" font-weight="800">B</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">图像与空间视觉</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">大块语义掩码</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">I-JEPA · IWM · 检测</text>
+    </g>
+    <g transform="translate(442, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#2dd4bf"/>
+      <text x="18" y="36" class="co-m" fill="#2dd4bf" font-size="24" font-weight="800">C</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">视频与直觉物理</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">90% 时空管掩码</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">V-JEPA 2.1 · 缩放律</text>
+    </g>
+    <g transform="translate(646, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#fbbf24"/>
+      <text x="18" y="36" class="co-m" fill="#fbbf24" font-size="24" font-weight="800">D</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">世界模型与规划</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">动作条件潜展开</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">LeWM · H-JEPA · 漂移</text>
+    </g>
+    <g transform="translate(850, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#f472b6"/>
+      <text x="18" y="36" class="co-m" fill="#f472b6" font-size="24" font-weight="800">E</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">语言与多模态</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">连续文本嵌入预测</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">VL-JEPA · 步级潜推理</text>
+    </g>
+    <g transform="translate(1054, 148)">
+      <rect width="190" height="156" rx="14" fill="url(#co-card)" stroke="#243d58"/>
+      <rect x="16" y="0" width="48" height="3.8" rx="2" fill="#4ade80"/>
+      <text x="18" y="36" class="co-m" fill="#4ade80" font-size="24" font-weight="800">F</text>
+      <text x="95" y="72" text-anchor="middle" class="co-s" fill="#f8fafc" font-size="14.5" font-weight="700">跨模态与科学</text>
+      <text x="95" y="106" text-anchor="middle" class="co-s" fill="#b4c8dc" font-size="12.5">高噪稀缺标注模态</text>
+      <text x="95" y="130" text-anchor="middle" class="co-s" fill="#829cb6" font-size="11.5">医疗 · 音频 · 遥感 · 3D</text>
+    </g>
+
+  
+    <g transform="translate(34, 336)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#38bdf8"/>
+      <text x="24" y="49" class="co-s" fill="#38bdf8" font-size="18" font-weight="750">2 · 视图几何与条件 (x, y, z)</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">哪些部分作为上下文 x 与目标 y？条件变量 z 编码什么不确定性？</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">空间块、90% 时空管、机械臂动作（AdaLN）、文本查询或概率潜变量 z — 掩码几何直接决定学到的语义。</text>
+    </g>
+    <g transform="translate(34, 436)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#2dd4bf"/>
+      <text x="24" y="49" class="co-s" fill="#2dd4bf" font-size="18" font-weight="750">3 · 防坍塌机制谱系</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">目标函数靠什么防止完全坍塌、维度坍塌与时间特征坍塌？</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">明确区分启发式 EMA+SG、方差协方差 VICReg、冻结教师、InfoNCE 与单超参可证明 SIGReg（并注意 SADL 诊断）。</text>
+    </g>
+    <g transform="translate(34, 536)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#fbbf24"/>
+      <text x="24" y="49" class="co-s" fill="#fbbf24" font-size="18" font-weight="750">4 · 推理与行动闭环层级</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">模型是仅输出冻结表征，还是闭环支持 Mode-2 潜规划 / 选择性解码？</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">区分冻结探测（理解）、短程扁平 MPC（&lt;25 步）、三层分层子目标（H-JEPA）与摊销高速控制器（WARP / INTACT）。</text>
+    </g>
+    <g transform="translate(34, 636)">
+      <rect width="1212" height="86" rx="14" fill="url(#co-card)" stroke="#223953"/>
+      <rect x="0" y="14" width="4.5" height="58" rx="2" fill="#f472b6"/>
+      <text x="24" y="49" class="co-s" fill="#f472b6" font-size="18" font-weight="750">5 · 证据边界、漂移与算力</text>
+      <line x1="348" y1="16" x2="348" y2="70" stroke="#263f5b"/>
+      <text x="372" y="36" class="co-s" fill="#f1f6fc" font-size="15" font-weight="650">收益能否扛住长程展开漂移、真实场景多样性与真实算力预算？</text>
+      <text x="372" y="63" class="co-s" fill="#94adc5" font-size="13.2">核查仿真饱和（JEPA-WMs）、DROID 慢特征坍塌（IDM）、长程步数衰减（Drift-JEPA）与单卡 15M vs 十亿级成本。</text>
+    </g>
+
+  <line x1="34" y1="766" x2="1246" y2="766" stroke="#1c324a"/>
+  <text x="640" y="798" text-anchor="middle" class="co-s" fill="#b8cce0" font-size="14" font-weight="600">
+    I-JEPA（无增广表征）· V-JEPA 2.1（视频与物理）· LeJEPA（可证明正则）· VL-JEPA（嵌入 VLM）· LeWM / H-JEPA（潜空间规划）
+  </text>
+  <text x="640" y="826" text-anchor="middle" class="co-m" fill="#7c96b0" font-size="12">
+    JEPA Horizon 原创分析坐标系 · 所有论文、消融与局限均以 arXiv / OpenReview 一手文献为准
+  </text>
+</svg>
