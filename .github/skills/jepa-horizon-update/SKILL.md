@@ -72,6 +72,7 @@ Consult `references/update-checklist.md` for exact field schemas:
 1. Bump `version` (`YYYY.MM.DD`) in `package.json`, `version` & `date-released` in `CITATION.cff`, and snapshot date in `EVIDENCE.md` and `index.html`.
 2. Update `scripts/render-svgs.mjs` (`renderEvolutionTimelineSVG()` nodes) if a new ★★★★★ milestone should appear on the swimlane plate, ensuring zero text overlap.
 3. Prepend a concise dated release entry to `CHANGELOG.md`.
+4. **High-Value Paper Deep Dives (`docs/papers/`)**: When a landmark ★★★★★ JEPA paper drops, extract its key original figures from `https://arxiv.org/html/<id>` (or PDF via PDFKit/PyMuPDF) into `docs/papers/figures/<slug>/`, write a structured Markdown deep dive in `docs/papers/<slug>.md` with explicit per-figure academic citations (authors, title, venue/year, figure number, primary URL), register it in `docs/papers/README.md`, `paperDeepDives` in `data/insights.mjs`, and `scripts/audit-health.mjs`.
 
 ### Phase 4 · Global Repo Audit & Surgical Refactoring
 

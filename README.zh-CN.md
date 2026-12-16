@@ -28,6 +28,7 @@
 <p align="center">
   <a href="https://hyfine.github.io/jepa-horizon/"><strong>打开交互式观测台 →</strong></a> ·
   <a href="https://hyfine.github.io/jepa-horizon/#arch-lab">动态架构实验室</a> ·
+  <a href="docs/papers/README.md">经典与前沿论文精读库（6 篇 · 29 张原图）</a> ·
   <a href="CATALOG.md">全量总目录（150 论文 · 66 仓库）</a> ·
   <a href="docs/deep-dive-survey.zh-CN.md">万字深度综述全文</a> ·
   <a href="docs/architecture-guide.zh-CN.md">架构与工程实践指南</a> ·
@@ -49,6 +50,15 @@
 2. **防坍塌路线快速演进**：从启发式 `EMA + Stop-Gradient`（`I-JEPA`/`V-JEPA 2.1`）、`VICReg`（`PLDM`）、冻结教师（`DINO-WM`/`SALT`）、`InfoNCE`（`VL-JEPA`），跃迁至单超参可证明的 `SIGReg`（`LeJEPA`/`LeWM`）与 `SADL` 几何修复。
 3. **长程规划的真实边界**：清晰区分短程 MPC（`V-JEPA 2-AC`）、25 步后展开坍塌（`Short Hops, Long Plans`）、分层子目标规划（`H-JEPA`）、摊销提议加速（`WARP-JEPA`）与漂移恢复训练（`Drift-JEPA`）。
 4. **告别过时的静态列表**：本项目采用 **零依赖单一数据源（SSOT）架构**，一条 `npm run build` 自动校验全部数据、生成 6 张动态 SVG、更新中英文 README、导出 JSON/CSV 并同步至 GitHub Pages 交互观测台，配套 **AI 自动全网检索更新 Skill** 持续演进。
+
+> **精选图文论文精读库（`docs/papers/`，收录 29 张带完整出处的原论文高清图）：**
+> - [**#1 Yann LeCun (2022) 立场论文精读**](docs/papers/lecun-2022-ami-jepa.md) — 截取 62 页 OpenReview 原稿 7 张经典图（六模块 AMI、Mode-2 规划、四类架构坍塌对比、JEPA 与非对比四准则、H-JEPA 蓝图）。
+> - [**#2 I-JEPA 精读（CVPR 2023）**](docs/papers/i-jepa-2023.md) — 3 张原论文图解析 Multi-Block 掩码与表示空间 vs 像素空间 26.2pp 消融差距。
+> - [**#3 V-JEPA 2 & 2-AC 精读（Meta FAIR 2025）**](docs/papers/v-jepa-2-2025.md) — 4 张原论文图拆解百万小时视频缩放、300M 块因果动作预测器与 Franka 真机零样本抓取。
+> - [**#4 LeJEPA & SIGReg 精读（2025-11）**](docs/papers/lejepa-sigreg-2025.md) — 4 张原论文图讲透单超参线性复杂度各向同性高斯正则与无标签模型选择。
+> - [**#5 VL-JEPA 精读（Meta FAIR 2025-12）**](docs/papers/vl-jepa-2025.md) — 3 张核心原图对比嵌入预测 vs Token 生成（少 50% 可训练参数、减少 2.85× 解码）。
+> - [**#6 2026 双雄精读：LeWM & AMI Labs H-JEPA**](docs/papers/h-jepa-lewm-2026.md) — 8 张原论文高清图深度联读单卡 15M 像素世界模型与三层分层长程规划（Visual AntMaze 18%→73.3%）。
+> — [进入完整论文精读索引 →](docs/papers/README.md)
 
 ---
 

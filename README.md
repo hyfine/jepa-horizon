@@ -28,6 +28,7 @@
 <p align="center">
   <a href="https://hyfine.github.io/jepa-horizon/"><strong>Open Interactive Observatory →</strong></a> ·
   <a href="https://hyfine.github.io/jepa-horizon/#arch-lab">Interactive Architecture Lab</a> ·
+  <a href="docs/papers/README.md">Illustrated Paper Deep Dives (6 Landmarks · 29 Orig. Figs)</a> ·
   <a href="CATALOG.md">Master Catalog (150 Papers · 66 Repos)</a> ·
   <a href="docs/architecture-guide.en.md">Architecture Guide</a> ·
   <a href="docs/deep-dive-survey.zh-CN.md">Full Chinese Deep-Dive Survey</a> ·
@@ -49,6 +50,15 @@ JEPA research has exploded from Yann LeCun's June 2022 position paper into **15 
 2. **Heuristic-to-provable shift** — Understanding when to use `EMA + Stop-Gradient` (`I-JEPA`/`V-JEPA 2.1`), `VICReg` (`PLDM`), frozen teachers (`DINO-WM`/`SALT`), `InfoNCE` (`VL-JEPA`), or single-hyperparameter provable `SIGReg` (`LeJEPA`/`LeWM`).
 3. **World-model planning reality vs hype** — Separating short-horizon MPC (`V-JEPA 2-AC`), long-horizon rollout collapse (`Short Hops, Long Plans`), hierarchical subgoals (`H-JEPA`), amortized proposers (`WARP-JEPA`), and drift recovery (`Drift-JEPA`).
 4. **Static awesome-lists go stale** — **JEPA Horizon** is built on a validated **Single Source of Truth (`data/`)** with zero external dependencies, deterministic animated SVG generation, machine-readable JSON/CSV exports, automated CI health checks, and a built-in **AI Auto-Update Skill**.
+
+> **Featured Illustrated Paper Deep Dives (`docs/papers/`, 29 Attributed Original Paper Figures):**
+> - [**#1 Yann LeCun (2022) Position Paper (`docs/papers/lecun-2022-ami-jepa.md`)**](docs/papers/lecun-2022-ami-jepa.md) — 7 original figures cropped from the 62-page OpenReview PDF (6-module AMI architecture, Mode-2 MPC, collapse taxonomy, JEPA & 4 non-contrastive criteria, H-JEPA planning).
+> - [**#2 I-JEPA (`docs/papers/i-jepa-2023.md`)**](docs/papers/i-jepa-2023.md) — CVPR 2023 image JEPA with 3 original arXiv figures (architecture, multi-block masks, RCDM semantic visualizations).
+> - [**#3 V-JEPA 2 & 2-AC (`docs/papers/v-jepa-2-2025.md`)**](docs/papers/v-jepa-2-2025.md) — 1M-hour video scaling + real Franka robot zero-shot MPC with 4 original Meta FAIR figures.
+> - [**#4 LeJEPA & SIGReg (`docs/papers/lejepa-sigreg-2025.md`)**](docs/papers/lejepa-sigreg-2025.md) — Provable 1-hyperparameter isotropic Gaussian sketching with 4 original figures + NeurIPS 2026 identifiability.
+> - [**#5 VL-JEPA (`docs/papers/vl-jepa-2025.md`)**](docs/papers/vl-jepa-2025.md) — Continuous text-embedding prediction VLM with all 3 original figures (-50% trainable params, 2.85× fewer decodes).
+> - [**#6 LeWorldModel & H-JEPA (`docs/papers/h-jepa-lewm-2026.md`)**](docs/papers/h-jepa-lewm-2026.md) — 2026 frontier double-feature with 8 original figures (1-GPU 15M LeWM + AMI Labs' 3-level H-JEPA lifting AntMaze 18%→73.3%).
+> — [Browse full deep-dive index →](docs/papers/README.md)
 
 ---
 

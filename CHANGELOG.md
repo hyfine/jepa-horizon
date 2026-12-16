@@ -2,9 +2,11 @@
 
 All notable snapshot updates and architectural improvements to **JEPA Horizon** are documented in this file.
 
-## [2026.12.16] — Initial Public Release
+## [2026.12.16] — Initial Public Release + Illustrated Paper Deep-Dive Library
 
 ### Added
+- **Illustrated Landmark Paper Deep-Dive Library (`docs/papers/`, 29 Attributed Original Figures):**
+  - 6 richly illustrated deep-dive reports with locally archived original paper figures and full academic source citations: **Yann LeCun 2022 AMI Position Paper** (7 figures cropped from OpenReview PDF), **I-JEPA** (3 figures), **V-JEPA 2 & 2-AC** (4 figures), **LeJEPA & SIGReg** (4 figures), **VL-JEPA** (3 figures), and **LeWorldModel & AMI Labs H-JEPA** (8 figures), wired into the Web Observatory gallery, bilingual READMEs, health audit, and tests.
 - **Single Source of Truth Data Layer (`data/`):**
   - **150 verified papers** spanning 1993–2026 (`P001`–`P150`), combining all 147 curated works from `JEPA_Resource_Hub` with 3 newly verified Nov–Dec 2026 arXiv breakthroughs (`WARP-JEPA`, `HieraJEPA`, `Drift-JEPA`) and updated metrics for `StepJEPA`, `LeVJEPA Scaling Laws`, and `H-JEPA`.
   - **66 open-source repositories** across 8 categories with live GitHub star counts & SPDX licenses verified via GitHub API on `2026-12-16` (`facebookresearch/vjepa2` 5,007★, `lucas-maes/le-wm` 4,712★, `facebookresearch/jepa` 4,258★, `galilai-group/stable-worldmodel` 2,341★, `galilai-group/lejepa` 1,433★, etc.).

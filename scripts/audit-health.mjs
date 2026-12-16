@@ -93,7 +93,14 @@ async function main() {
     'docs/reading-roadmap.zh-CN.md',
     'docs/deep-dive-survey.zh-CN.md',
     'docs/glossary.en.md',
-    'docs/glossary.zh-CN.md'
+    'docs/glossary.zh-CN.md',
+    'docs/papers/README.md',
+    'docs/papers/lecun-2022-ami-jepa.md',
+    'docs/papers/i-jepa-2023.md',
+    'docs/papers/v-jepa-2-2025.md',
+    'docs/papers/lejepa-sigreg-2025.md',
+    'docs/papers/vl-jepa-2025.md',
+    'docs/papers/h-jepa-lewm-2026.md'
   ];
 
   const linkErrors = await auditRelativeLinks(relFiles);

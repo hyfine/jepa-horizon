@@ -502,3 +502,84 @@ export const openProblems = [
     descZh: 'Meta FAIR 主攻十亿级视频与多本体机器人缩放（V-JEPA 2.1/RoboJEPA），LeCun 创立的 AMI Labs（10.3 亿美元种子轮）则沿可证明与分层世界模型路线加速产业落地。'
   }
 ];
+
+export const paperDeepDives = [
+  {
+    id: 'lecun-2022',
+    year: '2022-06',
+    titleEn: 'Yann LeCun (2022): A Path Towards AMI & JEPA Manifesto',
+    titleZh: 'LeCun 2022 立场论文精读：AMI 六模块架构与 JEPA 源头',
+    venue: 'OpenReview v0.9.2 (62 pp.)',
+    figureCount: 7,
+    previewImg: 'docs/papers/figures/lecun2022/fig12_jepa_original.png',
+    docPath: 'docs/papers/lecun-2022-ami-jepa.md',
+    paperUrl: 'https://openreview.net/forum?id=BZ5a1r-kVsf',
+    summaryEn: '7 original figures extracted from LeCun\'s PDF: 6-module AMI architecture (Fig. 2), Mode-2 MPC (Fig. 4), Collapse taxonomy (Fig. 10), JEPA & 4 non-contrastive criteria (Fig. 12–13), and H-JEPA planning (Fig. 15–16).',
+    summaryZh: '从 62 页原始 PDF 精准截取 7 张经典原图：六模块 AMI 认知架构、Mode-2 规划、四类架构坍塌对比、JEPA 蓝图、非对比四准则与 H-JEPA 分层规划。'
+  },
+  {
+    id: 'i-jepa-2023',
+    year: '2023-01',
+    titleEn: 'I-JEPA: First Image JEPA & Multi-Block Masking',
+    titleZh: 'I-JEPA 精读：首个图像 JEPA 与 Multi-Block 掩码消融',
+    venue: 'CVPR 2023 · Meta FAIR',
+    figureCount: 3,
+    previewImg: 'docs/papers/figures/ijepa/fig03_ijepa_arch.png',
+    docPath: 'docs/papers/i-jepa-2023.md',
+    paperUrl: 'https://arxiv.org/abs/2301.08243',
+    summaryEn: '3 original arXiv figures: full architecture (Fig. 3), multi-block masking (Fig. 4), and RCDM predictor visualizations (Fig. 6), plus 66.9 vs 40.7 latent-vs-pixel ablations.',
+    summaryZh: '收录 3 张原论文高清图：完整架构、Multi-Block 采样示例与 RCDM 语义预测可视化，深度剖析表示空间 vs 像素空间 26.2pp 差距来源。'
+  },
+  {
+    id: 'v-jepa-2-2025',
+    year: '2025-06',
+    titleEn: 'V-JEPA 2 & 2-AC: 1M-Hour Video to Zero-Shot Robot MPC',
+    titleZh: 'V-JEPA 2 & 2-AC 精读：百万小时视频到真机零样本规划',
+    venue: 'arXiv:2506.09985 · Meta FAIR',
+    figureCount: 4,
+    previewImg: 'docs/papers/figures/vjepa2/fig01_overview.png',
+    docPath: 'docs/papers/v-jepa-2-2025.md',
+    paperUrl: 'https://arxiv.org/abs/2506.09985',
+    summaryEn: '4 original figures: two-stage overview, 300M block-causal action predictor, CEM/MPC planning loop, and real Franka robot zero-shot pick-and-place rollouts.',
+    summaryZh: '收录 4 张原论文图：两阶段预训练-后训练总览、300M 块因果动作预测器、MPC 规划闭环与双实验室 Franka 机械臂真机零样本抓取实拍。'
+  },
+  {
+    id: 'lejepa-2025',
+    year: '2025-11',
+    titleEn: 'LeJEPA & SIGReg: Provable Heuristic-Free JEPA',
+    titleZh: 'LeJEPA & SIGReg 精读：单超参可证明去启发式目标',
+    venue: 'arXiv:2511.08544 · Balestriero & LeCun',
+    figureCount: 4,
+    previewImg: 'docs/papers/figures/lejepa/fig10_loss_selection_vit.png',
+    docPath: 'docs/papers/lejepa-sigreg-2025.md',
+    paperUrl: 'https://arxiv.org/abs/2511.08544',
+    summaryEn: '4 original figures: isotropic Gaussian SIGReg sketching (Fig. 2), unsupervised loss-vs-probe model selection plane (Fig. 10), emergent object segmentation (Fig. 13), and NeurIPS 2026 identifiability.',
+    summaryZh: '收录 4 张原论文图：各向同性高斯草图正则机理、训练损失与下游精度强相关热力图、末层涌现物体分割，串联 NeurIPS 2026 线性可辨识证明。'
+  },
+  {
+    id: 'vl-jepa-2025',
+    year: '2025-12',
+    titleEn: 'VL-JEPA: Continuous Text-Embedding Prediction VLM',
+    titleZh: 'VL-JEPA 精读：预测文本嵌入的非自回归视觉-语言模型',
+    venue: 'arXiv:2512.10942 · Meta FAIR / HKUST',
+    figureCount: 3,
+    previewImg: 'docs/papers/figures/vljepa/fig02_vljepa_arch.png',
+    docPath: 'docs/papers/vl-jepa-2025.md',
+    paperUrl: 'https://arxiv.org/abs/2512.10942',
+    summaryEn: 'All 3 core figures: VL-JEPA vs token-space VLM architecture (Fig. 2), strictly aligned fair comparison (-50% trainable params, Fig. 3), and 2.85× selective decoding curve (Fig. 4).',
+    summaryZh: '收录全部 3 张核心原图：与传统 VLM 架构对照、严格受控少 50% 可训练参数对比、流式视频减少 2.85× 解码次数的选择性解码评估。'
+  },
+  {
+    id: 'hjepa-lewm-2026',
+    year: '2026-03 / 10',
+    titleEn: '2026 Frontier Double-Feature: LeWorldModel & AMI Labs H-JEPA',
+    titleZh: '2026 双雄精读：单卡像素 LeWM 与 AMI Labs 分层 H-JEPA',
+    venue: 'arXiv:2603.19312 & 2610.06805',
+    figureCount: 8,
+    previewImg: 'docs/papers/figures/hjepa/fig01_hjepa_teaser.png',
+    docPath: 'docs/papers/h-jepa-lewm-2026.md',
+    paperUrl: 'https://arxiv.org/abs/2610.06805',
+    summaryEn: '8 original figures across both papers: LeWM 2-loss pipeline, WM taxonomy, 48× faster CEM planning & Cube rollout; H-JEPA 3-level AntMaze (18%→73.3%), depth probes, cost heatmaps & DROID IDM.',
+    summaryZh: '联读 8 张原论文高清图：LeWM 极简双损失管线与 Cube 想象展开；H-JEPA 三层自顶向下子目标规划（18%→73.3%）、跨层抽象探测、代价热力图与 DROID 逆动力学避坑。'
+  }
+];

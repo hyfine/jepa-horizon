@@ -5,8 +5,12 @@
   const I18N = {
     en: {
       brand_sub: `Bilingual Observatory · As of ${DATA.asOf}`,
+      nav_deep_dives: 'Paper Deep Dives',
       nav_catalog_md: 'Catalog MD',
       nav_survey: 'Deep Survey',
+      dd_eyebrow: 'ILLUSTRATED DEEP DIVES · 29 ORIGINAL PAPER FIGURES WITH FULL ATTRIBUTION',
+      dd_title: '6 Landmark Paper Deep Dives (LeCun 2022 → H-JEPA 2026)',
+      dd_all_link: 'Browse All on GitHub ↗',
       tab_overview: '01 Overview',
       tab_arch: '02 Architecture Lab',
       tab_timeline: '03 Timeline & Replay',
@@ -77,8 +81,12 @@
     },
     zh: {
       brand_sub: `双语观测台 · 快照 ${DATA.asOf}`,
+      nav_deep_dives: '经典论文精读',
       nav_catalog_md: '总目录 MD',
       nav_survey: '万字深度综述',
+      dd_eyebrow: '原图精读库 · 29 张一手原论文高清图（均标注完整出处）',
+      dd_title: '6 篇经典与前沿高价值论文深度精读（LeCun 2022 → H-JEPA 2026）',
+      dd_all_link: '在 GitHub 查看全部精读 ↗',
       tab_overview: '01 总览与罗盘',
       tab_arch: '02 动态架构实验室',
       tab_timeline: '03 时间线回放',
@@ -514,6 +522,32 @@
     linSel.value = prevLin;
   }
 
+  function renderDeepDives() {
+    const isZh = state.lang === 'zh';
+    const box = document.getElementById('deepdives-grid');
+    if (!box || !DATA.paperDeepDives) return;
+    box.innerHTML = DATA.paperDeepDives.map(d => {
+      const ghDocUrl = `${DATA.repoUrl}/blob/main/${d.docPath}`;
+      return `
+        <article class="card">
+          <a class="dd-thumb" href="${ghDocUrl}" target="_blank" rel="noreferrer">
+            <img src="${d.previewImg}" alt="${esc(isZh ? d.titleZh : d.titleEn)}" loading="lazy">
+          </a>
+          <div class="card-meta">
+            <span class="mono muted">${esc(d.year)} · ${esc(d.venue)}</span>
+            <span class="badge emerald">${d.figureCount} ${isZh ? '张原图' : 'orig. figs'}</span>
+          </div>
+          <h4><a href="${ghDocUrl}" target="_blank" rel="noreferrer">${esc(isZh ? d.titleZh : d.titleEn)}</a></h4>
+          <p>${esc(isZh ? d.summaryZh : d.summaryEn)}</p>
+          <div class="card-links">
+            <a class="pill-link" href="${ghDocUrl}" target="_blank" rel="noreferrer">${isZh ? '阅读图文精读 ↗' : 'Read Deep Dive ↗'}</a>
+            <a class="pill-link" href="${d.paperUrl}" target="_blank" rel="noreferrer">${isZh ? '原论文 ↗' : 'Primary Paper ↗'}</a>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
   function renderTop10() {
     const isZh = state.lang === 'zh';
     const byId = new Map(DATA.papers.map(p => [p.id, p]));
@@ -687,6 +721,7 @@
     renderFamilies();
     renderDesignSpaceSection();
     initPaperFilters();
+    renderDeepDives();
     renderTop10();
     renderPapersTable();
     initRepoFilters();

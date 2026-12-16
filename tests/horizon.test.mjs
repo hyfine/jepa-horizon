@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import {
   asOf, papers, repos, timeline, families, designSpace, models, benchmarks, learning, glossary, mustReadTop10, namingConflicts
 } from '../data/catalog.mjs';
-import { latestPulse, archBlueprints, recommendations, openProblems } from '../data/insights.mjs';
+import { latestPulse, archBlueprints, recommendations, openProblems, paperDeepDives } from '../data/insights.mjs';
 import { validateData, validateSvgContent, runBuild } from '../scripts/build.mjs';
 import { buildAllSVGs } from '../scripts/render-svgs.mjs';
 
@@ -72,5 +72,15 @@ test('Bilingual READMEs contain populated AUTO blocks', async () => {
     for (const tag of ['BADGES', 'PULSE', 'TOP10', 'TOP_REPOS']) {
       assert.match(md, new RegExp(`<!-- AUTO:${tag}:START -->[\\s\\S]+?<!-- AUTO:${tag}:END -->`), `Missing ${tag} in ${file}`);
     }
+  }
+});
+
+test('Illustrated paper deep dives exist with local attributed figures', async () => {
+  assert.ok(paperDeepDives.length >= 6);
+  for (const d of paperDeepDives) {
+    const md = await readFile(new URL(d.docPath, root), 'utf8');
+    assert.match(md, /出处/, `Missing figure attribution notice in ${d.docPath}`);
+    const imgBuf = await readFile(new URL(d.previewImg, root));
+    assert.ok(imgBuf.byteLength > 1024, `Preview figure too small: ${d.previewImg}`);
   }
 });
