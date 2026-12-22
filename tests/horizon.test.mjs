@@ -32,7 +32,10 @@ test('SSOT data invariants pass strict validation', () => {
 
 test('Newly verified Q4 2026 breakthroughs are indexed with primary URLs', () => {
   const byName = new Map(papers.map(p => [p.shortName, p]));
-  for (const name of ['WARP-JEPA', 'HieraJEPA', 'Drift-JEPA', 'H-JEPA（分层世界模型）', 'LeWorldModel（LeWM）', 'V-JEPA 2.1', 'LeJEPA']) {
+  for (const name of [
+    'WARP-JEPA', 'HieraJEPA', 'Drift-JEPA', 'H-JEPA（分层世界模型）', 'LeWorldModel（LeWM）', 'V-JEPA 2.1', 'LeJEPA',
+    '360°-JEPA', 'Why JEPA Can Fail', 'S²-JEPA', 'LeWM Action Audit', 'DR-JEPA', 'Language-Reasoning JEPA', 'WorldFlow (States Before Pixels)'
+  ]) {
     const p = byName.get(name);
     assert.ok(p, `Missing paper: ${name}`);
     assert.match(p.paperUrl, /^https:\/\/arxiv\.org\/abs\//);

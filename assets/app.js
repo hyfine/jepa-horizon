@@ -50,9 +50,9 @@
       ds_title: 'Five Orthogonal Lenses, Latent Planning & 16-Method Design Space',
       fm_eyebrow: 'TAXONOMY (F0–F14)',
       fm_title: '15 Methodology Families Explorer',
-      ds_matrix_title: '16 Canonical JEPA Methods — Architectural Design Space',
+      ds_matrix_title: `${DATA.designSpace.length} Canonical JEPA Methods — Architectural Design Space`,
       p7_title: '7-Paradigm Comparison: JEPA vs MAE, DINO, CLIP, LLM, Gen-WM & RL-WM',
-      bm_list_title: '23 Core Benchmarks & Datasets',
+      bm_list_title: `${DATA.stats.benchmarks} Core Benchmarks & Datasets`,
       conflict_title: '⚠ Acronym Collision Disambiguator',
       conflict_note: 'Rapid JEPA proliferation caused multiple identical acronyms. Always verify full title and arXiv ID before citing.',
       pp_eyebrow: '04 · ILLUSTRATED DEEP DIVES & MASTER PAPER EXPLORER',
@@ -125,9 +125,9 @@
       ds_title: '五维正交分析坐标系、潜空间规划与 16 方法设计矩阵',
       fm_eyebrow: '方法论谱系（F0–F14）',
       fm_title: '15 大研究家族交互浏览器',
-      ds_matrix_title: '16 个代表性 JEPA 方法设计空间矩阵',
+      ds_matrix_title: `${DATA.designSpace.length} 个代表性 JEPA 方法设计空间矩阵`,
       p7_title: '七大范式横向对比：JEPA vs MAE / DINO / CLIP / LLM / 生成式世界模型 / RL',
-      bm_list_title: '23 组核心数据集与评测基准',
+      bm_list_title: `${DATA.stats.benchmarks} 组核心数据集与评测基准`,
       conflict_title: '⚠ 高频同名缩写消歧提示',
       conflict_note: 'JEPA 变体爆发导致多组缩写撞名，引用与检索时请务必核对完整标题与 arXiv 编号。',
       pp_eyebrow: '04 · 原图论文精读库与全量论文检索',
@@ -221,6 +221,12 @@
     const isZh = state.lang === 'zh';
     document.documentElement.lang = isZh ? 'zh-CN' : 'en';
     document.getElementById('brand-sub').textContent = t.brand_sub;
+    const footerMeta = document.getElementById('footer-meta');
+    if (footerMeta) {
+      footerMeta.textContent = isZh
+        ? `快照 ${DATA.asOf} · 零外部运行时依赖 · 由 SSOT 单一数据源构建`
+        : `Snapshot ${DATA.asOf} · Zero external runtime dependencies · Built from SSOT data`;
+    }
     document.getElementById('lang-toggle').textContent = t.lang_btn;
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const k = el.getAttribute('data-i18n');

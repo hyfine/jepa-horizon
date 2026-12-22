@@ -585,6 +585,15 @@
       "publisher": "AMI Labs / NYU / Brown / Inria",
       "url": "https://huggingface.co/jepa-world-models/h-jepa",
       "notesZh": "AMI Labs 首个公开研究交付物，MIT 协议，支持多层级自顶向下视觉规划"
+    },
+    {
+      "series": "360°-JEPA",
+      "checkpoint": "Sofilyzia/360-JEPA",
+      "scale": "DINOv3 21M – 6.7B adapted panoramic encoders",
+      "data": "85k unlabeled 360° panoramas (1.5 GPU-hrs)",
+      "publisher": "DeepCybo / WHU / ZGC Academy",
+      "url": "https://huggingface.co/Sofilyzia/360-JEPA",
+      "notesZh": "MIT 开源，射线对齐潜预测消除全景旋转方向鸿沟，配套 360RepBench"
     }
   ],
   "benchmarks": [
@@ -725,6 +734,12 @@
       "typeZh": "通用音频",
       "usageZh": "音频表示评测",
       "methods": "A-JEPA、Audio-JEPA"
+    },
+    {
+      "name": "360RepBench (PanoEnhance-10K)",
+      "typeZh": "全景视觉表示基准",
+      "usageZh": "14 项感知/几何/复原任务的冻结全景表示评测",
+      "methods": "360°-JEPA"
     }
   ],
   "learning": [

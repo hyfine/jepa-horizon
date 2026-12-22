@@ -87,8 +87,9 @@ export const GROWTH_TREE_NODES = [
   { id: 'P119', trunk: 'A', label: 'Identif.', inst: 'AMI', star: true },
   { id: 'P141', trunk: 'A', label: 'Platonic', inst: 'NYU', star: false },
   { id: 'P143', trunk: 'A', label: 'SADL', inst: 'ZJU', star: false },
+  { id: 'P152', trunk: 'A', label: 'Why Fail', inst: 'LEAN', star: false },
 
-  // Trunk B: Image & Spatial Vision (8 nodes)
+  // Trunk B: Image & Spatial Vision (9 nodes)
   { id: 'P017', trunk: 'B', label: 'I-JEPA', inst: 'META', star: true },
   { id: 'P022', trunk: 'B', label: 'StoP', inst: 'META', star: false },
   { id: 'P028', trunk: 'B', label: 'IWM', inst: 'META', star: true },
@@ -97,6 +98,7 @@ export const GROWTH_TREE_NODES = [
   { id: 'P080', trunk: 'B', label: 'DSeq-JEPA', inst: 'COMM', star: false },
   { id: 'P115', trunk: 'B', label: 'TC-JEPA', inst: 'APPL', star: false },
   { id: 'P149', trunk: 'B', label: 'HieraJEPA', inst: 'COMM', star: false },
+  { id: 'P151', trunk: 'B', label: '360°-JEPA', inst: 'WHU', star: false },
 
   // Trunk C: Video & Intuitive Physics (9 nodes)
   { id: 'P021', trunk: 'C', label: 'MC-JEPA', inst: 'META', star: false },
@@ -132,8 +134,9 @@ export const GROWTH_TREE_NODES = [
   { id: 'P091', trunk: 'E', label: 'BERT-JEPA', inst: 'COMM', star: false },
   { id: 'P118', trunk: 'E', label: 'DLLM-JEPA', inst: 'COMM', star: false },
   { id: 'P145', trunk: 'E', label: 'StepJEPA', inst: 'COMM', star: true },
+  { id: 'P163', trunk: 'E', label: 'Lang-JEPA', inst: 'ICLR', star: false },
 
-  // Trunk F: Science, Bio, Audio, 3D & Generative (12 nodes)
+  // Trunk F: Science, Bio, Audio, 3D & Generative (13 nodes)
   { id: 'P023', trunk: 'F', label: 'Graph-JEPA', inst: 'COMM', star: false },
   { id: 'P025', trunk: 'F', label: 'A-JEPA', inst: 'COMM', star: false },
   { id: 'P031', trunk: 'F', label: 'Point-JEPA', inst: 'COMM', star: false },
@@ -145,7 +148,8 @@ export const GROWTH_TREE_NODES = [
   { id: 'P071', trunk: 'F', label: 'WavJEPA', inst: 'COMM', star: false },
   { id: 'P097', trunk: 'F', label: 'EchoJEPA', inst: 'UHN', star: true },
   { id: 'P103', trunk: 'F', label: 'JEPA-DNA', inst: 'NVDA', star: false },
-  { id: 'P122', trunk: 'F', label: 'MJEPA', inst: 'META', star: false }
+  { id: 'P122', trunk: 'F', label: 'MJEPA', inst: 'META', star: false },
+  { id: 'P164', trunk: 'F', label: 'WorldFlow', inst: 'KLNG', star: false }
 ];
 
 // Era bands (bottom to top, publication-density calibrated!)

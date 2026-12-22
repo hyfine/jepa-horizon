@@ -658,5 +658,71 @@
     "actor": "Menghao Yin 等",
     "significanceZh": "漂移经验池 + 条件风险估计 + 恢复训练，六项任务平均成功率 69.9%（超 JEPA-WM +22.2pp）",
     "url": "https://arxiv.org/abs/2612.22331"
+  },
+  {
+    "date": "2026-12-14",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "360°-JEPA 开源全景表征潜预测与 360RepBench（1.5 GPU 小时适配至 6.7B）",
+    "type": "release",
+    "typeZh": "开源发布",
+    "actor": "Yao Zhang 等（DeepCybo / 武汉大学 / 中关村学院）",
+    "significanceZh": "利用球面射线精确对应在 1.5 GPU 小时内消除 360° 全景方向鸿沟，开源 MIT 代码与 HF 权重",
+    "url": "https://arxiv.org/abs/2612.22573"
+  },
+  {
+    "date": "2026-12-16",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "Why JEPA and LeJEPA Can Fail：带 Lean 4 证明的数学不可能定理",
+    "type": "theory",
+    "typeZh": "理论",
+    "actor": "Tianhao Chen",
+    "significanceZh": "首次给出白化自预测与 LeJEPA+SIGReg 在非平凡全局最优解上仍可彻底失效的 Lean 4 形式化证明",
+    "url": "https://arxiv.org/abs/2612.26987"
+  },
+  {
+    "date": "2026-12-17",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "S²-JEPA（ICLR 2027）：96% 极端稀疏自步调 JEPA",
+    "type": "paper",
+    "typeZh": "论文",
+    "actor": "Shravan Venkatraman 等",
+    "significanceZh": "解决稀疏 JEPA 梯度萎缩，96% 稀疏下 CPU 精确检索提速 11.4× 且精度反超固定稀疏 +14.5pp",
+    "url": "https://arxiv.org/abs/2612.29447"
+  },
+  {
+    "date": "2026-12-20",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "How World Models Misjudge Actions（ICLR 2027）：LeWM 因果干预审计",
+    "type": "paper",
+    "typeZh": "论文",
+    "actor": "Yingjie Lei",
+    "significanceZh": "系统揭示 LeWM 预测终点与真实执行排序的双向动作失配，推动动作敏感世界模型评测",
+    "url": "https://arxiv.org/abs/2612.32755"
+  },
+  {
+    "date": "2026-12-21",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "Language-Reasoning JEPA（ICLR 2027）与 DR-JEPA 发布",
+    "type": "paper",
+    "typeZh": "论文",
+    "actor": "Filipe Laitenberger 等 / Yonghao Wang 等",
+    "significanceZh": "JEPA 世界模型规划正式进入语言推理搜索与不可靠视觉下的 40 任务 LIBERO 航位推算控制",
+    "url": "https://arxiv.org/abs/2612.35332"
+  },
+  {
+    "date": "2026-12-21",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "WorldFlow（ICLR 2027）：在原生 V-JEPA 表示空间生成大规模文生视频",
+    "type": "release",
+    "typeZh": "开源发布",
+    "actor": "Tianxing Wu 等（KlingAI Research）",
+    "significanceZh": "先在原生 V-JEPA 流形做黎曼流匹配生成时空世界状态、再渲染像素视频与多模态几何，印证“先状态后像素”融合趋势",
+    "url": "https://arxiv.org/abs/2612.35523"
   }
 ]

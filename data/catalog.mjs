@@ -4,7 +4,7 @@ function loadJson(rel) {
   return JSON.parse(readFileSync(new URL(rel, import.meta.url), 'utf8'));
 }
 
-export const asOf = '2026-12-16';
+export const asOf = '2026-12-22';
 export const repoUrl = 'https://github.com/hyfine/jepa-horizon';
 export const pagesUrl = 'https://hyfine.github.io/jepa-horizon/';
 
@@ -168,12 +168,12 @@ export const namingConflicts = [
     meaningsEn: [
       'Hierarchical JEPA blueprint proposed by Yann LeCun (OpenReview 2022)',
       'End-to-End Hierarchical World Models for Visual Planning (Zhang et al., AMI Labs/NYU, Oct 2026, arXiv:2610.06805)',
-      'Hamiltonian JEPA (HamJEPA): action-conditioned world models with inherited control state (Zoabi et al., Sep 2026, arXiv:2609.33497)'
+      'Hamiltonian JEPA (HamJEPA): action-conditioned world models with inherited control state (Zoabi et al., Sep 2026, arXiv:2609.33497) — also distinct from quantum Hamiltonian-Native JEPA (Guo et al., Dec 2026, arXiv:2612.27936)'
     ],
     meaningsZh: [
       'LeCun 2022 立场论文提出的分层 JEPA 概念蓝图',
       'Zhang et al. 2026（AMI Labs 等）端到端分层世界模型实现（arXiv:2610.06805）',
-      'Hamiltonian JEPA（亦称 HamJEPA，arXiv:2609.33497，论文中亦自称 H-JEPA）'
+      'Hamiltonian JEPA（亦称 HamJEPA，arXiv:2609.33497，论文自称 H-JEPA；另注意区分量子采样论文 Hamiltonian-Native JEPA，arXiv:2612.27936）'
     ]
   },
   {

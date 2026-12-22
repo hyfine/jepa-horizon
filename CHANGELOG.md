@@ -2,6 +2,21 @@
 
 All notable snapshot updates and architectural improvements to **JEPA Horizon** are documented in this file.
 
+## [2026.12.22] — Autonomous Daily Update (+14 Papers, +5 Repos, Live Stars & SSOT Refactor)
+
+### Added
+- **14 Verified arXiv Papers (`P151`–`P164`, 150 → 164 total):**
+  - **ICLR 2027 / AAAI 2027 Breakthroughs:** `WorldFlow: States Before Pixels` (`arXiv:2612.35523`, native V-JEPA Riemannian flow text-to-video), `Language-Reasoning JEPA` (`arXiv:2612.35332`), `How World Models Misjudge Actions` (`arXiv:2612.32755`, causal audit of LeWM), `S²-JEPA` (`arXiv:2612.29447`, 96% self-sparsifying JEPA), and `PhaseJEPA` (`arXiv:2612.26644`, AAAI 2027 unitary spectral dynamics).
+  - **Formal Theory & Frontiers:** `Why JEPA and LeJEPA Can Fail at Every Global Optimum` (`arXiv:2612.26987`, with Lean 4 formal proofs), `360°-JEPA` (`arXiv:2612.22573`, 1.5 GPU-hr panoramic ray-aligned adaptation + `360RepBench`), `DR-JEPA` (`arXiv:2612.35193`, 30M dead-reckoning JEPA across 40 LIBERO tasks), `ChangeJEPA` (`2612.32781`), `Res-JEPA` (`2612.30832`), `JEPA-SIM` (`2612.27831`), `A²-JEPA` (`2612.28528`), `2-Bit Leech Lattice JEPA WM` (`2612.29741`), and `Hamiltonian-Native JEPA` (`2612.27936`, quantum Ising sampler).
+- **5 New Open-Source Repositories (66 → 71 total) & Live Star Refresh (65 repos probed):**
+  - Added `DeepCybo-PhysAI/360-JEPA` (1,256★ MIT), `jsmy-CTH/why-jepa-can-fail` (28★), `KlingAIResearch/WorldFlow` (Apache-2.0), `pjmalandrino/llvq-tetra` (Apache-2.0), and `LounesMD/JEPath` (MIT).
+  - Refreshed live stars via GitHub API: `zju3dv/INTACT-JEPA` (`746 → 1,449★`), `zju3dv/SADL` (`291 → 429★`), `facebookresearch/vjepa2` (`5,007 → 5,050★`), `facebookresearch/jepa` (`4,258 → 4,327★`), `lucas-maes/le-wm` (`4,712 → 4,730★`), `galilai-group/stable-pretraining` (`365 → 404★`).
+- **Checkpoints, Benchmarks & Disambiguation:** Added Hugging Face checkpoint suite `Sofilyzia/360-JEPA` (18 → 19), `360RepBench` (23 → 24), 6 timeline milestones (60 → 66), and updated `H-JEPA` naming-conflict note for `Hamiltonian-Native JEPA`.
+
+### Changed & Refactored
+- **Living Growth Tree (`scripts/render-panorama.mjs`):** Added 4 late-December landmark nodes (`Why Fail`, `360°-JEPA`, `Lang-JEPA`, `WorldFlow`; 61 → 65 landmarks) while preserving 0-overlap / 0-overflow invariants.
+- **SSOT Hygiene (`assets/app.js` & `index.html`):** Eliminated hardcoded benchmark/design-space counts and static footer snapshot date by dynamically binding `bm_list_title`, `ds_matrix_title`, and `#footer-meta` to `window.JEPA_HORIZON`.
+
 ## [2026.12.16] — Visual Panorama Upgrade (Growth Tree + 5 Coordinates + Editorial Observatory)
 
 ### Upgraded

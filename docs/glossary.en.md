@@ -1,6 +1,6 @@
 # JEPA Glossary & Naming Conflicts
 
-> Auto-generated from `data/resources.json` (Snapshot: 2026-12-16 · 67 terms & 6 acronym disambiguations).
+> Auto-generated from `data/resources.json` (Snapshot: 2026-12-22 · 67 terms & 6 acronym disambiguations).
 
 ## 1. Acronyms & Technical Terms
 
@@ -81,6 +81,6 @@
 | **C-JEPA** | Contrastive-JEPA: adds VICReg regularization to I-JEPA (Mo & Tong, NeurIPS 2024, arXiv:2410.19560) ; Causal-JEPA: object-level latent masking world model (Nam et al., ICML 2026, arXiv:2602.11389, galilai-group/cjepa) |
 | **S-JEPA** | Signal-JEPA: dynamic spatial attention for cross-dataset EEG transfer (Guetschel et al., 2024, arXiv:2403.11772) ; Skeletal S-JEPA: 2D->3D skeletal action recognition (Abdelfattah et al., ECCV 2024) ; Stochastic-Latent S-JEPA: probabilistic latent variable z generalization (Giakoumoglou et al., WACV 2027, arXiv:2611.09302) |
 | **T-JEPA** | Trajectory T-JEPA: trajectory similarity computation (Li et al., 2024, arXiv:2406.12913) ; Tabular T-JEPA: augmentation-free SSL for tabular data (Thimonier et al., ICLR 2025, arXiv:2410.05016) |
-| **H-JEPA** | Hierarchical JEPA blueprint proposed by Yann LeCun (OpenReview 2022) ; End-to-End Hierarchical World Models for Visual Planning (Zhang et al., AMI Labs/NYU, Oct 2026, arXiv:2610.06805) ; Hamiltonian JEPA (HamJEPA): action-conditioned world models with inherited control state (Zoabi et al., Sep 2026, arXiv:2609.33497) |
+| **H-JEPA** | Hierarchical JEPA blueprint proposed by Yann LeCun (OpenReview 2022) ; End-to-End Hierarchical World Models for Visual Planning (Zhang et al., AMI Labs/NYU, Oct 2026, arXiv:2610.06805) ; Hamiltonian JEPA (HamJEPA): action-conditioned world models with inherited control state (Zoabi et al., Sep 2026, arXiv:2609.33497) — also distinct from quantum Hamiltonian-Native JEPA (Guo et al., Dec 2026, arXiv:2612.27936) |
 | **MJEPA / M-JEPA** | MJEPA: Meta FAIR scalable audio-visual JEPA with shared encoder (Teotia et al., Jun 2026, arXiv:2606.25225) ; M-JEPA: motion (optical flow) branch inside MC-JEPA (Bardes et al., 2023, arXiv:2307.12698) |
 | **VJEPA / V-JEPA** | V-JEPA: Meta FAIR video feature prediction family (V-JEPA / 2 / 2.1, 2024–2026) ; VJEPA: Variational JEPA probabilistic world model (Huang et al., Jan 2026, arXiv:2601.14354) |

@@ -57,6 +57,13 @@ async function auditMetadata() {
       errors.push(`CITATION.cff date-released does not match asOf (${asOf})`);
     }
   }
+  const evPath = resolve(rootDir, 'EVIDENCE.md');
+  if (await exists(evPath)) {
+    const ev = await readFile(evPath, 'utf8');
+    if (!ev.includes(`\`${asOf}\``)) {
+      errors.push(`EVIDENCE.md snapshot date does not match asOf (${asOf})`);
+    }
+  }
   return errors;
 }
 

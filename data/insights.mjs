@@ -1,28 +1,88 @@
 export const pulseWindow = {
-  from: '2026-10-01',
-  through: '2026-12-16'
+  from: '2026-11-22',
+  through: '2026-12-22'
 };
 
 export const latestPulse = [
   {
-    date: '2026-12-14',
-    tag: 'World Models',
-    tagZh: '世界模型',
-    title: 'Drift-JEPA (AAAI 2027): Drift-Aware Long-Horizon Planning',
-    titleZh: 'Drift-JEPA（AAAI 2027）：面向长程视觉规划的漂移感知世界模型',
-    detail: 'Tackles the clean-feature training vs drifted-rollout inference mismatch via a drift experience pool & context/action risk estimator. Hits 69.9% avg success across 6 benchmarks (+22.2pp over JEPA-WM, +29.2pp over DINO-WM) with zero extra inference overhead.',
-    detailZh: '直击自回归展开时的特征漂移失配，以漂移经验池 + 条件风险估计器开展恢复训练；零额外推理开销下六项任务平均规划成功率达 69.9%（超 JEPA-WM +22.2pp、DINO-WM +29.2pp）。',
-    urls: ['https://arxiv.org/abs/2612.22331']
+    date: '2026-12-21',
+    tag: 'JEPA × Video Gen',
+    tagZh: '表示空间文生视频',
+    title: 'WorldFlow (ICLR 2027): States Before Pixels in Native V-JEPA Space',
+    titleZh: 'WorldFlow（ICLR 2027）：先在原生 V-JEPA 空间生成世界状态，再渲染视频',
+    detail: 'KlingAI Research decouples world-state modeling from pixel rendering: a Riemannian flow model generates unified world states directly in native V-JEPA space before VAE rendering, yielding aligned RGB, depth, flow, segmentation, and pose.',
+    detailZh: '快手 KlingAI 提出“先状态、后像素”两阶段文生视频：第一阶段在原生 V-JEPA 表示流形做黎曼流匹配生成时空世界状态，再渲染像素视频及对齐的深度、光流、分割与姿态。',
+    urls: ['https://arxiv.org/abs/2612.35523', 'https://github.com/KlingAIResearch/WorldFlow']
   },
   {
-    date: '2026-12-07',
-    tag: 'Long-Horizon',
-    tagZh: '长程规划',
-    title: 'Short Hops, Long Plans: Training-Free Graph + Short-Hop JEPA',
-    titleZh: 'Short Hops, Long Plans：揭示长程脆弱性与免训练图规划方案',
-    detail: 'Shows Push-T success drops from 92% (25 steps) to 31% (50) and 17% (75) under pure rollout; pairs offline state-graph search with JEPA world models restricted to reliable short hops.',
-    detailZh: '复现发现 Push-T 规划步数从 25 增至 50/75 步时成功率由 92% 骤降至 31%/17%；提出离线数据图搜索 + JEPA 仅负责短跳的免训练长程规划方案。',
-    urls: ['https://arxiv.org/abs/2612.11606']
+    date: '2026-12-21',
+    tag: 'Language Planning',
+    tagZh: '语言潜空间规划',
+    title: 'Language-Reasoning JEPA (ICLR 2027): Latent World Model for Language',
+    titleZh: 'Language-Reasoning JEPA（ICLR 2027）：用潜世界模型在语言推理上做规划',
+    detail: 'Transfers action-conditioned JEPA world-model planning to natural-language reasoning: predicts post-step latent problem states before committing tokens so planners search over semantically equivalent trajectories.',
+    detailZh: '将动作条件 JEPA 潜世界模型规划完整迁移至语言推理：在生成推理句之前先在潜空间预测各候选步的语义后果，克服单句部分可观与同义多表述难题。',
+    urls: ['https://arxiv.org/abs/2612.35332']
+  },
+  {
+    date: '2026-12-21',
+    tag: 'Embodied Control',
+    tagZh: '抗视觉失效操作',
+    title: 'DR-JEPA: 30M Dead-Reckoning JEPA Across All 40 LIBERO Tasks',
+    titleZh: 'DR-JEPA：30M 航位推算世界模型覆盖 40 项 LIBERO 任务，单相机抗延迟夺冠',
+    detail: 'Jointly trains forward & inverse dynamics without BC or online search: maintains a forward belief state during missing/stale frames, reaching 75.7% on LIBERO with 1 image/50 steps and #1 (58.9%) on stale-camera LIBERO-VPro.',
+    detailZh: '30M 轻量前向+逆动力学世界模型无需行为克隆与在线搜索，靠航位推算信念状态在每 50 步仅 1 帧时仍达 75.7%，在过时相机流 LIBERO-VPro 上单相机夺冠（58.9%）。',
+    urls: ['https://arxiv.org/abs/2612.35193']
+  },
+  {
+    date: '2026-12-20',
+    tag: 'WM Diagnostics',
+    tagZh: '世界模型动作审计',
+    title: 'How World Models Misjudge Actions (ICLR 2027): Causal Audit of LeWM',
+    titleZh: 'How World Models Misjudge Actions（ICLR 2027）：LeWM 动作失配因果审计',
+    detail: 'Controlled interventions on LeWM across 4 benchmarks show realized-endpoint scoring outranks predicted-endpoint scoring, exposing bidirectional action-encoder blind spots on Cube and over-sensitivity on TwoRoom.',
+    detailZh: '对 LeWM 开展四任务受控干预，揭示预测终点排序弱于真实终点、Cube 动作编码器几乎忽略推物动作差异而 TwoRoom 对无关指令过度敏感的双向失配。',
+    urls: ['https://arxiv.org/abs/2612.32755']
+  },
+  {
+    date: '2026-12-17',
+    tag: 'Sparse JEPA',
+    tagZh: '96% 稀疏表示',
+    title: 'S²-JEPA (ICLR 2027): Self-Sparsifying JEPA at 96% Sparsity',
+    titleZh: 'S²-JEPA（ICLR 2027）：按曲率自控稀疏节奏，96% 稀疏下反超固定稀疏 +14.5pp',
+    detail: 'Fixes gradient shrinkage in extreme-sparsity JEPA by pacing sparsity via loss curvature & code density: +14.5pp over fixed-sparse (+10.0pp on IN-1K), with 11.4× faster exact CPU retrieval and 10× smaller index.',
+    detailZh: '破解极端稀疏 JEPA 的梯度萎缩，无标签动态调控稀疏与优化强度；96% 稀疏下较固定稀疏高 14.5pp（IN-1K 高 10.0pp），CPU 精确检索提速 11.4× 且索引缩小 10×。',
+    urls: ['https://arxiv.org/abs/2612.29447']
+  },
+  {
+    date: '2026-12-16',
+    tag: 'Formal Theory',
+    tagZh: 'Lean 4 不可能定理',
+    title: 'Why JEPA and LeJEPA Can Fail at Every Global Optimum (Lean 4)',
+    titleZh: 'Why JEPA & LeJEPA Can Fail：带 Lean 4 证明的预测表示数学不可能定理',
+    detail: 'Constructs a stationary process where inputs allow 99% accuracy yet every non-constant global optimum of white self-prediction and two-view LeJEPA+SIGReg yields only 1% accuracy (990,001 distinct accuracies at equal loss).',
+    detailZh: '附 Lean 4 形式化证明：构造平稳过程使输入可达 99% 准确率，但白化自预测与双视图 LeJEPA+SIGReg 的所有非平凡全局最优解均仅得 1%，划清预测目标的严格理论边界。',
+    urls: ['https://arxiv.org/abs/2612.26987', 'https://github.com/jsmy-CTH/why-jepa-can-fail']
+  },
+  {
+    date: '2026-12-14',
+    tag: 'Panoramic Vision',
+    tagZh: '全景潜预测',
+    title: '360°-JEPA: 1.5 GPU-Hr Ray-Aligned Panoramic Adaptation (1.25k★)',
+    titleZh: '360°-JEPA（1,256★ MIT）：1.5 GPU 小时消除全景旋转鸿沟并开源 360RepBench',
+    detail: 'Predicts momentum-teacher embeddings along exact 3D spherical rays across rotated frames; scales DINOv3 (21M–6.7B) to 54.98 upright / 54.49 rotated mIoU with MIT code, HF weights, and 360RepBench.',
+    detailZh: '沿球面精确物理射线做动量教师潜预测，1.5 GPU 小时即可适配 21M–6.7B DINOv3 骨干至全景视觉（正/旋转 mIoU 54.98/54.49），同步开源权重与 360RepBench。',
+    urls: ['https://arxiv.org/abs/2612.22573', 'https://github.com/DeepCybo-PhysAI/360-JEPA', 'https://huggingface.co/Sofilyzia/360-JEPA']
+  },
+  {
+    date: '2026-12-14',
+    tag: 'World Models',
+    tagZh: '长程漂移恢复',
+    title: 'Drift-JEPA (AAAI 2027): Drift-Aware Long-Horizon Planning (+22.2pp)',
+    titleZh: 'Drift-JEPA（AAAI 2027）：漂移经验池恢复训练，六任务成功率 69.9%',
+    detail: 'Tackles the clean-feature training vs drifted-rollout inference mismatch via a drift experience pool & context/action risk estimator. Hits 69.9% avg success across 6 benchmarks (+22.2pp over JEPA-WM) with zero inference overhead.',
+    detailZh: '直击自回归展开时的特征漂移失配，以漂移经验池 + 条件风险估计器开展恢复训练；零额外推理开销下六项任务平均规划成功率达 69.9%（超 JEPA-WM +22.2pp）。',
+    urls: ['https://arxiv.org/abs/2612.22331']
   },
   {
     date: '2026-12-03',
@@ -33,66 +93,6 @@ export const latestPulse = [
     detail: 'Reducible loss scales as C^-0.176 (steeper than Chinchilla C^-0.154); optimal clips scale as N^0.49 vs N^1.19; test loss correlates with ImageNet-1K, SSv2, and LIBERO at |r| = 0.87–0.99.',
     detailZh: '覆盖 5.5M–1.01B 编码器与 17 万小时视频：可约损失按 C^-0.176 下降（陡于 Chinchilla 的 C^-0.154），最优数据按 N^0.49 增长，测试损失与三大下游任务高度相关（|r|=0.87–0.99）。',
     urls: ['https://arxiv.org/abs/2612.06223']
-  },
-  {
-    date: '2026-11-30',
-    tag: 'Latent Reasoning',
-    tagZh: '语言潜推理',
-    title: 'StepJEPA: Step-Level Latent Reasoning Beats Explicit CoT by +25pp',
-    titleZh: 'StepJEPA：SIGReg 稳定的步级潜推理，1B 规模超显式 CoT +25.0pp',
-    detail: 'Adds <1% parameters to turn causal LLMs into adaptive latent reasoners using SIGReg-stabilized step prediction. Reaches 80.5% on unseen 8-step arithmetic graphs at 1B (+25.0pp over CoT, 2.8× SIM-CoT).',
-    detailZh: '仅增不足 1% 参数即可用 SIGReg 步级潜预测将因果 LLM 转为自适应潜推理模型，在未见 8 步算术图上 1B 规模达 80.5%（超 CoT +25.0pp、2.8× SIM-CoT）。',
-    urls: ['https://arxiv.org/abs/2611.40377']
-  },
-  {
-    date: '2026-11-16',
-    tag: 'Collapse Theory',
-    tagZh: '坍塌理论',
-    title: 'SADL: Demand-Supply Geometry of Representation Collapse',
-    titleZh: 'SADL：从初始化“输入共享分量”诊断并修复 JEPA 坍塌',
-    detail: 'Reveals encoders start dominated by an input-shared component that BatchNorm projectors mask from regularizers; fixes collapse at the geometric root across LeWM and SSL benchmarks.',
-    detailZh: '揭示编码器从初始化起即被“输入共享分量”主导，且 BN 投影头会掩盖它导致正则失效；从需求-供给几何根治坍塌并开源 MIT 代码。',
-    urls: ['https://arxiv.org/abs/2611.21596', 'https://github.com/zju3dv/SADL']
-  },
-  {
-    date: '2026-11-07',
-    tag: 'Fast Planning',
-    tagZh: '高速规划',
-    title: 'WARP-JEPA: 9.6–18.8× Faster Amortized Planning on Frozen H-JEPA',
-    titleZh: 'WARP-JEPA：冻结 H-JEPA 上的摊销展开规划，提速 9.6–18.8 倍',
-    detail: 'Replaces costly test-time gradient descent (97.7% of episode runtime) with world-model-in-the-loop causal Transformer + parallel MLP trajectory proposers; boosts success up to +33.3pp.',
-    detailZh: '针对测试时梯度规划占 97.7% 耗时的问题，引入世界模型在环多候选提议器，在不重训世界模型的前提下推理提速 9.6–18.8×、成功率最高 +33.3pp。',
-    urls: ['https://arxiv.org/abs/2611.10806', 'https://github.com/hideinsewer/WARP-JEPA']
-  },
-  {
-    date: '2026-10-29',
-    tag: 'Theory',
-    tagZh: '多模态理论',
-    title: 'Proving & Improving the Platonic Representation Hypothesis with JEPAs',
-    titleZh: '用 JEPA 将“柏拉图表示假说”推进为可证明定理',
-    detail: 'Balestriero et al. formalize conditions under which JEPAs trained on distinct modalities converge to the same underlying world representation and derive improved training recipes.',
-    detailZh: 'Balestriero 等证明满足条件的 JEPA 在不同模态上将收敛至相同的世界表示，把多模态收敛假说转化为形式化定理。',
-    urls: ['https://arxiv.org/abs/2610.39302']
-  },
-  {
-    date: '2026-10-07',
-    tag: 'Robotics Scaling',
-    tagZh: '机器人缩放',
-    title: 'RoboJEPA: 8B Predictor Across 12 Robot Embodiments',
-    titleZh: 'RoboJEPA：12 种机器人本体与 8B 预测器揭示二阶幂律缩放',
-    detail: 'Meta FAIR scales robotic latent world models to 8B predictor parameters across 12 embodiments; imagination error follows a predictive power law enabling zero-shot visual goal planning.',
-    detailZh: 'Meta FAIR 在 12 种真实机器人本体数据上训练迄今最大的 8B JEPA 预测器，发现“想象误差”随算力呈可外推的二阶幂律。',
-    urls: ['https://arxiv.org/abs/2610.10515', 'https://github.com/facebookresearch/robo_jepa']
-  },
-  {
-    date: '2026-10-05',
-    tag: 'AMI Labs Open Release',
-    tagZh: 'AMI Labs 首个开源',
-    title: 'H-JEPA: End-to-End Hierarchical World Models (18% → 73.3%)',
-    titleZh: 'H-JEPA：AMI Labs 首个开源交付，端到端分层规划 18%→73.3%',
-    detail: 'Realizes LeCun\'s 2022 H-JEPA vision: 3-level action-conditioned JEPA stack plans top-down via subgoals, lifting Visual AntMaze from 18.0% to 73.3% (93 MIT checkpoints on Hugging Face).',
-    detailZh: '落地 LeCun 2022 分层构想：三层动作条件 JEPA 自顶向下输出子目标，Visual AntMaze 成功率从 18.0% 跃升至 73.3%，开源 MIT 代码与 93 个 HF 权重。',
-    urls: ['https://arxiv.org/abs/2610.06805', 'https://github.com/kevinghst/H-JEPA', 'https://huggingface.co/jepa-world-models/h-jepa']
   }
 ];
 

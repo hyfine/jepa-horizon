@@ -5,9 +5,9 @@
 <!-- AUTO:BADGES:START -->
 <p align="center">
   <a href="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml"><img src="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml/badge.svg" alt="Validate CI"></a>
-  <img src="https://img.shields.io/badge/snapshot-2026--12--16-0891b2?style=flat" alt="Snapshot 2026-12-16">
-  <img src="https://img.shields.io/badge/papers-150_verified-1e40af?style=flat" alt="150 papers">
-  <img src="https://img.shields.io/badge/open_repos-66-047857?style=flat" alt="66 open repos">
+  <img src="https://img.shields.io/badge/snapshot-2026--12--22-0891b2?style=flat" alt="Snapshot 2026-12-22">
+  <img src="https://img.shields.io/badge/papers-164_verified-1e40af?style=flat" alt="164 papers">
+  <img src="https://img.shields.io/badge/open_repos-71-047857?style=flat" alt="71 open repos">
   <img src="https://img.shields.io/badge/families-15-7c3aed?style=flat" alt="15 families">
   <img src="https://img.shields.io/badge/must--read-10_landmarks-d97706?style=flat" alt="10 landmarks">
   <img src="https://img.shields.io/badge/license-MIT_%2F_CC_BY_4.0-475569?style=flat" alt="License MIT / CC BY 4.0">
@@ -19,21 +19,21 @@
   <a href="https://hyfine.github.io/jepa-horizon/#growth-tree-stage"><strong>🌳 Interactive Growth Tree</strong></a> ·
   <a href="https://hyfine.github.io/jepa-horizon/#arch-lab"><strong>⚡ Architecture Lab</strong></a> ·
   <a href="docs/papers/README.md"><strong>📖 6 Illustrated Deep Dives (29 Orig. Figs)</strong></a> ·
-  <a href="CATALOG.md"><strong>📚 Master Catalog (150 Papers · 66 Repos)</strong></a>
+  <a href="CATALOG.md"><strong>📚 Master Catalog (164 Papers · 71 Repos)</strong></a>
 </p>
 
 # JEPA Horizon
 
-> **One primary-source observatory for Joint Embedding Predictive Architectures (JEPA) and Latent World Models:** tracking the shift from pixel reconstruction and hand-crafted augmentations to representation-space prediction, provable anti-collapse (`SIGReg`), and hierarchical latent planning (`H-JEPA`) across **150 verified papers**, **66 live-audited open-source repos**, **15 methodology families**, **18 public weight suites**, and **6 illustrated landmark deep dives** — 100% offline with zero external runtime dependencies.
+> **One primary-source observatory for Joint Embedding Predictive Architectures (JEPA) and Latent World Models:** tracking the shift from pixel reconstruction and hand-crafted augmentations to representation-space prediction, provable anti-collapse (`SIGReg`), and hierarchical latent planning (`H-JEPA`) across **164 verified papers**, **71 live-audited open-source repos**, **15 methodology families**, **19 public weight suites**, and **6 illustrated landmark deep dives** — 100% offline with zero external runtime dependencies.
 
 ### Start here in 10 seconds
 
 | If you want to… | Go directly to | What you get |
 |---|---|---|
-| **See the whole JEPA landscape at once** | [Interactive Living Growth Tree](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [5 Independent Coordinates](#visual-panorama-growth-tree--five-independent-coordinates) | 61 landmarks rising across 6 trunks (`A–F`) & 8 eras + 5 orthogonal lenses to dissect any JEPA paper |
+| **See the whole JEPA landscape at once** | [Interactive Living Growth Tree](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [5 Independent Coordinates](#visual-panorama-growth-tree--five-independent-coordinates) | 65 landmarks rising across 6 trunks (`A–F`) & 8 eras + 5 orthogonal lenses to dissect any JEPA paper |
 | **Master core mechanisms & equations** | [Interactive Architecture Lab](https://hyfine.github.io/jepa-horizon/#arch-lab) · [Architecture Guide](docs/architecture-guide.en.md) | Live animated blueprints (`I-JEPA` → `V-JEPA 2.1` → `LeJEPA` → `VL-JEPA` → `LeWM` → `H-JEPA`), PyTorch `SIGReg` & collapse diagnostics |
 | **Read landmark papers with original figures** | [6 Illustrated Paper Deep Dives](docs/papers/README.md) · [Full Chinese Survey](docs/deep-dive-survey.zh-CN.md) | 29 attributed original figures extracted directly from LeCun 2022 PDF & arXiv papers |
-| **Pick codebases & checkpoints to run today** | [66 Live-Audited Repos & 18 Weight Suites](https://hyfine.github.io/jepa-horizon/#ecosystem) · [Master Catalog](CATALOG.md) | Live GitHub star counts, licenses, `transformers` / `lejepa` / `H-JEPA` 60-second quickstarts |
+| **Pick codebases & checkpoints to run today** | [71 Live-Audited Repos & 19 Weight Suites](https://hyfine.github.io/jepa-horizon/#ecosystem) · [Master Catalog](CATALOG.md) | Live GitHub star counts, licenses, `transformers` / `lejepa` / `H-JEPA` 60-second quickstarts |
 
 ---
 
@@ -67,15 +67,15 @@ Every deep dive in [`docs/papers/`](docs/papers/README.md) archives original hig
 <!-- AUTO:PULSE:START -->
 | Date | Track | Milestone | Verified Breakthrough & Why It Matters |
 |---|---|---|---|
-| **2026-12-14** | **World Models** | [**Drift-JEPA (AAAI 2027): Drift-Aware Long-Horizon Planning**](https://arxiv.org/abs/2612.22331) | Tackles the clean-feature training vs drifted-rollout inference mismatch via a drift experience pool & context/action risk estimator. Hits 69.9% avg success across 6 benchmarks (+22.2pp over JEPA-WM, +29.2pp over DINO-WM) with zero extra inference overhead. |
-| **2026-12-07** | **Long-Horizon** | [**Short Hops, Long Plans: Training-Free Graph + Short-Hop JEPA**](https://arxiv.org/abs/2612.11606) | Shows Push-T success drops from 92% (25 steps) to 31% (50) and 17% (75) under pure rollout; pairs offline state-graph search with JEPA world models restricted to reliable short hops. |
+| **2026-12-21** | **JEPA × Video Gen** | [**WorldFlow (ICLR 2027): States Before Pixels in Native V-JEPA Space**](https://arxiv.org/abs/2612.35523) | KlingAI Research decouples world-state modeling from pixel rendering: a Riemannian flow model generates unified world states directly in native V-JEPA space before VAE rendering, yielding aligned RGB, depth, flow, segmentation, and pose. |
+| **2026-12-21** | **Language Planning** | [**Language-Reasoning JEPA (ICLR 2027): Latent World Model for Language**](https://arxiv.org/abs/2612.35332) | Transfers action-conditioned JEPA world-model planning to natural-language reasoning: predicts post-step latent problem states before committing tokens so planners search over semantically equivalent trajectories. |
+| **2026-12-21** | **Embodied Control** | [**DR-JEPA: 30M Dead-Reckoning JEPA Across All 40 LIBERO Tasks**](https://arxiv.org/abs/2612.35193) | Jointly trains forward & inverse dynamics without BC or online search: maintains a forward belief state during missing/stale frames, reaching 75.7% on LIBERO with 1 image/50 steps and #1 (58.9%) on stale-camera LIBERO-VPro. |
+| **2026-12-20** | **WM Diagnostics** | [**How World Models Misjudge Actions (ICLR 2027): Causal Audit of LeWM**](https://arxiv.org/abs/2612.32755) | Controlled interventions on LeWM across 4 benchmarks show realized-endpoint scoring outranks predicted-endpoint scoring, exposing bidirectional action-encoder blind spots on Cube and over-sensitivity on TwoRoom. |
+| **2026-12-17** | **Sparse JEPA** | [**S²-JEPA (ICLR 2027): Self-Sparsifying JEPA at 96% Sparsity**](https://arxiv.org/abs/2612.29447) | Fixes gradient shrinkage in extreme-sparsity JEPA by pacing sparsity via loss curvature & code density: +14.5pp over fixed-sparse (+10.0pp on IN-1K), with 11.4× faster exact CPU retrieval and 10× smaller index. |
+| **2026-12-16** | **Formal Theory** | [**Why JEPA and LeJEPA Can Fail at Every Global Optimum (Lean 4)**](https://arxiv.org/abs/2612.26987) | Constructs a stationary process where inputs allow 99% accuracy yet every non-constant global optimum of white self-prediction and two-view LeJEPA+SIGReg yields only 1% accuracy (990,001 distinct accuracies at equal loss). |
+| **2026-12-14** | **Panoramic Vision** | [**360°-JEPA: 1.5 GPU-Hr Ray-Aligned Panoramic Adaptation (1.25k★)**](https://arxiv.org/abs/2612.22573) | Predicts momentum-teacher embeddings along exact 3D spherical rays across rotated frames; scales DINOv3 (21M–6.7B) to 54.98 upright / 54.49 rotated mIoU with MIT code, HF weights, and 360RepBench. |
+| **2026-12-14** | **World Models** | [**Drift-JEPA (AAAI 2027): Drift-Aware Long-Horizon Planning (+22.2pp)**](https://arxiv.org/abs/2612.22331) | Tackles the clean-feature training vs drifted-rollout inference mismatch via a drift experience pool & context/action risk estimator. Hits 69.9% avg success across 6 benchmarks (+22.2pp over JEPA-WM) with zero inference overhead. |
 | **2026-12-03** | **Scaling Laws** | [**LeVJEPA Scaling Laws (5.5M–1.01B, 170K hrs Video)**](https://arxiv.org/abs/2612.06223) | Reducible loss scales as C^-0.176 (steeper than Chinchilla C^-0.154); optimal clips scale as N^0.49 vs N^1.19; test loss correlates with ImageNet-1K, SSv2, and LIBERO at \|r\| = 0.87–0.99. |
-| **2026-11-30** | **Latent Reasoning** | [**StepJEPA: Step-Level Latent Reasoning Beats Explicit CoT by +25pp**](https://arxiv.org/abs/2611.40377) | Adds <1% parameters to turn causal LLMs into adaptive latent reasoners using SIGReg-stabilized step prediction. Reaches 80.5% on unseen 8-step arithmetic graphs at 1B (+25.0pp over CoT, 2.8× SIM-CoT). |
-| **2026-11-16** | **Collapse Theory** | [**SADL: Demand-Supply Geometry of Representation Collapse**](https://arxiv.org/abs/2611.21596) | Reveals encoders start dominated by an input-shared component that BatchNorm projectors mask from regularizers; fixes collapse at the geometric root across LeWM and SSL benchmarks. |
-| **2026-11-07** | **Fast Planning** | [**WARP-JEPA: 9.6–18.8× Faster Amortized Planning on Frozen H-JEPA**](https://arxiv.org/abs/2611.10806) | Replaces costly test-time gradient descent (97.7% of episode runtime) with world-model-in-the-loop causal Transformer + parallel MLP trajectory proposers; boosts success up to +33.3pp. |
-| **2026-10-29** | **Theory** | [**Proving & Improving the Platonic Representation Hypothesis with JEPAs**](https://arxiv.org/abs/2610.39302) | Balestriero et al. formalize conditions under which JEPAs trained on distinct modalities converge to the same underlying world representation and derive improved training recipes. |
-| **2026-10-07** | **Robotics Scaling** | [**RoboJEPA: 8B Predictor Across 12 Robot Embodiments**](https://arxiv.org/abs/2610.10515) | Meta FAIR scales robotic latent world models to 8B predictor parameters across 12 embodiments; imagination error follows a predictive power law enabling zero-shot visual goal planning. |
-| **2026-10-05** | **AMI Labs Open Release** | [**H-JEPA: End-to-End Hierarchical World Models (18% → 73.3%)**](https://arxiv.org/abs/2610.06805) | Realizes LeCun's 2022 H-JEPA vision: 3-level action-conditioned JEPA stack plans top-down via subgoals, lifting Visual AntMaze from 18.0% to 73.3% (93 MIT checkpoints on Hugging Face). |
 <!-- AUTO:PULSE:END -->
 
 ---
@@ -114,18 +114,18 @@ Every deep dive in [`docs/papers/`](docs/papers/README.md) archives original hig
 <!-- AUTO:TOP_REPOS:START -->
 | Repository | Maintainer | Method | Stars (Verified) | License | Best For |
 |---|---|---|---:|---|---|
-| [**`facebookresearch/vjepa2`**](https://github.com/facebookresearch/vjepa2) | Meta FAIR | V-JEPA 2 / 2-AC / 2.1 | **5,007** | `MIT` | 视频理解、机器人世界模型与规划的首选起点 |
-| [**`lucas-maes/le-wm`**](https://github.com/lucas-maes/le-wm) | Lucas Maes 等 | LeWorldModel | **4,712** | `MIT` | 单 GPU 训练像素级世界模型 |
-| [**`facebookresearch/jepa`**](https://github.com/facebookresearch/jepa) | Meta FAIR | V-JEPA | **4,258** | `CC-BY-NC-4.0 / See repo` | 视频 JEPA 预训练与 attentive probe 评测 |
-| [**`lightly-ai/lightly`**](https://github.com/lightly-ai/lightly) | Lightly | 通用 SSL 库 | **3,844** | `MIT` | 工业级 SSL 工具箱 |
-| [**`facebookresearch/ijepa`**](https://github.com/facebookresearch/ijepa) | Meta FAIR | I-JEPA | **3,485** | `CC-BY-NC-4.0 / See repo` | 复现 I-JEPA、获取图像 JEPA 权重 |
-| [**`galilai-group/stable-worldmodel`**](https://github.com/galilai-group/stable-worldmodel) | galilai-group | stable-worldmodel | **2,341** | `MIT` | 世界模型研究基础设施（LeWM 依赖） |
-| [**`galilai-group/lejepa`**](https://github.com/galilai-group/lejepa) | Balestriero 团队（galilai-group） | LeJEPA / SIGReg | **1,433** | `见仓库` | 去启发式 JEPA 预训练、SIGReg 正则 |
-| [**`facebookresearch/eb_jepa`**](https://github.com/facebookresearch/eb_jepa) | Meta FAIR | EB-JEPA | **830** | `Apache-2.0` | 教学与快速原型的首选 |
-| [**`zju3dv/INTACT-JEPA`**](https://github.com/zju3dv/INTACT-JEPA) | 浙江大学 3DV | INTACT | **746** | `MIT` | 低延迟控制 |
-| [**`gaoyuezhou/dino_wm`**](https://github.com/gaoyuezhou/dino_wm) | Gaoyue Zhou 等 | DINO-WM | **642** | `MIT` | 世界模型基线 |
-| [**`ginwind/VLA-JEPA`**](https://github.com/ginwind/VLA-JEPA) | Sun 等 | VLA-JEPA | **641** | `Apache-2.0` | VLA 策略的潜世界模型预训练 |
-| [**`facebookresearch/jepa-wms`**](https://github.com/facebookresearch/jepa-wms) | Meta FAIR | JEPA-WMs | **536** | `见仓库` | 世界模型设计消融与规划基线 |
+| [**`facebookresearch/vjepa2`**](https://github.com/facebookresearch/vjepa2) | Meta FAIR | V-JEPA 2 / 2-AC / 2.1 | **5,050** | `MIT` | 视频理解、机器人世界模型与规划的首选起点 |
+| [**`lucas-maes/le-wm`**](https://github.com/lucas-maes/le-wm) | Lucas Maes 等 | LeWorldModel | **4,730** | `MIT` | 单 GPU 训练像素级世界模型 |
+| [**`facebookresearch/jepa`**](https://github.com/facebookresearch/jepa) | Meta FAIR | V-JEPA | **4,327** | `CC-BY-NC-4.0 / See repo` | 视频 JEPA 预训练与 attentive probe 评测 |
+| [**`lightly-ai/lightly`**](https://github.com/lightly-ai/lightly) | Lightly | 通用 SSL 库 | **3,849** | `MIT` | 工业级 SSL 工具箱 |
+| [**`facebookresearch/ijepa`**](https://github.com/facebookresearch/ijepa) | Meta FAIR | I-JEPA | **3,495** | `CC-BY-NC-4.0 / See repo` | 复现 I-JEPA、获取图像 JEPA 权重 |
+| [**`galilai-group/stable-worldmodel`**](https://github.com/galilai-group/stable-worldmodel) | galilai-group | stable-worldmodel | **2,355** | `MIT` | 世界模型研究基础设施（LeWM 依赖） |
+| [**`zju3dv/INTACT-JEPA`**](https://github.com/zju3dv/INTACT-JEPA) | 浙江大学 3DV | INTACT | **1,449** | `MIT` | 低延迟控制 |
+| [**`galilai-group/lejepa`**](https://github.com/galilai-group/lejepa) | Balestriero 团队（galilai-group） | LeJEPA / SIGReg | **1,447** | `见仓库` | 去启发式 JEPA 预训练、SIGReg 正则 |
+| [**`DeepCybo-PhysAI/360-JEPA`**](https://github.com/DeepCybo-PhysAI/360-JEPA) | DeepCybo / WHU / ZGC Academy | 360°-JEPA | **1,256** | `MIT` | 全景视觉表征与 360RepBench 评测 |
+| [**`facebookresearch/eb_jepa`**](https://github.com/facebookresearch/eb_jepa) | Meta FAIR | EB-JEPA | **839** | `Apache-2.0` | 教学与快速原型的首选 |
+| [**`ginwind/VLA-JEPA`**](https://github.com/ginwind/VLA-JEPA) | Sun 等 | VLA-JEPA | **646** | `Apache-2.0` | VLA 策略的潜世界模型预训练 |
+| [**`gaoyuezhou/dino_wm`**](https://github.com/gaoyuezhou/dino_wm) | Gaoyue Zhou 等 | DINO-WM | **644** | `MIT` | 世界模型基线 |
 <!-- AUTO:TOP_REPOS:END -->
 
 [![JEPA Horizon Dataset Atlas: 15 Methodology Families, Yearly Publication Growth, and Top Open-Source Repos.](assets/family-distribution.svg)](https://hyfine.github.io/jepa-horizon/#ecosystem)

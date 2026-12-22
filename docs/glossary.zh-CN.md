@@ -1,6 +1,6 @@
 # JEPA 术语与缩写对照表
 
-> 由 `data/resources.json` 自动生成（快照日期：2026-12-16，共收录 67 条术语与 6 组同名缩写提示）。
+> 由 `data/resources.json` 自动生成（快照日期：2026-12-22，共收录 67 条术语与 6 组同名缩写提示）。
 
 ## 一、核心缩写与术语
 
@@ -81,6 +81,6 @@
 | **C-JEPA** | Contrastive-JEPA：将 VICReg 正则引入 I-JEPA（Mo & Tong，NeurIPS 2024，arXiv:2410.19560） ; Causal-JEPA：对象级潜变量掩码关系世界模型（Nam et al.，ICML 2026，arXiv:2602.11389，galilai-group/cjepa） |
 | **S-JEPA** | Signal-JEPA：面向脑电 EEG 的动态空间注意力跨数据集迁移（2024，arXiv:2403.11772） ; 骨架 S-JEPA：3D 骨架动作识别（ECCV 2024） ; 随机潜变量 S-JEPA：把条件变量 z 实现为概率潜变量（WACV 2027，arXiv:2611.09302） |
 | **T-JEPA** | 轨迹 T-JEPA：时空轨迹相似度计算（2024，arXiv:2406.12913） ; 表格 T-JEPA：无增广表格数据自监督（ICLR 2025，arXiv:2410.05016） |
-| **H-JEPA** | LeCun 2022 立场论文提出的分层 JEPA 概念蓝图 ; Zhang et al. 2026（AMI Labs 等）端到端分层世界模型实现（arXiv:2610.06805） ; Hamiltonian JEPA（亦称 HamJEPA，arXiv:2609.33497，论文中亦自称 H-JEPA） |
+| **H-JEPA** | LeCun 2022 立场论文提出的分层 JEPA 概念蓝图 ; Zhang et al. 2026（AMI Labs 等）端到端分层世界模型实现（arXiv:2610.06805） ; Hamiltonian JEPA（亦称 HamJEPA，arXiv:2609.33497，论文自称 H-JEPA；另注意区分量子采样论文 Hamiltonian-Native JEPA，arXiv:2612.27936） |
 | **MJEPA / M-JEPA** | MJEPA：Meta FAIR 共享编码器音视频 JEPA（2026，arXiv:2606.25225） ; M-JEPA：MC-JEPA 中的运动光流预测分支（2023，arXiv:2307.12698） |
 | **VJEPA / V-JEPA** | V-JEPA：Meta FAIR 视频自监督主线系列（V-JEPA / 2 / 2.1，2024–2026） ; VJEPA：变分概率世界模型 Variational JEPA（2026-01，arXiv:2601.14354） |
