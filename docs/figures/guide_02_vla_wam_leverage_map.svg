@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 680" width="1240" height="680" role="img" aria-label="VLA 与 WAM 四大模块解构及 JEPA 最具爆发力的三个卡位">
+  <style>
+  .s { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  .f { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes gFlow { to { stroke-dashoffset: -36; } }
+  @keyframes gPulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+  .flow { stroke-dasharray: 7 5; animation: gFlow 1.7s linear infinite; }
+  .flow-s { stroke-dasharray: 5 5; animation: gFlow 2.6s linear infinite; }
+  .pulse { animation: gPulse 2.5s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="g2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="55%" stop-color="#0b1a2d"/>
+      <stop offset="100%" stop-color="#081424"/>
+    </linearGradient>
+    <pattern id="g2-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 L0 0 0 28" fill="none" stroke="#18304c" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <marker id="g2-ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="g2-at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="g2-aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="g2-av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="g2-ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+  <rect width="1240" height="680" rx="20" fill="url(#g2-bg)"/>
+  <rect width="1240" height="680" rx="20" fill="url(#g2-grid)"/>
+  <rect x="1" y="1" width="1238" height="678" rx="19" fill="none" stroke="#1e3856" stroke-width="1.5"/>
+
+  <text x="36" y="40" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">FIG G2 · VLA / WAM FOUR-MODULE ANATOMY &amp; JEPA LEVERAGE HEATMAP</text>
+  <text x="36" y="72" class="f" fill="#f8fafc" font-size="25" font-weight="700">拆解现代 VLA / WAM 四大模块：JEPA 在哪里最出彩？Action Expert 怎么配合？</text>
+
+  <!-- Top Row: 4 Standard VLA/WAM Modules -->
+  <!-- Module 1: Vision Backbone -->
+  <rect x="36" y="106" width="256" height="248" rx="15" fill="#0d2339" stroke="#38bdf8" stroke-width="1.9"/>
+  <rect x="36" y="106" width="256" height="34" rx="15" fill="#0c3c59"/>
+  <rect x="36" y="126" width="256" height="14" fill="#0c3c59"/>
+  <text x="52" y="128" class="m" fill="#7dd3fc" font-size="11" font-weight="800">🥈 SLOT 1 · 视觉感知底座</text>
+  <text x="52" y="164" class="s" fill="#f8fafc" font-size="17" font-weight="800">① Vision Encoder</text>
+  <text x="52" y="187" class="s" fill="#94a3b8" font-size="12">现状：CLIP / SigLIP 偏图文语义</text>
+  <text x="52" y="207" class="s" fill="#94a3b8" font-size="12">短板：缺运动、接触、3D 空间几何</text>
+  <rect x="50" y="222" width="228" height="116" rx="10" fill="#081728" stroke="#0284c7"/>
+  <text x="62" y="243" class="m" fill="#38bdf8" font-size="10.5" font-weight="700">JEPA 升级方案（立即可落地）</text>
+  <text x="62" y="264" class="s" fill="#e2e8f0" font-size="11.8">• V-JEPA 2.1（稠密+深层监督）</text>
+  <text x="62" y="283" class="s" fill="#e2e8f0" font-size="11.8">• 与 DINOv3 / SigLIP 双流融合</text>
+  <text x="62" y="302" class="s" fill="#e2e8f0" font-size="11.8">• MV-JEPA 跨相机视角对齐</text>
+  <text x="62" y="324" class="m" fill="#6ee7b7" font-size="10">杠杆评级：★★★★☆（最稳健）</text>
+
+  <!-- Module 2: VLM Semantic Trunk -->
+  <rect x="334" y="106" width="252" height="248" rx="15" fill="#131c35" stroke="#a78bfa" stroke-width="1.5"/>
+  <rect x="334" y="106" width="252" height="34" rx="15" fill="#231c49"/>
+  <rect x="334" y="126" width="252" height="14" fill="#231c49"/>
+  <text x="350" y="128" class="m" fill="#d8b4fe" font-size="11" font-weight="800">AUX · 语义指令主干</text>
+  <text x="350" y="164" class="s" fill="#f8fafc" font-size="17" font-weight="800">② VLM Semantic Trunk</text>
+  <text x="350" y="187" class="s" fill="#94a3b8" font-size="12">职责：听懂指令、跨物体常识推理</text>
+  <text x="350" y="207" class="s" fill="#94a3b8" font-size="12">注意：纯作前缀注入组合泛化偏弱</text>
+  <rect x="348" y="222" width="224" height="116" rx="10" fill="#0d1328" stroke="#6d28d9"/>
+  <text x="360" y="243" class="m" fill="#c4b5fd" font-size="10.5" font-weight="700">JEPA 辅助用法（仅训练期）</text>
+  <text x="360" y="264" class="s" fill="#e2e8f0" font-size="11.8">• DexPrism：VLM 未来查询对齐</text>
+  <text x="360" y="283" class="s" fill="#e2e8f0" font-size="11.8">• Juno：解耦推理分支防干扰</text>
+  <text x="360" y="302" class="s" fill="#e2e8f0" font-size="11.8">• ThinkJEPA：提供高层语义子目标</text>
+  <text x="360" y="324" class="m" fill="#cbd5e1" font-size="10">杠杆评级：★★★☆☆（辅助增效）</text>
+
+  <!-- Module 3: Latent Dynamics Bridge (GOLD #1!) -->
+  <rect x="628" y="96" width="276" height="268" rx="16" fill="#0a292d" stroke="#2dd4bf" stroke-width="2.6"/>
+  <rect x="628" y="96" width="276" height="36" rx="16" fill="#0f766e"/>
+  <rect x="628" y="118" width="276" height="14" fill="#0f766e"/>
+  <text x="644" y="120" class="m" fill="#ffffff" font-size="11.2" font-weight="800">🥇 #1 最大爆发卡位 · 物理中脑</text>
+  <text x="644" y="158" class="s" fill="#ffffff" font-size="17.5" font-weight="800">③ Latent Dynamics Bridge</text>
+  <text x="644" y="180" class="s" fill="#99f6e4" font-size="12">潜未来状态预测桥 + 分层子目标</text>
+  <rect x="642" y="196" width="248" height="154" rx="10" fill="#071e22" stroke="#2dd4bf" stroke-width="1.3"/>
+  <text x="654" y="217" class="m" fill="#5eead4" font-size="10.5" font-weight="700">四大杀手级能力（一手实证）</text>
+  <text x="654" y="238" class="s" fill="#f1f5f9" font-size="11.8">• 直喂 Action Expert：组合泛化 4× (π0.5)</text>
+  <text x="654" y="258" class="s" fill="#f1f5f9" font-size="11.8">• Roll-JEPA：隐式去噪压缩，LIBERO 96.7%</text>
+  <text x="654" y="278" class="s" fill="#f1f5f9" font-size="11.8">• HA-WAM：浅层 VAE + 中层 DINO 监督</text>
+  <text x="654" y="298" class="s" fill="#f1f5f9" font-size="11.8">• H-JEPA + ECP + DR-JEPA：分层/防卡死/盲操</text>
+  <text x="654" y="334" class="m" fill="#fbbf24" font-size="10.8" font-weight="800">杠杆评级：★★★★★（头号研究金矿！）</text>
+
+  <!-- Module 4: Action Expert (Nuanced Answer!) -->
+  <rect x="946" y="106" width="258" height="248" rx="15" fill="#221b14" stroke="#fbbf24" stroke-width="1.9"/>
+  <rect x="946" y="106" width="258" height="34" rx="15" fill="#4d3210"/>
+  <rect x="946" y="126" width="258" height="14" fill="#4d3210"/>
+  <text x="962" y="128" class="m" fill="#fde68a" font-size="11" font-weight="800">⚡ SLOT 4 · 50Hz 连续动作小脑</text>
+  <text x="962" y="164" class="s" fill="#f8fafc" font-size="17" font-weight="800">④ Action Expert</text>
+  <text x="962" y="187" class="s" fill="#fca5a5" font-size="12" font-weight="700">✗ 不建议用纯 JEPA 取代 Flow 头！</text>
+  <text x="962" y="206" class="s" fill="#cbd5e1" font-size="11.5">多峰动作需 Flow Matching / Diffusion</text>
+  <rect x="960" y="222" width="230" height="116" rx="10" fill="#17120c" stroke="#d97706"/>
+  <text x="972" y="243" class="m" fill="#fbbf24" font-size="10.5" font-weight="700">✓ 最佳配合：JEPA 赋能 Flow 头</text>
+  <text x="972" y="264" class="s" fill="#f1f5f9" font-size="11.8">• 直接条件化：吃 (s_t, ŝ_{t+Δ})</text>
+  <text x="972" y="283" class="s" fill="#f1f5f9" font-size="11.8">• LeWAM：潜预测 + 动作流联合训</text>
+  <text x="972" y="302" class="s" fill="#f1f5f9" font-size="11.8">• DexPrism：特权流速度残差修正</text>
+  <text x="972" y="324" class="m" fill="#fde68a" font-size="10">结论：Flow 输出 + JEPA 条件与正则</text>
+
+  <!-- Main horizontal pipeline arrows -->
+  <path d="M292 230 L332 230" stroke="#38bdf8" stroke-width="2.6" class="flow" marker-end="url(#g2-ac)"/>
+  <path d="M586 230 L626 230" stroke="#a78bfa" stroke-width="2.6" class="flow" marker-end="url(#g2-av)"/>
+  <path d="M904 230 L944 230" stroke="#2dd4bf" stroke-width="3" class="flow" marker-end="url(#g2-at)"/>
+
+  <!-- Direct shortcut arrow: Vision JEPA -> Action Expert (arXiv:2612.33834 finding!) -->
+  <path d="M164 354 L164 410 L1075 410 L1075 356" fill="none" stroke="#fbbf24" stroke-width="2.2" class="flow-s" marker-end="url(#g2-aa)"/>
+  <rect x="356" y="394" width="528" height="32" rx="16" fill="#231c12" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="620" y="414" text-anchor="middle" class="s" fill="#fde68a" font-size="12" font-weight="700">★ 关键实证 (arXiv:2612.33834)：JEPA 表征直连 Action Expert 比仅做 VLM 前缀组合泛化高 ~4×</text>
+
+  <!-- Bottom Comparative Table: 4 Integration Paradigms -->
+  <rect x="36" y="454" width="1168" height="196" rx="15" fill="#0c1c31" stroke="#1e3c5e"/>
+  <text x="58" y="484" class="m" fill="#2dd4bf" font-size="11.5" font-weight="800" letter-spacing="1.2">FOUR PROVEN JEPA × VLA/WAM WIRING PATTERNS (2026 PRIMARY EVIDENCE)</text>
+
+  <g transform="translate(56, 500)">
+    <rect x="0" y="0" width="268" height="130" rx="10" fill="#10253f" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="14" y="24" class="s" fill="#7dd3fc" font-size="13" font-weight="800">模式 A · 预训练底座 / 双流融合</text>
+    <text x="14" y="46" class="m" fill="#94a3b8" font-size="10.2">VLA-JEPA · V-JEPA 2.1 · Juno</text>
+    <text x="14" y="70" class="s" fill="#cbd5e1" font-size="11.5">防泄漏潜状态预训练，去掉外观捷径</text>
+    <text x="14" y="90" class="s" fill="#cbd5e1" font-size="11.5">Juno 真机分布偏移保 70-75% vs 0%</text>
+    <text x="14" y="114" class="m" fill="#6ee7b7" font-size="10">推理开销：≈ 0 额外延迟</text>
+
+    <rect x="286" y="0" width="268" height="130" rx="10" fill="#0d2c30" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="300" y="24" class="s" fill="#5eead4" font-size="13" font-weight="800">模式 B · 隐式压缩 + 联合动作头</text>
+    <text x="300" y="46" class="m" fill="#99f6e4" font-size="10.2">Roll-JEPA · LeWAM · Beyond Collapse</text>
+    <text x="300" y="70" class="s" fill="#e2e8f0" font-size="11.5">潜预测压缩噪声 + 动作梯度防坍塌</text>
+    <text x="300" y="90" class="s" fill="#e2e8f0" font-size="11.5">20M LIBERO 96.7% · 接触 28→89.7%</text>
+    <text x="300" y="114" class="m" fill="#fbbf24" font-size="10">★ 微调期请关掉 SIGReg！</text>
+
+    <rect x="572" y="0" width="268" height="130" rx="10" fill="#1b1a38" stroke="#a78bfa" stroke-width="1.2"/>
+    <text x="586" y="24" class="s" fill="#d8b4fe" font-size="13" font-weight="800">模式 C · 仅训练期特权辅助蒸馏</text>
+    <text x="586" y="46" class="m" fill="#c4b5fd" font-size="10.2">DexPrism · HA-WAM</text>
+    <text x="586" y="70" class="s" fill="#cbd5e1" font-size="11.5">训练期用未来潜态/VAE/DINO 监督</text>
+    <text x="586" y="90" class="s" fill="#cbd5e1" font-size="11.5">部署丢弃教师，仅留轻量残差速度头</text>
+    <text x="586" y="114" class="m" fill="#6ee7b7" font-size="10">DexJoCo +10.6pp · O6 +15.0pp</text>
+
+    <rect x="858" y="0" width="268" height="130" rx="10" fill="#231c15" stroke="#fbbf24" stroke-width="1.2"/>
+    <text x="872" y="24" class="s" fill="#fde68a" font-size="13" font-weight="800">模式 D · 分层中脑 + 航位推算</text>
+    <text x="872" y="46" class="m" fill="#fbbf24" font-size="10.2">H-JEPA · DR-JEPA · ECP · LS-JEPA</text>
+    <text x="872" y="70" class="s" fill="#cbd5e1" font-size="11.5">长程子目标分解 + 卡死历史纠偏</text>
+    <text x="872" y="90" class="s" fill="#cbd5e1" font-size="11.5">遮挡/丢帧靠前向信念推演稳控</text>
+    <text x="872" y="114" class="m" fill="#6ee7b7" font-size="10">AntMaze 73.3% · 1帧/50步 75.7%</text>
+  </g>
+</svg>

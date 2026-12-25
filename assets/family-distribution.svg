@@ -49,7 +49,7 @@
   <rect width="1180" height="560" rx="18" fill="url(#fd-grid)"/>
   <rect x="1" y="1" width="1178" height="558" rx="17" fill="none" stroke="#1e3a5a" stroke-width="1.5"/>
 
-  <text x="34" y="38" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">FIG 06 · SSOT EVIDENCE ATLAS (176 CURATED PAPERS · 78 REPOS · AS OF 2026-12-25)</text>
+  <text x="34" y="38" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">FIG 06 · SSOT EVIDENCE ATLAS (178 CURATED PAPERS · 78 REPOS · AS OF 2026-12-25)</text>
   <text x="34" y="66" class="f" fill="#f8fafc" font-size="22" font-weight="800">15 Methodology Families, Rapid 2025–2026 Expansion &amp; Open-Source Traction</text>
 
   <!-- Left: 15 Families horizontal bars -->
@@ -58,78 +58,78 @@
   
       <text x="54" y="145" class="m" fill="#64748b" font-size="10.5" font-weight="700">F0</text>
       <text x="86" y="145" class="f" fill="#cbd5e1" font-size="11.2">Foundations &amp; Precursors</text>
-      <rect x="292" y="134" width="115" height="14" rx="4" fill="#64748b" opacity="0.9"/>
-      <text x="413" y="145" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">18</text>
+      <rect x="292" y="134" width="110" height="14" rx="4" fill="#64748b" opacity="0.9"/>
+      <text x="408" y="145" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">18</text>
     
       <text x="54" y="170.5" class="m" fill="#a78bfa" font-size="10.5" font-weight="700">F1</text>
       <text x="86" y="170.5" class="f" fill="#cbd5e1" font-size="11.2">Theory, Analysis &amp; Object…</text>
-      <rect x="292" y="159.5" width="165" height="14" rx="4" fill="#a78bfa" opacity="0.9"/>
-      <text x="463" y="170.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">26</text>
+      <rect x="292" y="159.5" width="158" height="14" rx="4" fill="#a78bfa" opacity="0.9"/>
+      <text x="456" y="170.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">26</text>
     
       <text x="54" y="196" class="m" fill="#38bdf8" font-size="10.5" font-weight="700">F2</text>
       <text x="86" y="196" class="f" fill="#cbd5e1" font-size="11.2">Image JEPA</text>
-      <rect x="292" y="185" width="64" height="14" rx="4" fill="#38bdf8" opacity="0.9"/>
-      <text x="362" y="196" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">10</text>
+      <rect x="292" y="185" width="61" height="14" rx="4" fill="#38bdf8" opacity="0.9"/>
+      <text x="359" y="196" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">10</text>
     
       <text x="54" y="221.5" class="m" fill="#0ea5e9" font-size="10.5" font-weight="700">F3</text>
       <text x="86" y="221.5" class="f" fill="#cbd5e1" font-size="11.2">Video JEPA</text>
-      <rect x="292" y="210.5" width="76" height="14" rx="4" fill="#0ea5e9" opacity="0.9"/>
-      <text x="374" y="221.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">12</text>
+      <rect x="292" y="210.5" width="73" height="14" rx="4" fill="#0ea5e9" opacity="0.9"/>
+      <text x="371" y="221.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">12</text>
     
       <text x="54" y="247" class="m" fill="#2dd4bf" font-size="10.5" font-weight="700">F4</text>
       <text x="86" y="247" class="f" fill="#cbd5e1" font-size="11.2">World Models, Planning &amp; …</text>
       <rect x="292" y="236" width="280" height="14" rx="4" fill="#2dd4bf" opacity="0.9"/>
-      <text x="578" y="247" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">44</text>
+      <text x="578" y="247" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">46</text>
     
       <text x="54" y="272.5" class="m" fill="#f472b6" font-size="10.5" font-weight="700">F5</text>
       <text x="86" y="272.5" class="f" fill="#cbd5e1" font-size="11.2">Language &amp; Multimodal</text>
-      <rect x="292" y="261.5" width="64" height="14" rx="4" fill="#f472b6" opacity="0.9"/>
-      <text x="362" y="272.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">10</text>
+      <rect x="292" y="261.5" width="61" height="14" rx="4" fill="#f472b6" opacity="0.9"/>
+      <text x="359" y="272.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">10</text>
     
       <text x="54" y="298" class="m" fill="#fb923c" font-size="10.5" font-weight="700">F6</text>
       <text x="86" y="298" class="f" fill="#cbd5e1" font-size="11.2">Audio &amp; Speech</text>
-      <rect x="292" y="287" width="51" height="14" rx="4" fill="#fb923c" opacity="0.9"/>
-      <text x="349" y="298" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">8</text>
+      <rect x="292" y="287" width="49" height="14" rx="4" fill="#fb923c" opacity="0.9"/>
+      <text x="347" y="298" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">8</text>
     
       <text x="54" y="323.5" class="m" fill="#34d399" font-size="10.5" font-weight="700">F7</text>
       <text x="86" y="323.5" class="f" fill="#cbd5e1" font-size="11.2">3D &amp; Point Clouds</text>
-      <rect x="292" y="312.5" width="25" height="14" rx="4" fill="#34d399" opacity="0.9"/>
-      <text x="323" y="323.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+      <rect x="292" y="312.5" width="24" height="14" rx="4" fill="#34d399" opacity="0.9"/>
+      <text x="322" y="323.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
     
       <text x="54" y="349" class="m" fill="#60a5fa" font-size="10.5" font-weight="700">F8</text>
       <text x="86" y="349" class="f" fill="#cbd5e1" font-size="11.2">Graphs &amp; Molecules</text>
-      <rect x="292" y="338" width="19" height="14" rx="4" fill="#60a5fa" opacity="0.9"/>
-      <text x="317" y="349" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">3</text>
+      <rect x="292" y="338" width="18" height="14" rx="4" fill="#60a5fa" opacity="0.9"/>
+      <text x="316" y="349" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">3</text>
     
       <text x="54" y="374.5" class="m" fill="#c084fc" font-size="10.5" font-weight="700">F9</text>
       <text x="86" y="374.5" class="f" fill="#cbd5e1" font-size="11.2">Time Series, Tabular &amp; Tr…</text>
-      <rect x="292" y="363.5" width="51" height="14" rx="4" fill="#c084fc" opacity="0.9"/>
-      <text x="349" y="374.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">8</text>
+      <rect x="292" y="363.5" width="49" height="14" rx="4" fill="#c084fc" opacity="0.9"/>
+      <text x="347" y="374.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">8</text>
     
       <text x="54" y="400" class="m" fill="#fb7185" font-size="10.5" font-weight="700">F10</text>
       <text x="86" y="400" class="f" fill="#cbd5e1" font-size="11.2">Medical &amp; Life Sciences</text>
-      <rect x="292" y="389" width="83" height="14" rx="4" fill="#fb7185" opacity="0.9"/>
-      <text x="381" y="400" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">13</text>
+      <rect x="292" y="389" width="79" height="14" rx="4" fill="#fb7185" opacity="0.9"/>
+      <text x="377" y="400" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">13</text>
     
       <text x="54" y="425.5" class="m" fill="#4ade80" font-size="10.5" font-weight="700">F11</text>
       <text x="86" y="425.5" class="f" fill="#cbd5e1" font-size="11.2">Remote Sensing &amp; EO</text>
-      <rect x="292" y="414.5" width="25" height="14" rx="4" fill="#4ade80" opacity="0.9"/>
-      <text x="323" y="425.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+      <rect x="292" y="414.5" width="24" height="14" rx="4" fill="#4ade80" opacity="0.9"/>
+      <text x="322" y="425.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
     
       <text x="54" y="451" class="m" fill="#facc15" font-size="10.5" font-weight="700">F12</text>
       <text x="86" y="451" class="f" fill="#cbd5e1" font-size="11.2">JEPA × Generative</text>
-      <rect x="292" y="440" width="32" height="14" rx="4" fill="#facc15" opacity="0.9"/>
-      <text x="330" y="451" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">5</text>
+      <rect x="292" y="440" width="30" height="14" rx="4" fill="#facc15" opacity="0.9"/>
+      <text x="328" y="451" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">5</text>
     
       <text x="54" y="476.5" class="m" fill="#818cf8" font-size="10.5" font-weight="700">F13</text>
       <text x="86" y="476.5" class="f" fill="#cbd5e1" font-size="11.2">Cross-industry &amp; Science</text>
-      <rect x="292" y="465.5" width="45" height="14" rx="4" fill="#818cf8" opacity="0.9"/>
-      <text x="343" y="476.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">7</text>
+      <rect x="292" y="465.5" width="43" height="14" rx="4" fill="#818cf8" opacity="0.9"/>
+      <text x="341" y="476.5" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">7</text>
     
       <text x="54" y="502" class="m" fill="#94a3b8" font-size="10.5" font-weight="700">F14</text>
       <text x="86" y="502" class="f" fill="#cbd5e1" font-size="11.2">Surveys &amp; Tutorials</text>
-      <rect x="292" y="491" width="25" height="14" rx="4" fill="#94a3b8" opacity="0.9"/>
-      <text x="323" y="502" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
+      <rect x="292" y="491" width="24" height="14" rx="4" fill="#94a3b8" opacity="0.9"/>
+      <text x="322" y="502" class="m" fill="#f8fafc" font-size="10.8" font-weight="700">4</text>
     
 
   <!-- Right Top: Yearly Growth -->
@@ -148,12 +148,12 @@
       <text x="887" y="216" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">23</text>
       <text x="887" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">2024</text>
     
-      <rect x="948" y="201" width="54" height="51" rx="6" fill="#2dd4bf" opacity="0.92"/>
-      <text x="975" y="195" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">39</text>
+      <rect x="948" y="202" width="54" height="50" rx="6" fill="#2dd4bf" opacity="0.92"/>
+      <text x="975" y="196" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">39</text>
       <text x="975" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">2025</text>
     
       <rect x="1036" y="136" width="54" height="116" rx="6" fill="#f59e0b" opacity="0.92"/>
-      <text x="1063" y="130" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">88</text>
+      <text x="1063" y="130" text-anchor="middle" class="m" fill="#f8fafc" font-size="12" font-weight="700">90</text>
       <text x="1063" y="272" text-anchor="middle" class="m" fill="#94a3b8" font-size="11">2026</text>
     
 

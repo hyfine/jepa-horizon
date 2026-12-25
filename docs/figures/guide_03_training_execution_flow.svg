@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img" aria-label="JEPA x VLA/WAM 端到端训练三阶段与三时间尺度 50Hz 闭环执行流程图">
+  <style>
+  .s { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  .f { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes gFlow { to { stroke-dashoffset: -36; } }
+  @keyframes gPulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+  .flow { stroke-dasharray: 7 5; animation: gFlow 1.7s linear infinite; }
+  .flow-s { stroke-dasharray: 5 5; animation: gFlow 2.6s linear infinite; }
+  .pulse { animation: gPulse 2.5s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="g3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="55%" stop-color="#0b1a2d"/>
+      <stop offset="100%" stop-color="#081424"/>
+    </linearGradient>
+    <pattern id="g3-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 L0 0 0 28" fill="none" stroke="#18304c" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <marker id="g3-ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="g3-at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="g3-aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="g3-av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="g3-ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+  <rect width="1240" height="640" rx="20" fill="url(#g3-bg)"/>
+  <rect width="1240" height="640" rx="20" fill="url(#g3-grid)"/>
+  <rect x="1" y="1" width="1238" height="638" rx="19" fill="none" stroke="#1e3856" stroke-width="1.5"/>
+
+  <text x="36" y="40" class="m" fill="#2dd4bf" font-size="11.5" font-weight="700" letter-spacing="2">FIG G3 · RECOMMENDED END-TO-END TRAINING &amp; 50Hz EXECUTION FLOWCHART</text>
+  <text x="36" y="72" class="f" fill="#f8fafc" font-size="24" font-weight="700">推荐系统蓝图：三阶段训练流水线 × 三时间尺度 50Hz 实时闭环控制流</text>
+
+  <!-- UPPER BAND: 3-STAGE TRAINING PIPELINE -->
+  <rect x="36" y="98" width="1168" height="226" rx="16" fill="#0c1c31" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="56" y="126" class="m" fill="#38bdf8" font-size="11.5" font-weight="800" letter-spacing="1.4">PART A · THREE-STAGE TRAINING RECIPE（离线预训练 → 具身对齐 → 联合动作微调）</text>
+
+  <!-- Stage 1 -->
+  <rect x="56" y="144" width="320" height="160" rx="12" fill="#0f253e" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="72" y="169" class="m" fill="#7dd3fc" font-size="11" font-weight="800">STAGE 1 · 被动视频物理底座</text>
+  <text x="72" y="193" class="s" fill="#f8fafc" font-size="13.5" font-weight="700">互联网海量视频 + 稠密潜预测</text>
+  <text x="72" y="216" class="s" fill="#cbd5e1" font-size="11.8">• 数据：人类日常操作 / 第一人称视频</text>
+  <text x="72" y="236" class="s" fill="#cbd5e1" font-size="11.8">• 目标：V-JEPA 2.1 稠密损失或 SIGReg</text>
+  <text x="72" y="256" class="s" fill="#cbd5e1" font-size="11.8">• 产出：具物理直觉与 3D 几何的编码器</text>
+  <rect x="72" y="270" width="288" height="22" rx="5" fill="#0c3a56"/>
+  <text x="216" y="285" text-anchor="middle" class="m" fill="#bae6fd" font-size="10">防坍塌开启：EMA+SG 或 SIGReg</text>
+
+  <!-- Stage 2 -->
+  <rect x="424" y="144" width="348" height="160" rx="12" fill="#102935" stroke="#2dd4bf" stroke-width="1.6"/>
+  <text x="440" y="169" class="m" fill="#5eead4" font-size="11" font-weight="800">STAGE 2 · 具身动力学与特权辅助对齐</text>
+  <text x="440" y="193" class="s" fill="#f8fafc" font-size="13.5" font-weight="700">多本体交互轨迹 + 因果动作激励</text>
+  <text x="440" y="216" class="s" fill="#cbd5e1" font-size="11.8">• 损失：前向展开 + 残差 + 逆动力学 (IDM)</text>
+  <text x="440" y="236" class="s" fill="#cbd5e1" font-size="11.8">• HA-WAM：浅层头视角 VAE + 中层腕视角 DINO</text>
+  <text x="440" y="256" class="s" fill="#cbd5e1" font-size="11.8">• A²-JEPA / Drift：动作扰动与漂移恢复训练</text>
+  <rect x="440" y="270" width="316" height="22" rx="5" fill="#0f4742"/>
+  <text x="598" y="285" text-anchor="middle" class="m" fill="#99f6e4" font-size="10">关键：加 IDM 防止 DROID 慢特征背景坍塌</text>
+
+  <!-- Stage 3 -->
+  <rect x="820" y="144" width="364" height="160" rx="12" fill="#231c15" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="836" y="169" class="m" fill="#fbbf24" font-size="11" font-weight="800">STAGE 3 · 联合世界-动作微调（WAM）</text>
+  <text x="836" y="193" class="s" fill="#f8fafc" font-size="13.5" font-weight="700">未来潜预测 + Flow Action Expert 联训</text>
+  <text x="836" y="216" class="s" fill="#e2e8f0" font-size="11.8">• L = L_flow(a | s_t, ŝ_{t+Δ}, l) + α·L_jepa_roll</text>
+  <text x="836" y="236" class="s" fill="#e2e8f0" font-size="11.8">• DexPrism：特权流蒸馏至轻量因果速度残差头</text>
+  <text x="836" y="256" class="s" fill="#e2e8f0" font-size="11.8">• 部署期丢弃全部辅助教师与未来查询（零开销）</text>
+  <rect x="836" y="270" width="332" height="22" rx="5" fill="#4f2d0d"/>
+  <text x="1002" y="285" text-anchor="middle" class="m" fill="#fde68a" font-size="10">⚠ 关闭/退火 SIGReg，允许接触特征各向异性特化</text>
+
+  <path d="M376 224 L422 224" stroke="#38bdf8" stroke-width="2.6" class="flow" marker-end="url(#g3-ac)"/>
+  <path d="M772 224 L818 224" stroke="#2dd4bf" stroke-width="2.6" class="flow" marker-end="url(#g3-at)"/>
+
+  <!-- LOWER BAND: 3-TIMESCALE 50Hz REAL-TIME CLOSED-LOOP EXECUTION -->
+  <rect x="36" y="346" width="1168" height="262" rx="16" fill="#0b1f2d" stroke="#2dd4bf" stroke-width="1.8"/>
+  <text x="56" y="374" class="m" fill="#2dd4bf" font-size="11.5" font-weight="800" letter-spacing="1.4">PART B · THREE-TIMESCALE CLOSED-LOOP DEPLOYMENT（0.5Hz 意图 → 5Hz 物理规划 → 50Hz 闭环执行）</text>
+
+  <!-- Tier 1: Slow VLM -->
+  <rect x="56" y="394" width="240" height="148" rx="12" fill="#1a173b" stroke="#a78bfa" stroke-width="1.6"/>
+  <text x="72" y="418" class="m" fill="#c4b5fd" font-size="10.8" font-weight="800">SLOW · 0.5–1 Hz（大脑）</text>
+  <text x="72" y="442" class="s" fill="#f8fafc" font-size="15" font-weight="800">VLM / 语义任务拆解</text>
+  <text x="72" y="466" class="s" fill="#cbd5e1" font-size="11.8">• 输入：用户语言指令 + 关键帧</text>
+  <text x="72" y="486" class="s" fill="#cbd5e1" font-size="11.8">• 输出：物体/目标跨视角查询</text>
+  <text x="72" y="506" class="s" fill="#cbd5e1" font-size="11.8">• 仅在阶段切换或异常时重调用</text>
+  <text x="72" y="528" class="m" fill="#a5b4fc" font-size="9.8">ThinkJEPA · JEPA Dots 2</text>
+
+  <!-- Tier 2: Mid H-JEPA + ECP -->
+  <rect x="348" y="394" width="292" height="148" rx="12" fill="#0d2c36" stroke="#2dd4bf" stroke-width="1.9"/>
+  <text x="364" y="418" class="m" fill="#5eead4" font-size="10.8" font-weight="800">MID · 2–5 Hz（物理中脑）</text>
+  <text x="364" y="442" class="s" fill="#ffffff" font-size="15" font-weight="800">H-JEPA 分层子目标 + ECP 哨兵</text>
+  <text x="364" y="466" class="s" fill="#e2e8f0" font-size="11.8">• 高层潜空间规划 20–80 步宏子目标</text>
+  <text x="364" y="486" class="s" fill="#e2e8f0" font-size="11.8">• WARP/LS-JEPA：免梯度高速提议候选</text>
+  <text x="364" y="506" class="s" fill="#e2e8f0" font-size="11.8">• ECP 哨兵：检测潜位移停滞→强制换路</text>
+  <text x="364" y="528" class="m" fill="#6ee7b7" font-size="9.8">输出：物理可达短跳潜目标 g_{t+Δ}</text>
+
+  <!-- Tier 3: Fast Belief + Action Expert -->
+  <rect x="692" y="394" width="296" height="148" rx="12" fill="#251d14" stroke="#fbbf24" stroke-width="1.9"/>
+  <text x="708" y="418" class="m" fill="#fde68a" font-size="10.8" font-weight="800">FAST · 20–50 Hz（实时小脑）</text>
+  <text x="708" y="442" class="s" fill="#ffffff" font-size="15" font-weight="800">DR-JEPA 信念滤波 + Flow Expert</text>
+  <text x="708" y="466" class="s" fill="#f1f5f9" font-size="11.8">• 相机正常：编码当前帧刷新信念 b_t</text>
+  <text x="708" y="486" class="s" fill="#f1f5f9" font-size="11.8">• 遮挡/丢帧：前向预测器航位推算 b_t</text>
+  <text x="708" y="506" class="s" fill="#f1f5f9" font-size="11.8">• Flow Matching + 残差速度头出动作块</text>
+  <text x="708" y="528" class="m" fill="#fbbf24" font-size="9.8">输出：7-DoF / 灵巧手连续关节轨迹</text>
+
+  <!-- Physical Robot & TTA -->
+  <rect x="1036" y="394" width="148" height="148" rx="12" fill="#132542" stroke="#f472b6" stroke-width="1.6"/>
+  <text x="1110" y="424" text-anchor="middle" class="m" fill="#f9a8d4" font-size="10.5" font-weight="800">PHYSICAL WORLD</text>
+  <text x="1110" y="454" text-anchor="middle" class="s" fill="#ffffff" font-size="16" font-weight="800">真实机器人</text>
+  <text x="1110" y="480" text-anchor="middle" class="s" fill="#cbd5e1" font-size="11.5">RGB + 本体感觉</text>
+  <text x="1110" y="500" text-anchor="middle" class="s" fill="#cbd5e1" font-size="11.5">接触力 / 触觉</text>
+  <text x="1110" y="526" text-anchor="middle" class="m" fill="#f472b6" font-size="9.5">含失败轨迹回流</text>
+
+  <!-- Forward arrows -->
+  <path d="M296 468 L346 468" stroke="#a78bfa" stroke-width="2.4" class="flow" marker-end="url(#g3-av)"/>
+  <path d="M640 468 L690 468" stroke="#2dd4bf" stroke-width="2.6" class="flow" marker-end="url(#g3-at)"/>
+  <path d="M988 468 L1034 468" stroke="#fbbf24" stroke-width="2.6" class="flow" marker-end="url(#g3-aa)"/>
+
+  <!-- Feedback / Test-Time Adaptation loop at bottom -->
+  <path d="M1110 542 L1110 582 L494 582 L494 544" fill="none" stroke="#f472b6" stroke-width="2.2" class="flow-s" marker-end="url(#g3-ap)"/>
+  <path d="M840 582 L840 544" fill="none" stroke="#f472b6" stroke-width="2" class="flow-s" marker-end="url(#g3-ap)"/>
+  <rect x="546" y="566" width="510" height="28" rx="14" fill="#23122a" stroke="#f472b6" stroke-width="1.2"/>
+  <text x="801" y="584" text-anchor="middle" class="s" fill="#fbcfe8" font-size="11.5" font-weight="700">闭环观测 + 无监督测试时世界模型自适应（Juno / AdaJEPA：利用成功与失败轨迹在线校准）</text>
+</svg>

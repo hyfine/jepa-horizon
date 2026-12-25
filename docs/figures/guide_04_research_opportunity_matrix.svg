@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="2027 JEPA × 具身智能六大高潜力探索研究方向地图">
+  <style>
+  .s { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  .f { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes gFlow { to { stroke-dashoffset: -36; } }
+  @keyframes gPulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+  .flow { stroke-dasharray: 7 5; animation: gFlow 1.7s linear infinite; }
+  .flow-s { stroke-dasharray: 5 5; animation: gFlow 2.6s linear infinite; }
+  .pulse { animation: gPulse 2.5s ease-in-out infinite; }
+</style>
+  <defs>
+    <linearGradient id="g4-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="55%" stop-color="#0b1a2d"/>
+      <stop offset="100%" stop-color="#081424"/>
+    </linearGradient>
+    <pattern id="g4-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 L0 0 0 28" fill="none" stroke="#18304c" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <marker id="g4-ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="g4-at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="g4-aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="g4-av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="g4-ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" rx="20" fill="url(#g4-bg)"/>
+  <rect width="1200" height="560" rx="20" fill="url(#g4-grid)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="19" fill="none" stroke="#1e3856" stroke-width="1.5"/>
+
+  <text x="36" y="40" class="m" fill="#fbbf24" font-size="11.5" font-weight="700" letter-spacing="2">FIG G4 · 2027 HIGH-POTENTIAL RESEARCH OPPORTUNITY MAP (6 ACTIONABLE BETS)</text>
+  <text x="36" y="72" class="f" fill="#f8fafc" font-size="25" font-weight="700">2027 六大高潜力研究切入点：精准瞄准当前空白与真机硬瓶颈</text>
+
+  
+    <g transform="translate(36, 108)">
+      <rect width="368" height="202" rx="14" fill="#0d1f35" stroke="#2dd4bf" stroke-width="1.6"/>
+      <rect x="16" y="0" width="66" height="4" rx="2" fill="#2dd4bf"/>
+      <text x="18" y="28" class="m" fill="#2dd4bf" font-size="10.8" font-weight="800">BET 01 · 最高工程回报</text>
+      <text x="18" y="54" class="s" fill="#ffffff" font-size="16" font-weight="800">Action-Sensitive JEPA 几何</text>
+      <text x="18" y="80" class="s" fill="#fda4af" font-size="11.5">痛点：SIGReg/EMA 只保视觉不坍塌，动作</text>
+      <text x="18" y="98" class="s" fill="#fda4af" font-size="11.5">编码器常忽视接触微位移 (LeWM Audit)</text>
+      <text x="18" y="124" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">方向：预训练正则 + 微调退火 + 接触敏感</text>
+      <text x="18" y="142" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">潜残差/动作监督联训 (Roll-JEPA + Res)</text>
+      <rect x="14" y="160" width="340" height="28" rx="7" fill="#081526" stroke="#2dd4bf" stroke-opacity="0.45"/>
+      <text x="24" y="178" class="m" fill="#2dd4bf" font-size="10.5" font-weight="700">验证：LIBERO-Plus · DexJoCo · 真机接触</text>
+    </g>
+  
+    <g transform="translate(416, 108)">
+      <rect width="368" height="202" rx="14" fill="#0d1f35" stroke="#38bdf8" stroke-width="1.6"/>
+      <rect x="16" y="0" width="66" height="4" rx="2" fill="#38bdf8"/>
+      <text x="18" y="28" class="m" fill="#38bdf8" font-size="10.8" font-weight="800">BET 02 · 最高顶会潜力</text>
+      <text x="18" y="54" class="s" fill="#ffffff" font-size="16" font-weight="800">非高斯因果世界辨识理论</text>
+      <text x="18" y="80" class="s" fill="#fda4af" font-size="11.5">痛点：Lean 4 不可能定理证明纯预测可丢</text>
+      <text x="18" y="98" class="s" fill="#fda4af" font-size="11.5">判别状态；高斯先验难适配物体因果结构</text>
+      <text x="18" y="124" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">方向：干预动作激励 (A²-JEPA) + 对象槽位</text>
+      <text x="18" y="142" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">(Causal-JEPA) + 可控仿射谱几何约束</text>
+      <rect x="14" y="160" width="340" height="28" rx="7" fill="#081526" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="24" y="178" class="m" fill="#38bdf8" font-size="10.5" font-weight="700">验证：CausalVQA · IntPhys 2 · 干预审计</text>
+    </g>
+  
+    <g transform="translate(796, 108)">
+      <rect width="368" height="202" rx="14" fill="#0d1f35" stroke="#fbbf24" stroke-width="1.6"/>
+      <rect x="16" y="0" width="66" height="4" rx="2" fill="#fbbf24"/>
+      <text x="18" y="28" class="m" fill="#fbbf24" font-size="10.8" font-weight="800">BET 03 · 具身长程破局</text>
+      <text x="18" y="54" class="s" fill="#ffffff" font-size="16" font-weight="800">百步「分层+摊销+抗漂移」闭环</text>
+      <text x="18" y="80" class="s" fill="#fda4af" font-size="11.5">痛点：扁平展开 25 步后漂移、无记忆 MPC</text>
+      <text x="18" y="98" class="s" fill="#fda4af" font-size="11.5">易陷入极限环停滞、梯度搜索占 97.7% 耗时</text>
+      <text x="18" y="124" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">方向：H-JEPA 子目标 + Drift 恢复训练 +</text>
+      <text x="18" y="142" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">ECP 停滞哨兵 + WARP/LS-JEPA 高速提议</text>
+      <rect x="14" y="160" width="340" height="28" rx="7" fill="#081526" stroke="#fbbf24" stroke-opacity="0.45"/>
+      <text x="24" y="178" class="m" fill="#fbbf24" font-size="10.5" font-weight="700">验证：AntMaze · OGBench · RoboCasa365</text>
+    </g>
+  
+    <g transform="translate(36, 332)">
+      <rect width="368" height="202" rx="14" fill="#0d1f35" stroke="#a78bfa" stroke-width="1.6"/>
+      <rect x="16" y="0" width="66" height="4" rx="2" fill="#a78bfa"/>
+      <text x="18" y="28" class="m" fill="#a78bfa" font-size="10.8" font-weight="800">BET 04 · 端侧实时杀手级</text>
+      <text x="18" y="54" class="s" fill="#ffffff" font-size="16" font-weight="800">跨视角盲操 + 多传感 JEPA WAM</text>
+      <text x="18" y="80" class="s" fill="#fda4af" font-size="11.5">痛点：真机部署常遇手腕遮挡、相机延迟</text>
+      <text x="18" y="98" class="s" fill="#fda4af" font-size="11.5">与视角漂移，缺视觉-触觉-本体统一潜空间</text>
+      <text x="18" y="124" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">方向：DR-JEPA 航位推算 + MV-JEPA 跨视</text>
+      <text x="18" y="142" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">角对齐 + 视觉/触觉/力矩联合潜预测</text>
+      <rect x="14" y="160" width="340" height="28" rx="7" fill="#081526" stroke="#a78bfa" stroke-opacity="0.45"/>
+      <text x="24" y="178" class="m" fill="#a78bfa" font-size="10.5" font-weight="700">验证：LIBERO-VPro 延迟流 · 真机遮挡抓放</text>
+    </g>
+  
+    <g transform="translate(416, 332)">
+      <rect width="368" height="202" rx="14" fill="#0d1f35" stroke="#f472b6" stroke-width="1.6"/>
+      <rect x="16" y="0" width="66" height="4" rx="2" fill="#f472b6"/>
+      <text x="18" y="28" class="m" fill="#f472b6" font-size="10.8" font-weight="800">BET 05 · 大模型交叉前沿</text>
+      <text x="18" y="54" class="s" fill="#ffffff" font-size="16" font-weight="800">潜空间规划增强推理 LLM / Agent</text>
+      <text x="18" y="80" class="s" fill="#fda4af" font-size="11.5">痛点：显式 CoT Token 冗长，且 GUI/企业</text>
+      <text x="18" y="98" class="s" fill="#fda4af" font-size="11.5">软件隐藏后端数据库状态无法从页面直读</text>
+      <text x="18" y="124" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">方向：融合 StepJEPA + Language-Reasoning</text>
+      <text x="18" y="142" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">JEPA + ERP-JEPA，在行动前潜推演状态</text>
+      <rect x="14" y="160" width="340" height="28" rx="7" fill="#081526" stroke="#f472b6" stroke-opacity="0.45"/>
+      <text x="24" y="178" class="m" fill="#f472b6" font-size="10.5" font-weight="700">验证：iGSM / GSM8K · ERP-200k · OSWorld</text>
+    </g>
+  
+    <g transform="translate(796, 332)">
+      <rect width="368" height="202" rx="14" fill="#0d1f35" stroke="#4ade80" stroke-width="1.6"/>
+      <rect x="16" y="0" width="66" height="4" rx="2" fill="#4ade80"/>
+      <text x="18" y="28" class="m" fill="#4ade80" font-size="10.8" font-weight="800">BET 06 · 算力与部署红利</text>
+      <text x="18" y="54" class="s" fill="#ffffff" font-size="16" font-weight="800">无监督在线自适应 + 2-Bit 边缘部署</text>
+      <text x="18" y="80" class="s" fill="#fda4af" font-size="11.5">痛点：真机换背景/高度即归零；端侧算力</text>
+      <text x="18" y="98" class="s" fill="#fda4af" font-size="11.5">受限且标量量化误差在展开中 1.57× 放大</text>
+      <text x="18" y="124" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">方向：Juno/AdaJEPA 利用失败轨迹无奖励</text>
+      <text x="18" y="142" class="s" fill="#e2e8f0" font-size="11.6" font-weight="600">在线校准 + Leech 格 2-bit 量化世界模型</text>
+      <rect x="14" y="160" width="340" height="28" rx="7" fill="#081526" stroke="#4ade80" stroke-opacity="0.45"/>
+      <text x="24" y="178" class="m" fill="#4ade80" font-size="10.5" font-weight="700">验证：SimplerEnv OOD · 真机跨背景零样本</text>
+    </g>
+  
+</svg>

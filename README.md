@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml"><img src="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml/badge.svg" alt="Validate CI"></a>
   <img src="https://img.shields.io/badge/snapshot-2026--12--25-0891b2?style=flat" alt="Snapshot 2026-12-25">
-  <img src="https://img.shields.io/badge/papers-176_verified-1e40af?style=flat" alt="176 papers">
+  <img src="https://img.shields.io/badge/papers-178_verified-1e40af?style=flat" alt="178 papers">
   <img src="https://img.shields.io/badge/open_repos-78-047857?style=flat" alt="78 open repos">
   <img src="https://img.shields.io/badge/families-15-7c3aed?style=flat" alt="15 families">
   <img src="https://img.shields.io/badge/must--read-10_landmarks-d97706?style=flat" alt="10 landmarks">
@@ -19,12 +19,13 @@
   <a href="https://hyfine.github.io/jepa-horizon/#growth-tree-stage"><strong>🌳 Interactive Growth Tree</strong></a> ·
   <a href="https://hyfine.github.io/jepa-horizon/#arch-lab"><strong>⚡ Architecture Lab</strong></a> ·
   <a href="docs/papers/README.md"><strong>📖 6 Illustrated Deep Dives (29 Orig. Figs)</strong></a> ·
-  <a href="CATALOG.md"><strong>📚 Master Catalog (176 Papers · 78 Repos)</strong></a>
+  <a href="docs/jepa-embodied-vla-wam-research-guide.zh-CN.md"><strong>🤖 VLA/WAM Research Guide (ZH)</strong></a> ·
+  <a href="CATALOG.md"><strong>📚 Master Catalog (178 Papers · 78 Repos)</strong></a>
 </p>
 
 # JEPA Horizon
 
-> **One primary-source observatory for Joint Embedding Predictive Architectures (JEPA) and Latent World Models:** tracking the shift from pixel reconstruction and hand-crafted augmentations to representation-space prediction, provable anti-collapse (`SIGReg`), and hierarchical latent planning (`H-JEPA`) across **176 verified papers**, **78 live-audited open-source repos**, **15 methodology families**, **19 public weight suites**, and **6 illustrated landmark deep dives** — 100% offline with zero external runtime dependencies.
+> **One primary-source observatory for Joint Embedding Predictive Architectures (JEPA) and Latent World Models:** tracking the shift from pixel reconstruction and hand-crafted augmentations to representation-space prediction, provable anti-collapse (`SIGReg`), and hierarchical latent planning (`H-JEPA`) across **178 verified papers**, **78 live-audited open-source repos**, **15 methodology families**, **19 public weight suites**, and **6 illustrated landmark deep dives** — 100% offline with zero external runtime dependencies.
 
 ### Start here in 10 seconds
 
@@ -32,6 +33,7 @@
 |---|---|---|
 | **See the whole JEPA landscape at once** | [Interactive Living Growth Tree](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [5 Independent Coordinates](#visual-panorama-growth-tree--five-independent-coordinates) | 67 landmarks rising across 6 trunks (`A–F`) & 8 eras + 5 orthogonal lenses to dissect any JEPA paper |
 | **Master core mechanisms & equations** | [Interactive Architecture Lab](https://hyfine.github.io/jepa-horizon/#arch-lab) · [Architecture Guide](docs/architecture-guide.en.md) | Live animated blueprints (`I-JEPA` → `V-JEPA 2.1` → `LeJEPA` → `VL-JEPA` → `LeWM` → `H-JEPA`), PyTorch `SIGReg` & collapse diagnostics |
+| **Build JEPA into VLA / WAM / Robotics** | [JEPA × Embodied AI & VLA/WAM Research Guide (ZH)](docs/jepa-embodied-vla-wam-research-guide.zh-CN.md) | Dual-cortex LLM vs JEPA analysis, 4-module VLA/WAM Action-Expert leverage map, 4 bespoke SVGs, PyTorch sketches & 6 high-potential 2027 research bets |
 | **Read landmark papers with original figures** | [6 Illustrated Paper Deep Dives](docs/papers/README.md) · [Full Chinese Survey](docs/deep-dive-survey.zh-CN.md) | 29 attributed original figures extracted directly from LeCun 2022 PDF & arXiv papers |
 | **Pick codebases & checkpoints to run today** | [78 Live-Audited Repos & 19 Weight Suites](https://hyfine.github.io/jepa-horizon/#ecosystem) · [Master Catalog](CATALOG.md) | Live GitHub star counts, licenses, `transformers` / `lejepa` / `H-JEPA` 60-second quickstarts |
 

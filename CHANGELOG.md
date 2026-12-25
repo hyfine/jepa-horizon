@@ -2,10 +2,13 @@
 
 All notable snapshot updates and architectural improvements to **JEPA Horizon** are documented in this file.
 
-## [2026.12.25] — Autonomous Daily Update (+12 Papers, +7 Repos, Live Stars & Audit)
+## [2026.12.25] — Autonomous Daily Update + Embodied AI & VLA/WAM High-Potential Research Guide
 
 ### Added
-- **12 Verified arXiv Papers (`P165`–`P176`, 164 → 176 total):**
+- **Featured Research Guide (`docs/jepa-embodied-vla-wam-research-guide.zh-CN.md` + 4 Bespoke SVGs in `docs/figures/`):**
+  - Comprehensive Chinese strategic & engineering research guide analyzing JEPA vs Frontier LLMs (Dual-Cortex Division), JEPA's structural impact on Embodied AI / Physical AI, module-by-module VLA / WAM & Action-Expert leverage (`guide_01`–`guide_04`), 16-paper comparative matrix, unified Stage-3 WAM loss & PyTorch pseudocode (training + 50Hz three-timescale closed loop), 6 counter-intuitive pitfall checklists, and 6 actionable 2027 research bets (29 primary citations).
+  - Indexed `DexPrism` (`P177`, `arXiv:2612.29869`) and `JEPA→ActionExpert (π0.5)` (`P178`, `arXiv:2612.33834`, ~4× compositional generalization on RoboCasa365) into SSOT (`178` total papers).
+- **12 Verified arXiv Papers (`P165`–`P176`, 164 → 178 total):**
   - **Embodied World Models & Control:** `LS-JEPA` (`arXiv:2612.40732`, long/short-term forward & multi-step inverse dynamics), `LatentBFM` (`arXiv:2612.39159`, online TD-JEPA zero-shot humanoid whole-body control), `Roll-JEPA` (`arXiv:2612.37438`, 20M zero-EMA/regularizer policy hitting 96.7% across 40 LIBERO tasks), `ECP-JEPA` (`arXiv:2612.37206`, execution-conditioned stall recovery), `HA-WAM` (`arXiv:2612.36753`, hierarchical VAE/DINO training-only supervision for V-JEPA WAMs), `JEPA Dots 2` (`arXiv:2612.36972`), `MV-JEPA` (`arXiv:2612.39254`, cross-view/background planning), and `DreamJEPA` (`arXiv:2612.37926`).
   - **Theory, Enterprise & Science:** `Beyond Representation Collapse` (`arXiv:2612.39328`, empirical audit showing retaining SIGReg during manipulation fine-tuning lowers success), `ERP-JEPA` (`arXiv:2612.38630` + `ERP-200k` 218,509-transition enterprise software world-model dataset), `PINT-JEPA` (`arXiv:2612.37399`), and `GP-JEPA` (`arXiv:2612.36031`, clinical Gaussian-process JEPA).
 - **7 New Live-Verified Open-Source Repositories (71 → 78 total) & Live Star Refresh (69 repos probed):**

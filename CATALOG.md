@@ -2,7 +2,7 @@
 
 > Auto-generated from single-source-of-truth datasets in `data/`. Browse interactively at [JEPA Horizon Observatory](https://hyfine.github.io/jepa-horizon/).
 
-- **Verified Papers:** 176 (1993–2026)
+- **Verified Papers:** 178 (1993–2026)
 - **Open-Source Repositories:** 78 (live GitHub star snapshot as of 2026-12-25)
 - **Public Checkpoint Suites:** 19
 - **Methodology Families:** 15 (`F0`–`F14`)
@@ -18,7 +18,7 @@
 | **F1** | Theory, Analysis & Objectives | 理论与目标函数 | **26** | LeJEPA/SIGReg、KerJEPA、Var-JEPA、Rectified LpJEPA、隐式偏置分析、可辨识性与泛化理论、SADL、EB-JEPA | EMA+SG → VICReg → SIGReg/核差异/变分/稀疏分布匹配 |
 | **F2** | Image JEPA | 图像 JEPA | **10** | I-JEPA、IWM、StoP、C-JEPA、DMT-JEPA、DSeq-JEPA、TC-JEPA、seq-JEPA | EMA+SG（为主）、VICReg（C-JEPA） |
 | **F3** | Video JEPA | 视频 JEPA | **12** | MC-JEPA、V-JEPA、VJ-VCR、V-JEPA 2、SALT、V-JEPA 2.1、MotionJEPA、LeVJEPA | EMA+SG、VCR、冻结教师（SALT）、SIGReg（LeVJEPA） |
-| **F4** | World Models, Planning & Embodied | 世界模型/规划/具身 | **44** | V-JEPA 2-AC、DINO-WM、PLDM、JEPA-WMs、LeWM、HWM、H-JEPA、RoboJEPA、Causal-JEPA、VLA-JEPA、TD-JEPA | 冻结编码器、VICReg+逆动力学、SIGReg、EMA |
+| **F4** | World Models, Planning & Embodied | 世界模型/规划/具身 | **46** | V-JEPA 2-AC、DINO-WM、PLDM、JEPA-WMs、LeWM、HWM、H-JEPA、RoboJEPA、Causal-JEPA、VLA-JEPA、TD-JEPA | 冻结编码器、VICReg+逆动力学、SIGReg、EMA |
 | **F5** | Language & Multimodal | 语言与多模态 | **10** | LLM-JEPA、VL-JEPA、M3-JEPA、TI-JEPA、JEPA-Reasoner、BERT-JEPA、DLLM-JEPA、StepJEPA | 嵌入距离 + LLM 损失、InfoNCE |
 | **F6** | Audio & Speech | 音频与语音 | **8** | A-JEPA、Audio-JEPA、WavJEPA、Stem-JEPA、JEP-KD、MJEPA | EMA+SG |
 | **F7** | 3D & Point Clouds | 3D 与点云 | **4** | Point-JEPA、3D-JEPA、CrossJEPA、AD-L-JEPA | EMA+SG、冻结 2D 教师 |
@@ -166,7 +166,7 @@
 
 ---
 
-## 5. Complete Paper Index (176 Papers, Newest First)
+## 5. Complete Paper Index (178 Papers, Newest First)
 
 | ID | Date | Short Name | Full Title | Family | Venue | Anti-Collapse | Rating | Links |
 |---|---|---|---|---|---|---|---|---|
@@ -180,6 +180,7 @@
 | P169 | 2026-12-22 | **ECP-JEPA** | When World Models Stall: Execution-Conditioned Planning in Latent Space | F4 | arXiv 2026 | 执行历史纠偏（免重训规划层） | ★★★★ | [Paper](https://arxiv.org/abs/2612.37206) · [Code](https://github.com/Celveen/ECP-JEPA) |
 | P168 | 2026-12-22 | **JEPA Dots 2** | JEPA Dots 2: Toward General Physical Intelligence | F4 | arXiv 2026 | 视觉子空间正则 | ★★★ | [Paper](https://arxiv.org/abs/2612.36972) |
 | P167 | 2026-12-22 | **HA-WAM** | HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models | F4 | arXiv 2026 | 冻结 V-JEPA + 分层 VAE/DINO 辅助监督 | ★★★★ | [Paper](https://arxiv.org/abs/2612.36753) |
+| P178 | 2026-12-21 | **JEPA→ActionExpert (π0.5)** | Boosting Compositional Generalization in VLAs with World Understanding from JEPA | F4 | arXiv 2026 | 预训练 JEPA 表征直连 Action Expert | ★★★★ | [Paper](https://arxiv.org/abs/2612.33834) |
 | P166 | 2026-12-21 | **PINT-JEPA** | PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting | F13 | arXiv 2026 | 物理信息约束 + 潜预测 | ★★★ | [Paper](https://arxiv.org/abs/2612.37399) |
 | P165 | 2026-12-21 | **GP-JEPA** | GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes | F10 | arXiv 2026 | KL 分布匹配 + 观测似然锚定 | ★★★ | [Paper](https://arxiv.org/abs/2612.36031) |
 | P164 | 2026-12-21 | **WorldFlow (States Before Pixels)** | States Before Pixels: Large-scale Text-to-Video Generation in Representation Space | F12 | ICLR 2027 | 冻结原生 V-JEPA 表示流形 | ★★★★ | [Paper](https://arxiv.org/abs/2612.35523) · [Code](https://github.com/KlingAIResearch/WorldFlow) |
@@ -187,6 +188,7 @@
 | P162 | 2026-12-21 | **DR-JEPA** | DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision | F4 | arXiv 2026 | 前向+逆动力学联合 | ★★★★ | [Paper](https://arxiv.org/abs/2612.35193) |
 | P161 | 2026-12-20 | **ChangeJEPA** | ChangeJEPA: Learning and Planning in the Space of Changes | F4 | arXiv 2026 | 变化空间潜预测 | ★★★ | [Paper](https://arxiv.org/abs/2612.32781) |
 | P160 | 2026-12-20 | **LeWM Action Audit** | How World Models Misjudge Actions: A Case Study of LeWM | F4 | ICLR 2027 | SIGReg（诊断审计） | ★★★★ | [Paper](https://arxiv.org/abs/2612.32755) |
+| P177 | 2026-12-18 | **DexPrism** | DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs | F4 | arXiv 2026 | 冻结/适配 V-JEPA 2 潜空间 | ★★★★ | [Paper](https://arxiv.org/abs/2612.29869) |
 | P159 | 2026-12-18 | **Res-JEPA** | Res-JEPA: Residual Prediction for Latent World Modeling | F4 | arXiv 2026 | 冻结/残差动力学 | ★★★ | [Paper](https://arxiv.org/abs/2612.30832) |
 | P158 | 2026-12-17 | **Hamiltonian-Native JEPA** | Hamiltonian-Native Joint-Embedding Predictive Architectures | F13 | arXiv 2026 | 能量模型 / 量子吉布斯采样 | ★★★ | [Paper](https://arxiv.org/abs/2612.27936) |
 | P157 | 2026-12-17 | **2-Bit JEPA WM (Leech)** | A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ | F4 | arXiv 2026 | SIGReg（量化后训练） | ★★★ | [Paper](https://arxiv.org/abs/2612.29741) · [Code](https://github.com/pjmalandrino/llvq-tetra) |

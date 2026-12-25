@@ -70,7 +70,7 @@
 
   <!-- Clean Two-Line Editorial Header (Zero Collision!) -->
   <text x="116" y="38" class="gt-f" fill="#f8fafc" font-size="25" font-weight="700">JEPA Living Growth Tree · Six-Trunk Research Canopy (1993 → 2026-12-25)</text>
-  <text x="116" y="64" class="gt-s" fill="#92abc4" font-size="13">Rooted in 1993 Siamese Networks &amp; LeCun's 2022 AMI Manifesto across 8 density-calibrated eras (67 landmarks from 176 verified papers · Glowing halo = ★5 inflection)</text>
+  <text x="116" y="64" class="gt-s" fill="#92abc4" font-size="13">Rooted in 1993 Siamese Networks &amp; LeCun's 2022 AMI Manifesto across 8 density-calibrated eras (67 landmarks from 178 verified papers · Glowing halo = ★5 inflection)</text>
 
   <!-- Left Vertical Chronological Axis -->
   <line x1="100" y1="1214" x2="100" y2="124" stroke="#2dd4bf" stroke-opacity="0.72" stroke-width="2.4" marker-end="url(#gt-axis-arr)"/>

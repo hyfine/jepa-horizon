@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml"><img src="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml/badge.svg" alt="Validate CI"></a>
   <img src="https://img.shields.io/badge/snapshot-2026--12--25-0891b2?style=flat" alt="Snapshot 2026-12-25">
-  <img src="https://img.shields.io/badge/papers-176_verified-1e40af?style=flat" alt="176 papers">
+  <img src="https://img.shields.io/badge/papers-178_verified-1e40af?style=flat" alt="178 papers">
   <img src="https://img.shields.io/badge/open_repos-78-047857?style=flat" alt="78 open repos">
   <img src="https://img.shields.io/badge/families-15-7c3aed?style=flat" alt="15 families">
   <img src="https://img.shields.io/badge/must--read-10_landmarks-d97706?style=flat" alt="10 landmarks">
@@ -19,13 +19,14 @@
   <a href="https://hyfine.github.io/jepa-horizon/#growth-tree-stage"><strong>🌳 活体 JEPA 生长演化树</strong></a> ·
   <a href="https://hyfine.github.io/jepa-horizon/#arch-lab"><strong>⚡ 动态架构实验室</strong></a> ·
   <a href="docs/papers/README.md"><strong>📖 6 篇原图论文精读（29 张原图）</strong></a> ·
+  <a href="docs/jepa-embodied-vla-wam-research-guide.zh-CN.md"><strong>🤖 VLA/WAM 高潜力研究指南</strong></a> ·
   <a href="docs/deep-dive-survey.zh-CN.md"><strong>📑 万字深度综述</strong></a> ·
-  <a href="CATALOG.md"><strong>📚 全量总目录（176 论文 · 78 仓库）</strong></a>
+  <a href="CATALOG.md"><strong>📚 全量总目录（178 论文 · 78 仓库）</strong></a>
 </p>
 
 # JEPA Horizon · 联合嵌入预测架构与世界模型观测台
 
-> **面向 JEPA（Joint Embedding Predictive Architecture）与潜世界模型的一手循证观测台**：系统梳理从像素重建与手工增广到表示空间预测、单超参可证明防坍塌（`SIGReg`）以及多时间尺度分层规划（`H-JEPA`）的完整演进，涵盖 **176 篇核验论文**、**78 个实时核验开源仓库**、**15 大方法论家族**、**19 组公开权重**与 **6 篇带一手原图的里程碑深度精读** —— 零外部依赖、100% 离线可构建。
+> **面向 JEPA（Joint Embedding Predictive Architecture）与潜世界模型的一手循证观测台**：系统梳理从像素重建与手工增广到表示空间预测、单超参可证明防坍塌（`SIGReg`）以及多时间尺度分层规划（`H-JEPA`）的完整演进，涵盖 **178 篇核验论文**、**78 个实时核验开源仓库**、**15 大方法论家族**、**19 组公开权重**与 **6 篇带一手原图的里程碑深度精读** —— 零外部依赖、100% 离线可构建。
 
 ### 10 秒快速导航
 
@@ -33,6 +34,7 @@
 |---|---|---|
 | **一眼看清 JEPA 四年全景** | [交互式活体生长树](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [五大独立分析坐标](#视觉全景jepa-生长演化树与五大独立坐标) | 67 个核心里程碑沿 6 条主干（`A–F`）与 8 个纪元向上生长 + 拆解任意 JEPA 论文的 5 个正交坐标 |
 | **吃透核心公式与防坍塌机制** | [动态架构实验室](https://hyfine.github.io/jepa-horizon/#arch-lab) · [架构与工程指南](docs/architecture-guide.zh-CN.md) | 6 大蓝图实时动态切换、`SIGReg` PyTorch 示意代码与三指标坍塌诊断 |
+| **将 JEPA 融入 VLA / WAM / 具身科研** | [JEPA × 具身智能与 VLA/WAM 高潜力研究指南](docs/jepa-embodied-vla-wam-research-guide.zh-CN.md) | LLM vs JEPA 双皮层分工、VLA/WAM 四模块与 Action Expert 杠杆剖析、4 张架构/流程图、PyTorch 代码与 2027 六大高潜力选题 |
 | **图文精读经典与前沿原论文** | [6 篇原图深度精读库](docs/papers/README.md) · [万字中文综述](docs/deep-dive-survey.zh-CN.md) | 29 张直接提取自 LeCun 2022 PDF 与 arXiv 原文的清晰原图（逐图标注完整出处） |
 | **挑选今天就能跑的开源代码与权重** | [78 个开源仓库与 19 组权重](https://hyfine.github.io/jepa-horizon/#ecosystem) · [全量总目录](CATALOG.md) | 实时 GitHub Star、开源协议与 `transformers` / `lejepa` / `H-JEPA` 60 秒上手代码 |
 

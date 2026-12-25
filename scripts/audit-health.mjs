@@ -114,7 +114,8 @@ async function main() {
     'docs/papers/v-jepa-2-2025.md',
     'docs/papers/lejepa-sigreg-2025.md',
     'docs/papers/vl-jepa-2025.md',
-    'docs/papers/h-jepa-lewm-2026.md'
+    'docs/papers/h-jepa-lewm-2026.md',
+    'docs/jepa-embodied-vla-wam-research-guide.zh-CN.md'
   ];
 
   const linkErrors = await auditRelativeLinks(relFiles);

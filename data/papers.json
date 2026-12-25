@@ -3021,6 +3021,25 @@
     "codeUrl": null
   },
   {
+    "id": "P177",
+    "shortName": "DexPrism",
+    "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+    "firstAuthor": "Zhibo Zhang et al.",
+    "lineage": "community",
+    "lineageZh": "学术/产业社区",
+    "date": "2026-12-18",
+    "year": 2026,
+    "venue": "arXiv 2026",
+    "family": "F4",
+    "familyZh": "世界模型/规划/具身",
+    "modalityZh": "灵巧手 VLA / 流速度修正",
+    "summaryZh": "在灵巧手适配的 V-JEPA 2 潜空间上解耦示范未来为两条互补路径：VLM 未来查询对齐 + 多模态特权流速度蒸馏至轻量因果残差适配器；部署丢弃全部预测器，基于 OpenPI π0.5 在 11 项 DexJoCo 达 62.6%（+10.6pp），IsaacSim LinkerHand O6 达 87.5%（+15.0pp）。",
+    "antiCollapse": "冻结/适配 V-JEPA 2 潜空间",
+    "rating": 4,
+    "paperUrl": "https://arxiv.org/abs/2612.29869",
+    "codeUrl": null
+  },
+  {
     "id": "P160",
     "shortName": "LeWM Action Audit",
     "title": "How World Models Misjudge Actions: A Case Study of LeWM",
@@ -3151,6 +3170,25 @@
     "antiCollapse": "物理信息约束 + 潜预测",
     "rating": 3,
     "paperUrl": "https://arxiv.org/abs/2612.37399",
+    "codeUrl": null
+  },
+  {
+    "id": "P178",
+    "shortName": "JEPA→ActionExpert (π0.5)",
+    "title": "Boosting Compositional Generalization in VLAs with World Understanding from JEPA",
+    "firstAuthor": "Miao Jin et al.",
+    "lineage": "community",
+    "lineageZh": "学术/产业社区",
+    "date": "2026-12-21",
+    "year": 2026,
+    "venue": "arXiv 2026",
+    "family": "F4",
+    "familyZh": "世界模型/规划/具身",
+    "modalityZh": "VLA 组合泛化 / Action Expert",
+    "summaryZh": "在冻结 π0.5 策略与 RoboCasa365 上系统对比 JEPA、视频重建与潜动作：证实将 JEPA 表征直接条件化 Action Expert 可将组合泛化成功率提升至基线约 4 倍，显著优于仅作 VLM 前缀注入及传统历史记忆对照。",
+    "antiCollapse": "预训练 JEPA 表征直连 Action Expert",
+    "rating": 4,
+    "paperUrl": "https://arxiv.org/abs/2612.33834",
     "codeUrl": null
   },
   {
