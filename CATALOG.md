@@ -1,12 +1,12 @@
-# JEPA Horizon — Master Catalog (As of 2026-12-22)
+# JEPA Horizon — Master Catalog (As of 2026-12-25)
 
 > Auto-generated from single-source-of-truth datasets in `data/`. Browse interactively at [JEPA Horizon Observatory](https://hyfine.github.io/jepa-horizon/).
 
-- **Verified Papers:** 164 (1993–2026)
-- **Open-Source Repositories:** 71 (live GitHub star snapshot as of 2026-12-22)
+- **Verified Papers:** 176 (1993–2026)
+- **Open-Source Repositories:** 78 (live GitHub star snapshot as of 2026-12-25)
 - **Public Checkpoint Suites:** 19
 - **Methodology Families:** 15 (`F0`–`F14`)
-- **Benchmarks & Datasets:** 24
+- **Benchmarks & Datasets:** 25
 
 ---
 
@@ -15,19 +15,19 @@
 | Code | Family (EN) | 家族 (ZH) | Papers | Representative Methods | Anti-Collapse |
 |---|---|---|---:|---|---|
 | **F0** | Foundations & Precursors | 先驱与基础 | **18** | Siamese、CPC、BYOL、SimSiam、VICReg、DINO、MAE、data2vec、MSN | 对比、EMA+SG、方差-协方差、冗余消减 |
-| **F1** | Theory, Analysis & Objectives | 理论与目标函数 | **25** | LeJEPA/SIGReg、KerJEPA、Var-JEPA、Rectified LpJEPA、隐式偏置分析、可辨识性与泛化理论、SADL、EB-JEPA | EMA+SG → VICReg → SIGReg/核差异/变分/稀疏分布匹配 |
+| **F1** | Theory, Analysis & Objectives | 理论与目标函数 | **26** | LeJEPA/SIGReg、KerJEPA、Var-JEPA、Rectified LpJEPA、隐式偏置分析、可辨识性与泛化理论、SADL、EB-JEPA | EMA+SG → VICReg → SIGReg/核差异/变分/稀疏分布匹配 |
 | **F2** | Image JEPA | 图像 JEPA | **10** | I-JEPA、IWM、StoP、C-JEPA、DMT-JEPA、DSeq-JEPA、TC-JEPA、seq-JEPA | EMA+SG（为主）、VICReg（C-JEPA） |
 | **F3** | Video JEPA | 视频 JEPA | **12** | MC-JEPA、V-JEPA、VJ-VCR、V-JEPA 2、SALT、V-JEPA 2.1、MotionJEPA、LeVJEPA | EMA+SG、VCR、冻结教师（SALT）、SIGReg（LeVJEPA） |
-| **F4** | World Models, Planning & Embodied | 世界模型/规划/具身 | **36** | V-JEPA 2-AC、DINO-WM、PLDM、JEPA-WMs、LeWM、HWM、H-JEPA、RoboJEPA、Causal-JEPA、VLA-JEPA、TD-JEPA | 冻结编码器、VICReg+逆动力学、SIGReg、EMA |
+| **F4** | World Models, Planning & Embodied | 世界模型/规划/具身 | **44** | V-JEPA 2-AC、DINO-WM、PLDM、JEPA-WMs、LeWM、HWM、H-JEPA、RoboJEPA、Causal-JEPA、VLA-JEPA、TD-JEPA | 冻结编码器、VICReg+逆动力学、SIGReg、EMA |
 | **F5** | Language & Multimodal | 语言与多模态 | **10** | LLM-JEPA、VL-JEPA、M3-JEPA、TI-JEPA、JEPA-Reasoner、BERT-JEPA、DLLM-JEPA、StepJEPA | 嵌入距离 + LLM 损失、InfoNCE |
 | **F6** | Audio & Speech | 音频与语音 | **8** | A-JEPA、Audio-JEPA、WavJEPA、Stem-JEPA、JEP-KD、MJEPA | EMA+SG |
 | **F7** | 3D & Point Clouds | 3D 与点云 | **4** | Point-JEPA、3D-JEPA、CrossJEPA、AD-L-JEPA | EMA+SG、冻结 2D 教师 |
 | **F8** | Graphs & Molecules | 图与分子 | **3** | Graph-JEPA、Polymer-JEPA、PCR | EMA+SG |
 | **F9** | Time Series, Tabular & Trajectories | 时序/表格/轨迹 | **8** | LaT-PFN、T-JEPA（轨迹/表格）、TS-JEPA、MTS-JEPA、Koopman 解释 | EMA+SG |
-| **F10** | Medical & Life Sciences | 医疗与生命科学 | **12** | Brain-JEPA、S-JEPA（EEG）、ECG-JEPA、EchoJEPA、RadJEPA、US-JEPA、JEPA-DNA、Cell-JEPA、ProteinJEPA | EMA+SG 为主 |
+| **F10** | Medical & Life Sciences | 医疗与生命科学 | **13** | Brain-JEPA、S-JEPA（EEG）、ECG-JEPA、EchoJEPA、RadJEPA、US-JEPA、JEPA-DNA、Cell-JEPA、ProteinJEPA | EMA+SG 为主 |
 | **F11** | Remote Sensing & EO | 遥感与地球观测 | **4** | SAR-JEPA、AnySat、REJEPA、X-JEPA | EMA+SG |
 | **F12** | JEPA × Generative | 生成式融合 | **5** | D-JEPA、N-JEPA、JEPA-T、V-JEPA 2 物理奖励 | — |
-| **F13** | Cross-industry & Science | 跨行业与科学计算 | **5** | WirelessJEPA、JEPA for 6G、JetParticle-JEPA、PI-JEPA | EMA+SG |
+| **F13** | Cross-industry & Science | 跨行业与科学计算 | **7** | WirelessJEPA、JEPA for 6G、JetParticle-JEPA、PI-JEPA | EMA+SG |
 | **F14** | Surveys & Tutorials | 综述与教程 | **4** | SSRN 综述、ACM CSUR 教程、From JEPA to World Models、Neurocomputing 批判性综述 | — |
 
 ---
@@ -81,64 +81,64 @@
 
 ---
 
-## 4. Open-Source Repositories (71 Repos)
+## 4. Open-Source Repositories (78 Repos)
 
 | Category | Repository | Maintainer | Method | Stars | License | Description |
 |---|---|---|---|---:|---|---|
-| Official · Meta FAIR | [**`facebookresearch/ijepa`**](https://github.com/facebookresearch/ijepa) | Meta FAIR | I-JEPA | 3,495 | `CC-BY-NC-4.0 / See repo` | I-JEPA 官方 PyTorch 代码与 ViT-H/ViT-g 预训练权重（仓库已归档只读） |
-| Official · Meta FAIR | [**`facebookresearch/jepa`**](https://github.com/facebookresearch/jepa) | Meta FAIR | V-JEPA | 4,327 | `CC-BY-NC-4.0 / See repo` | V-JEPA 官方训练/评测代码与 ViT-L/H 模型 |
-| Official · Meta FAIR | [**`facebookresearch/vjepa2`**](https://github.com/facebookresearch/vjepa2) | Meta FAIR | V-JEPA 2 / 2-AC / 2.1 | 5,050 | `MIT` | V-JEPA 2 编码器、动作条件世界模型 V-JEPA 2-AC 与 V-JEPA 2.1 权重，支持 PyTorch Hub |
-| Official · Meta FAIR | [**`facebookresearch/jepa-intuitive-physics`**](https://github.com/facebookresearch/jepa-intuitive-physics) | Meta FAIR | 直觉物理（VoE） | 279 | `见仓库` | V-JEPA 直觉物理违背预期评测代码 |
+| Official · Meta FAIR | [**`facebookresearch/ijepa`**](https://github.com/facebookresearch/ijepa) | Meta FAIR | I-JEPA | 3,497 | `CC-BY-NC-4.0 / See repo` | I-JEPA 官方 PyTorch 代码与 ViT-H/ViT-g 预训练权重（仓库已归档只读） |
+| Official · Meta FAIR | [**`facebookresearch/jepa`**](https://github.com/facebookresearch/jepa) | Meta FAIR | V-JEPA | 4,343 | `CC-BY-NC-4.0 / See repo` | V-JEPA 官方训练/评测代码与 ViT-L/H 模型 |
+| Official · Meta FAIR | [**`facebookresearch/vjepa2`**](https://github.com/facebookresearch/vjepa2) | Meta FAIR | V-JEPA 2 / 2-AC / 2.1 | 5,071 | `MIT` | V-JEPA 2 编码器、动作条件世界模型 V-JEPA 2-AC 与 V-JEPA 2.1 权重，支持 PyTorch Hub |
+| Official · Meta FAIR | [**`facebookresearch/jepa-intuitive-physics`**](https://github.com/facebookresearch/jepa-intuitive-physics) | Meta FAIR | 直觉物理（VoE） | 280 | `见仓库` | V-JEPA 直觉物理违背预期评测代码 |
 | Official · Meta FAIR | [**`facebookresearch/MJEPA`**](https://github.com/facebookresearch/MJEPA) | Meta FAIR | MJEPA | 26 | `MIT` | 音视频联合 JEPA 的训练与评测代码 |
-| Official · Meta FAIR | [**`facebookresearch/robo_jepa`**](https://github.com/facebookresearch/robo_jepa) | Meta FAIR | RoboJEPA | 115 | `见仓库` | RoboJEPA 开源实现（多本体机器人潜世界模型） |
+| Official · Meta FAIR | [**`facebookresearch/robo_jepa`**](https://github.com/facebookresearch/robo_jepa) | Meta FAIR | RoboJEPA | 117 | `见仓库` | RoboJEPA 开源实现（多本体机器人潜世界模型） |
 | Official · Meta FAIR | [**`facebookresearch/td_jepa`**](https://github.com/facebookresearch/td_jepa) | Meta FAIR | TD-JEPA | 86 | `见仓库` | TD-JEPA 训练/评测框架（基于 Meta Motivo） |
-| Official · Theory & Objectives | [**`galilai-group/lejepa`**](https://github.com/galilai-group/lejepa) | Balestriero 团队（galilai-group） | LeJEPA / SIGReg | 1,447 | `见仓库` | LeJEPA 与 SIGReg 官方实现，可 pip 安装 |
-| Official · Theory & Objectives | [**`galilai-group/llm-jepa`**](https://github.com/galilai-group/llm-jepa) | Balestriero 团队（galilai-group） | LLM-JEPA | 378 | `Apache-2.0` | LLM-JEPA 官方代码（Llama/Gemma/OLMo 等微调与预训练） |
-| Official · Theory & Objectives | [**`zju3dv/SADL`**](https://github.com/zju3dv/SADL) | 浙江大学 3DV | SADL | 429 | `MIT` | SADL 防坍塌方法官方代码 |
+| Official · Theory & Objectives | [**`galilai-group/lejepa`**](https://github.com/galilai-group/lejepa) | Balestriero 团队（galilai-group） | LeJEPA / SIGReg | 1,449 | `见仓库` | LeJEPA 与 SIGReg 官方实现，可 pip 安装 |
+| Official · Theory & Objectives | [**`galilai-group/llm-jepa`**](https://github.com/galilai-group/llm-jepa) | Balestriero 团队（galilai-group） | LLM-JEPA | 379 | `Apache-2.0` | LLM-JEPA 官方代码（Llama/Gemma/OLMo 等微调与预训练） |
+| Official · Theory & Objectives | [**`zju3dv/SADL`**](https://github.com/zju3dv/SADL) | 浙江大学 3DV | SADL | 473 | `MIT` | SADL 防坍塌方法官方代码 |
 | Official · Theory & Objectives | [**`giakoumoglou/sjepa`**](https://github.com/giakoumoglou/sjepa) | Giakoumoglou 等 | S-JEPA（随机潜变量） | 3 | `MIT` | WACV 2027 S-JEPA PyTorch 实现 |
-| World Models, Planning & Robotics | [**`facebookresearch/jepa-wms`**](https://github.com/facebookresearch/jepa-wms) | Meta FAIR | JEPA-WMs | 541 | `见仓库` | 物理规划 JEPA 世界模型的代码、数据与权重（DROID/Metaworld/Push-T 等） |
-| World Models, Planning & Robotics | [**`galilai-group/stable-worldmodel`**](https://github.com/galilai-group/stable-worldmodel) | galilai-group | stable-worldmodel | 2,355 | `MIT` | 可复现世界模型研究平台：数据转换、基线、规划求解器、评测环境 |
-| World Models, Planning & Robotics | [**`lucas-maes/le-wm`**](https://github.com/lucas-maes/le-wm) | Lucas Maes 等 | LeWorldModel | 4,730 | `MIT` | LeWM 官方代码：SIGReg 稳定的端到端 JEPA 世界模型 |
-| World Models, Planning & Robotics | [**`kevinghst/H-JEPA`**](https://github.com/kevinghst/H-JEPA) | Wancong Zhang 等 | H-JEPA（分层） | 267 | `MIT` | 端到端分层动作条件 JEPA 的官方实现（Visual AntMaze 等） |
-| World Models, Planning & Robotics | [**`kevinghst/HWM_PLDM`**](https://github.com/kevinghst/HWM_PLDM) | Wancong Zhang 等 | HWM | 199 | `见仓库` | 分层潜世界模型规划的最小实现（PLDM + Diverse Maze） |
+| World Models, Planning & Robotics | [**`facebookresearch/jepa-wms`**](https://github.com/facebookresearch/jepa-wms) | Meta FAIR | JEPA-WMs | 542 | `见仓库` | 物理规划 JEPA 世界模型的代码、数据与权重（DROID/Metaworld/Push-T 等） |
+| World Models, Planning & Robotics | [**`galilai-group/stable-worldmodel`**](https://github.com/galilai-group/stable-worldmodel) | galilai-group | stable-worldmodel | 2,359 | `MIT` | 可复现世界模型研究平台：数据转换、基线、规划求解器、评测环境 |
+| World Models, Planning & Robotics | [**`lucas-maes/le-wm`**](https://github.com/lucas-maes/le-wm) | Lucas Maes 等 | LeWorldModel | 4,738 | `MIT` | LeWM 官方代码：SIGReg 稳定的端到端 JEPA 世界模型 |
+| World Models, Planning & Robotics | [**`kevinghst/H-JEPA`**](https://github.com/kevinghst/H-JEPA) | Wancong Zhang 等 | H-JEPA（分层） | 269 | `MIT` | 端到端分层动作条件 JEPA 的官方实现（Visual AntMaze 等） |
+| World Models, Planning & Robotics | [**`kevinghst/HWM_PLDM`**](https://github.com/kevinghst/HWM_PLDM) | Wancong Zhang 等 | HWM | 200 | `见仓库` | 分层潜世界模型规划的最小实现（PLDM + Diverse Maze） |
 | World Models, Planning & Robotics | [**`vladisai/PLDM`**](https://github.com/vladisai/PLDM) | Vlad Sobal 等 | PLDM | 84 | `MIT` | 无奖励离线数据下的潜动力学规划 |
 | World Models, Planning & Robotics | [**`gaoyuezhou/dino_wm`**](https://github.com/gaoyuezhou/dino_wm) | Gaoyue Zhou 等 | DINO-WM | 644 | `MIT` | 冻结 DINOv2 特征的世界模型与零样本规划 |
 | World Models, Planning & Robotics | [**`galilai-group/cjepa`**](https://github.com/galilai-group/cjepa) | galilai-group | Causal-JEPA | 274 | `见仓库` | 对象级潜掩码世界模型官方代码 |
-| World Models, Planning & Robotics | [**`ginwind/VLA-JEPA`**](https://github.com/ginwind/VLA-JEPA) | Sun 等 | VLA-JEPA | 646 | `Apache-2.0` | ECCV 2026 VLA-JEPA 官方代码 |
-| World Models, Planning & Robotics | [**`MinghaoFu/lewam`**](https://github.com/MinghaoFu/lewam) | Minghao Fu 等 | LeWAM | 407 | `MIT` | 端到端世界与动作建模（潜预测 + 动作流匹配） |
-| World Models, Planning & Robotics | [**`zju3dv/INTACT-JEPA`**](https://github.com/zju3dv/INTACT-JEPA) | 浙江大学 3DV | INTACT | 1,449 | `MIT` | 免搜索的意图到动作世界模型 |
-| World Models, Planning & Robotics | [**`Hai-chao-Zhang/ThinkJEPA`**](https://github.com/Hai-chao-Zhang/ThinkJEPA) | Haichao Zhang 等 | ThinkJEPA | 60 | `见仓库` | NeurIPS 2026 ThinkJEPA：VLM 推理引导潜世界模型 |
+| World Models, Planning & Robotics | [**`ginwind/VLA-JEPA`**](https://github.com/ginwind/VLA-JEPA) | Sun 等 | VLA-JEPA | 651 | `Apache-2.0` | ECCV 2026 VLA-JEPA 官方代码 |
+| World Models, Planning & Robotics | [**`MinghaoFu/lewam`**](https://github.com/MinghaoFu/lewam) | Minghao Fu 等 | LeWAM | 410 | `MIT` | 端到端世界与动作建模（潜预测 + 动作流匹配） |
+| World Models, Planning & Robotics | [**`zju3dv/INTACT-JEPA`**](https://github.com/zju3dv/INTACT-JEPA) | 浙江大学 3DV | INTACT | 1,602 | `MIT` | 免搜索的意图到动作世界模型 |
+| World Models, Planning & Robotics | [**`Hai-chao-Zhang/ThinkJEPA`**](https://github.com/Hai-chao-Zhang/ThinkJEPA) | Haichao Zhang 等 | ThinkJEPA | 61 | `见仓库` | NeurIPS 2026 ThinkJEPA：VLM 推理引导潜世界模型 |
 | World Models, Planning & Robotics | [**`agentic-learning-ai-lab/adajepa`**](https://github.com/agentic-learning-ai-lab/adajepa) | Ying Wang 等 | AdaJEPA | 215 | `MIT` | 测试时自适应潜世界模型 |
-| World Models, Planning & Robotics | [**`Gen-Verse/JEPA-Anything`**](https://github.com/Gen-Verse/JEPA-Anything) | Gen-Verse | JEPA-Anything | 451 | `Apache-2.0` | 跨领域预测模型（含生物医学）的统一框架 |
+| World Models, Planning & Robotics | [**`Gen-Verse/JEPA-Anything`**](https://github.com/Gen-Verse/JEPA-Anything) | Gen-Verse | JEPA-Anything | 457 | `Apache-2.0` | 跨领域预测模型（含生物医学）的统一框架 |
 | World Models, Planning & Robotics | [**`act-jepa/act-jepa`**](https://github.com/act-jepa/act-jepa) | ACT-JEPA 作者 | ACT-JEPA | 8 | `MIT` | 模仿学习中的 JEPA 策略表示 |
-| World Models, Planning & Robotics | [**`ZhiChengAIR/Chengling-PWM`**](https://github.com/ZhiChengAIR/Chengling-PWM) | ZhiChengAIR | Chengling-PWM | 319 | `见仓库` | 自称首个“机器人原生”JEPA 物理世界模型 |
-| World Models, Planning & Robotics | [**`DavidSunok/CLEAR-LeWM`**](https://github.com/DavidSunok/CLEAR-LeWM) | Junhan Sun | CLEAR-LeWM | 67 | `MIT` | LeWM 兼容世界模型的可审计、可复现评测套件 |
+| World Models, Planning & Robotics | [**`ZhiChengAIR/Chengling-PWM`**](https://github.com/ZhiChengAIR/Chengling-PWM) | ZhiChengAIR | Chengling-PWM | 318 | `见仓库` | 自称首个“机器人原生”JEPA 物理世界模型 |
+| World Models, Planning & Robotics | [**`DavidSunok/CLEAR-LeWM`**](https://github.com/DavidSunok/CLEAR-LeWM) | Junhan Sun | CLEAR-LeWM | 68 | `MIT` | LeWM 兼容世界模型的可审计、可复现评测套件 |
 | World Models, Planning & Robotics | [**`AbdelStark/worldforge`**](https://github.com/AbdelStark/worldforge) | AbdelStark | worldforge | 111 | `MIT` | 面向物理 AI 的世界模型工作流框架 |
 | World Models, Planning & Robotics | [**`AbdelStark/ProvableWorldModel`**](https://github.com/AbdelStark/ProvableWorldModel) | AbdelStark | LeWM 可验证推理 | 6 | `Apache-2.0` | 对 LeWM 确定性量化推理做承诺-审计零知识证明 |
-| Frameworks & Toolkits | [**`facebookresearch/eb_jepa`**](https://github.com/facebookresearch/eb_jepa) | Meta FAIR | EB-JEPA | 839 | `Apache-2.0` | 轻量能量式 JEPA 库：图像、视频、动作条件规划三套单 GPU 示例 |
-| Frameworks & Toolkits | [**`galilai-group/stable-pretraining`**](https://github.com/galilai-group/stable-pretraining) | galilai-group | 通用 SSL/世界模型预训练 | 404 | `MIT` | 可靠、极简、可扩展的基础模型与世界模型预训练库 |
+| Frameworks & Toolkits | [**`facebookresearch/eb_jepa`**](https://github.com/facebookresearch/eb_jepa) | Meta FAIR | EB-JEPA | 840 | `Apache-2.0` | 轻量能量式 JEPA 库：图像、视频、动作条件规划三套单 GPU 示例 |
+| Frameworks & Toolkits | [**`galilai-group/stable-pretraining`**](https://github.com/galilai-group/stable-pretraining) | galilai-group | 通用 SSL/世界模型预训练 | 415 | `MIT` | 可靠、极简、可扩展的基础模型与世界模型预训练库 |
 | Frameworks & Toolkits | [**`lightly-ai/lightly`**](https://github.com/lightly-ai/lightly) | Lightly | 通用 SSL 库 | 3,849 | `MIT` | 图像自监督与潜世界模型 Python 库（含 LeJEPA 等示例） |
 | Frameworks & Toolkits | [**`huggingface/transformers`**](https://huggingface.co/docs/transformers/model_doc/vjepa2) | Hugging Face | I-JEPA / V-JEPA 2 集成 | — | `Apache-2.0` | transformers 内置 I-JEPA 与 V-JEPA 2 模型（AutoModel 加载） |
-| Community Reimplementations & Education | [**`keon/jepa`**](https://github.com/keon/jepa) | Keon Kim | 极简 JEPA | 342 | `见仓库` | 从零实现多种 JEPA 的极简版本 |
+| Community Reimplementations & Education | [**`keon/jepa`**](https://github.com/keon/jepa) | Keon Kim | 极简 JEPA | 347 | `见仓库` | 从零实现多种 JEPA 的极简版本 |
 | Community Reimplementations & Education | [**`lucidrains/x-jepa`**](https://github.com/lucidrains/x-jepa) | lucidrains | LeCun 路线探索 | 151 | `MIT` | 探索 LeCun 倡导的 JEPA 及整体架构的实验实现 |
 | Community Reimplementations & Education | [**`gaasher/I-JEPA`**](https://github.com/gaasher/I-JEPA) | gaasher | I-JEPA 复现 | 297 | `MIT` | I-JEPA 的社区复现 |
 | Community Reimplementations & Education | [**`LumenPallidium/jepa`**](https://github.com/LumenPallidium/jepa) | LumenPallidium | JEPA 实验 | 70 | `MIT` | JEPA 系列实验代码 |
 | Community Reimplementations & Education | [**`JosefAlbers/vl-jepa`**](https://github.com/JosefAlbers/vl-jepa) | Josef Albers | VL-JEPA（MLX） | 98 | `Apache-2.0` | 基于 MLX 的 VL-JEPA 复现 |
 | Community Reimplementations & Education | [**`jonwiggins/H-JEPA`**](https://github.com/jonwiggins/H-JEPA) | Jon Wiggins | H-JEPA（多尺度视觉） | 76 | `MIT` | 多尺度视觉自监督的分层 JEPA 社区实现 |
-| Community Reimplementations & Education | [**`NiluK/worldmodels101`**](https://github.com/NiluK/worldmodels101) | NiluK | 互动课程 | 195 | `CC-BY-SA-4.0` | 免费的世界模型互动课程（含 JEPA、潜动力学、规划等九章） |
+| Community Reimplementations & Education | [**`NiluK/worldmodels101`**](https://github.com/NiluK/worldmodels101) | NiluK | 互动课程 | 196 | `CC-BY-SA-4.0` | 免费的世界模型互动课程（含 JEPA、潜动力学、规划等九章） |
 | Domain Applications | [**`geriskenderi/graph-jepa`**](https://github.com/geriskenderi/graph-jepa) | Geri Skenderi | Graph-JEPA | 67 | `MIT` | TMLR 图级 JEPA 官方代码 |
 | Domain Applications | [**`Ayumu-J-S/Point-JEPA`**](https://github.com/Ayumu-J-S/Point-JEPA) | Ayumu Saito | Point-JEPA | 60 | `MIT` | WACV 2025 点云 JEPA 官方代码 |
-| Domain Applications | [**`LudovicTuncay/Audio-JEPA`**](https://github.com/LudovicTuncay/Audio-JEPA) | Ludovic Tuncay | Audio-JEPA | 74 | `MIT` | 音频 JEPA 官方实现 |
+| Domain Applications | [**`LudovicTuncay/Audio-JEPA`**](https://github.com/LudovicTuncay/Audio-JEPA) | Ludovic Tuncay | Audio-JEPA | 75 | `MIT` | 音频 JEPA 官方实现 |
 | Domain Applications | [**`labhamlet/wavjepa`**](https://github.com/labhamlet/wavjepa) | labhamlet | WavJEPA | 37 | `BSD-3-Clause` | 原始波形 JEPA 官方代码 |
 | Domain Applications | [**`SonyCSLParis/Stem-JEPA`**](https://github.com/SonyCSLParis/Stem-JEPA) | Sony CSL Paris | Stem-JEPA | 56 | `LGPL-3.0` | 音乐分轨兼容性 JEPA |
 | Domain Applications | [**`Eric-LRL/Brain-JEPA`**](https://github.com/Eric-LRL/Brain-JEPA) | Brain-JEPA 作者 | Brain-JEPA | 189 | `见仓库` | NeurIPS 2024 脑动力学基础模型官方代码 |
-| Domain Applications | [**`bowang-lab/EchoJEPA`**](https://github.com/bowang-lab/EchoJEPA) | Bo Wang Lab | EchoJEPA | 363 | `Apache-2.0` | 超声心动潜预测基础模型 |
-| Domain Applications | [**`NVIDIA-BioNeMo/JEPA-DNA`**](https://github.com/NVIDIA-BioNeMo/JEPA-DNA) | NVIDIA BioNeMo | JEPA-DNA | 38 | `Apache-2.0` | 基因组基础模型的 JEPA 训练代码 |
+| Domain Applications | [**`bowang-lab/EchoJEPA`**](https://github.com/bowang-lab/EchoJEPA) | Bo Wang Lab | EchoJEPA | 364 | `Apache-2.0` | 超声心动潜预测基础模型 |
+| Domain Applications | [**`NVIDIA-BioNeMo/JEPA-DNA`**](https://github.com/NVIDIA-BioNeMo/JEPA-DNA) | NVIDIA BioNeMo | JEPA-DNA | 39 | `Apache-2.0` | 基因组基础模型的 JEPA 训练代码 |
 | Domain Applications | [**`sehunfromdaegu/ECG_JEPA`**](https://github.com/sehunfromdaegu/ECG_JEPA) | Sehun Kim | ECG-JEPA | 43 | `MIT` | 12 导联心电 JEPA |
 | Domain Applications | [**`kweimann/ECG-JEPA`**](https://github.com/kweimann/ECG-JEPA) | Kuba Weimann | ECG JEPA | 21 | `MIT` | 心电 JEPA 预训练 |
 | Domain Applications | [**`StijnVerdenius/Lat-PFN`**](https://github.com/StijnVerdenius/Lat-PFN) | Stijn Verdenius | LaT-PFN | 23 | `CC-BY-4.0` | JEPA + PFN 的上下文内时序预测 |
 | Domain Applications | [**`Intelligent-molecular-systems/Polymer-JEPA`**](https://github.com/Intelligent-molecular-systems/Polymer-JEPA) | Polymer-JEPA 作者 | Polymer-JEPA | 9 | `MIT` | 高分子图 JEPA 预训练 |
-| Domain Applications | [**`gastruc/AnySat`**](https://github.com/gastruc/AnySat) | Guillaume Astruc 等 | AnySat | 225 | `MIT` | 多分辨率多模态对地观测模型 |
+| Domain Applications | [**`gastruc/AnySat`**](https://github.com/gastruc/AnySat) | Guillaume Astruc 等 | AnySat | 226 | `MIT` | 多分辨率多模态对地观测模型 |
 | Domain Applications | [**`waterdisappear/SAR-JEPA`**](https://github.com/waterdisappear/SAR-JEPA) | Weijie Li 等 | SAR-JEPA | 111 | `见仓库` | SAR 目标识别自监督 |
 | Domain Applications | [**`genbio-ai/genbio-pathfm`**](https://github.com/genbio-ai/genbio-pathfm) | GenBio AI | GenBio-PathFM | 45 | `见仓库` | 病理组织学基础模型（使用 JEPA 类目标） |
 | Domain Applications | [**`hafezgh/seq-jepa`**](https://github.com/hafezgh/seq-jepa) | Hafez Ghaemi | seq-JEPA | 19 | `MIT` | 不变-等变世界模型的自回归预测学习 |
@@ -146,23 +146,42 @@
 | Benchmarks & Evaluation | [**`facebookresearch/IntPhys2`**](https://github.com/facebookresearch/IntPhys2) | Meta FAIR | IntPhys 2 | 119 | `见仓库` | 直觉物理基准（随 V-JEPA 2 发布） |
 | Benchmarks & Evaluation | [**`facebookresearch/minimal_video_pairs`**](https://github.com/facebookresearch/minimal_video_pairs) | Meta FAIR | MVPBench | 40 | `见仓库` | 抗捷径的最小视频对问答基准 |
 | Benchmarks & Evaluation | [**`facebookresearch/CausalVQA`**](https://github.com/facebookresearch/CausalVQA) | Meta FAIR | CausalVQA | 64 | `见仓库` | 物理因果推理视频问答基准 |
-| Awesome Lists & Surveys | [**`AbdelStark/awesome-jepa`**](https://github.com/AbdelStark/awesome-jepa) | AbdelStark | 资源列表 | 381 | `见仓库` | 人工核验的 JEPA 论文/模型/代码/课程清单（2026-06 核验） |
-| Awesome Lists & Surveys | [**`AI-in-Transportation-Lab/awesome-jepa`**](https://github.com/AI-in-Transportation-Lab/awesome-jepa) | Texas State University 团队 | 资源列表 + 综述 | 215 | `CC-BY-4.0` | 每日自动更新的 JEPA 论文列表（440+ 篇），配套 SSRN 综述 |
+| Awesome Lists & Surveys | [**`AbdelStark/awesome-jepa`**](https://github.com/AbdelStark/awesome-jepa) | AbdelStark | 资源列表 | 384 | `见仓库` | 人工核验的 JEPA 论文/模型/代码/课程清单（2026-06 核验） |
+| Awesome Lists & Surveys | [**`AI-in-Transportation-Lab/awesome-jepa`**](https://github.com/AI-in-Transportation-Lab/awesome-jepa) | Texas State University 团队 | 资源列表 + 综述 | 218 | `CC-BY-4.0` | 每日自动更新的 JEPA 论文列表（440+ 篇），配套 SSRN 综述 |
 | Awesome Lists & Surveys | [**`lockwo/awesome-jepa`**](https://github.com/lockwo/awesome-jepa) | lockwo | 资源列表 | 5 | `CC0-1.0` | 按理论/图像/视频/语言/音频/RL 分类的 JEPA 清单 |
-| Awesome Lists & Surveys | [**`CatQing521/jepa-world-models-survey`**](https://github.com/CatQing521/jepa-world-models-survey) | Song、Wang 等 | 综述 | 3 | `见仓库` | 《From Joint-Embedding Prediction to World Models: A Survey》项目仓库 |
+| Awesome Lists & Surveys | [**`CatQing521/jepa-world-models-survey`**](https://github.com/CatQing521/jepa-world-models-survey) | Song、Wang 等 | 综述 | 4 | `见仓库` | 《From Joint-Embedding Prediction to World Models: A Survey》项目仓库 |
 | World Models, Planning & Robotics | [**`hideinsewer/WARP-JEPA`**](https://github.com/hideinsewer/WARP-JEPA) | Junjie Li et al. | WARP-JEPA | 1 | `MIT` | 冻结 H-JEPA 上的世界模型在环摊销轨迹规划官方实现（推理提速 9.6–18.8×，成功率 +33.3pp） |
-| Domain Applications | [**`DeepCybo-PhysAI/360-JEPA`**](https://github.com/DeepCybo-PhysAI/360-JEPA) | DeepCybo / WHU / ZGC Academy | 360°-JEPA | 1,256 | `MIT` | 1.5 GPU 小时适配任意视觉编码器至 360° 全景视觉的射线对齐潜预测，附 360RepBench 基准与 HF 权重 |
-| Official · Theory & Objectives | [**`jsmy-CTH/why-jepa-can-fail`**](https://github.com/jsmy-CTH/why-jepa-can-fail) | Tianhao Chen | Why JEPA Can Fail | 28 | `See repo` | JEPA / LeJEPA+SIGReg 全局最优失败不可能定理的 Lean 4 形式化证明与可复现数值验证 |
-| Domain Applications | [**`KlingAIResearch/WorldFlow`**](https://github.com/KlingAIResearch/WorldFlow) | KlingAI Research | WorldFlow (States Before Pixels) | 0 | `Apache-2.0` | ICLR 2027 WorldFlow：先在原生 V-JEPA 表示空间用黎曼流匹配生成世界状态，再渲染视频/深度/光流/姿态 |
+| Domain Applications | [**`DeepCybo-PhysAI/360-JEPA`**](https://github.com/DeepCybo-PhysAI/360-JEPA) | DeepCybo / WHU / ZGC Academy | 360°-JEPA | 1,289 | `MIT` | 1.5 GPU 小时适配任意视觉编码器至 360° 全景视觉的射线对齐潜预测，附 360RepBench 基准与 HF 权重 |
+| Official · Theory & Objectives | [**`jsmy-CTH/why-jepa-can-fail`**](https://github.com/jsmy-CTH/why-jepa-can-fail) | Tianhao Chen | Why JEPA Can Fail | 31 | `See repo` | JEPA / LeJEPA+SIGReg 全局最优失败不可能定理的 Lean 4 形式化证明与可复现数值验证 |
+| Domain Applications | [**`KlingAIResearch/WorldFlow`**](https://github.com/KlingAIResearch/WorldFlow) | KlingAI Research | WorldFlow (States Before Pixels) | 51 | `Apache-2.0` | ICLR 2027 WorldFlow：先在原生 V-JEPA 表示空间用黎曼流匹配生成世界状态，再渲染视频/深度/光流/姿态 |
 | World Models, Planning & Robotics | [**`pjmalandrino/llvq-tetra`**](https://github.com/pjmalandrino/llvq-tetra) | Pier-Jean Malandrino | 2-Bit Leech Lattice JEPA WM | 7 | `Apache-2.0` | 2-bit Leech 格矢量量化引擎与 LeWM 世界模型 2-bit 规划对比实验及复现日志 |
-| World Models, Planning & Robotics | [**`LounesMD/JEPath`**](https://github.com/LounesMD/JEPath) | Lounes Meddahi et al. | JEPath | 8 | `MIT` | 面向第一人称视觉导航的 JEPA 潜世界模型官方实现（arXiv:2612.29746） |
+| World Models, Planning & Robotics | [**`LounesMD/JEPath`**](https://github.com/LounesMD/JEPath) | Lounes Meddahi et al. | JEPath | 12 | `MIT` | 面向第一人称视觉导航的 JEPA 潜世界模型官方实现（arXiv:2612.29746） |
+| World Models, Planning & Robotics | [**`teee000/Roll-JEPA`**](https://github.com/teee000/Roll-JEPA) | Fan Yang et al. | Roll-JEPA | 634 | `See repo` | 无 EMA/显式正则的端到端隐式压缩 JEPA 策略（20M 参数单卡 2h 训完，40 项 LIBERO 达 96.7%） |
+| Official · Theory & Objectives | [**`jsmy-CTH/predictive-representations`**](https://github.com/jsmy-CTH/predictive-representations) | Tianhao Chen | Predictive Representations Theory | 64 | `See repo` | 预测目标到底选择了什么？JEPA 与世界模型的理论框架、Lean 4 形式化证明与开放问题集合 |
+| Frameworks & Toolkits | [**`WayneJin0918/LatentLab`**](https://github.com/WayneJin0918/LatentLab) | WayneJin0918 | LatentLab | 49 | `Apache-2.0` | 开源可复现的 JEPA 统一评测基准与模块化实验工具箱（Why JEPA, What JEPA） |
+| World Models, Planning & Robotics | [**`danmo497/LS-JEPA`**](https://github.com/danmo497/LS-JEPA) | Sihai Liu et al. | LS-JEPA | 5 | `See repo` | 长短时前向展开 + 多步逆动作解码的端到端高速潜规划世界模型官方仓库 |
+| World Models, Planning & Robotics | [**`lijin686686/a2-jepa`**](https://github.com/lijin686686/a2-jepa) | Jin Li et al. | A²-JEPA | 3 | `MIT` | A²-JEPA 官方实现：以动作激励与动作推断让世界模型学到真正动作后果而非专家轨迹延续 |
+| World Models, Planning & Robotics | [**`Celveen/ECP-JEPA`**](https://github.com/Celveen/ECP-JEPA) | Chen Lin et al. | ECP-JEPA | 1 | `MIT` | 执行条件规划（ECP）官方实现：基于回合历史潜位移检测并跳出世界模型闭环规划停滞 |
+| World Models, Planning & Robotics | [**`Qingfeng-Liu/MV-JEPA`**](https://github.com/Qingfeng-Liu/MV-JEPA) | Kaibo Xiang et al. | MV-JEPA | 0 | `See repo` | 多视角跨条件潜世界模型 MV-JEPA 官方代码，支持不同相机位姿与背景下的目标条件规划 |
 
 ---
 
-## 5. Complete Paper Index (164 Papers, Newest First)
+## 5. Complete Paper Index (176 Papers, Newest First)
 
 | ID | Date | Short Name | Full Title | Family | Venue | Anti-Collapse | Rating | Links |
 |---|---|---|---|---|---|---|---|---|
+| P176 | 2026-12-24 | **LS-JEPA** | LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning | F4 | arXiv 2026 | 前向长短时展开 + 多步逆动力学 | ★★★★ | [Paper](https://arxiv.org/abs/2612.40732) · [Code](https://github.com/danmo497/LS-JEPA) |
+| P175 | 2026-12-23 | **Beyond Collapse (LeWM)** | Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation | F1 | arXiv 2026 | SIGReg（控制适配诊断） | ★★★★ | [Paper](https://arxiv.org/abs/2612.39328) |
+| P174 | 2026-12-23 | **MV-JEPA** | MV-JEPA: A World Model for Planning across Observation Conditions | F4 | arXiv 2026 | 跨视角共识与对齐潜预测 | ★★★ | [Paper](https://arxiv.org/abs/2612.39254) · [Code](https://github.com/Qingfeng-Liu/MV-JEPA) |
+| P173 | 2026-12-23 | **LatentBFM** | LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control | F4 | arXiv 2026 | 在线 TD-JEPA 潜预测 | ★★★★ | [Paper](https://arxiv.org/abs/2612.39159) |
+| P172 | 2026-12-23 | **ERP-JEPA** | ERP-JEPA: A Latent World Model for Planning in Enterprise Software | F13 | arXiv 2026 | 联合页面+数据库潜预测 | ★★★★ | [Paper](https://arxiv.org/abs/2612.38630) |
+| P171 | 2026-12-22 | **DreamJEPA** | DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras | F4 | arXiv 2026 | 潜预测（地图→相机保真度分析） | ★★★ | [Paper](https://arxiv.org/abs/2612.37926) |
+| P170 | 2026-12-22 | **Roll-JEPA** | Roll-JEPA: Compressing the World Without Losing Control | F4 | arXiv 2026 | 动作监督隐式防坍塌（无 EMA/正则） | ★★★★ | [Paper](https://arxiv.org/abs/2612.37438) · [Code](https://github.com/teee000/Roll-JEPA) |
+| P169 | 2026-12-22 | **ECP-JEPA** | When World Models Stall: Execution-Conditioned Planning in Latent Space | F4 | arXiv 2026 | 执行历史纠偏（免重训规划层） | ★★★★ | [Paper](https://arxiv.org/abs/2612.37206) · [Code](https://github.com/Celveen/ECP-JEPA) |
+| P168 | 2026-12-22 | **JEPA Dots 2** | JEPA Dots 2: Toward General Physical Intelligence | F4 | arXiv 2026 | 视觉子空间正则 | ★★★ | [Paper](https://arxiv.org/abs/2612.36972) |
+| P167 | 2026-12-22 | **HA-WAM** | HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models | F4 | arXiv 2026 | 冻结 V-JEPA + 分层 VAE/DINO 辅助监督 | ★★★★ | [Paper](https://arxiv.org/abs/2612.36753) |
+| P166 | 2026-12-21 | **PINT-JEPA** | PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting | F13 | arXiv 2026 | 物理信息约束 + 潜预测 | ★★★ | [Paper](https://arxiv.org/abs/2612.37399) |
+| P165 | 2026-12-21 | **GP-JEPA** | GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes | F10 | arXiv 2026 | KL 分布匹配 + 观测似然锚定 | ★★★ | [Paper](https://arxiv.org/abs/2612.36031) |
 | P164 | 2026-12-21 | **WorldFlow (States Before Pixels)** | States Before Pixels: Large-scale Text-to-Video Generation in Representation Space | F12 | ICLR 2027 | 冻结原生 V-JEPA 表示流形 | ★★★★ | [Paper](https://arxiv.org/abs/2612.35523) · [Code](https://github.com/KlingAIResearch/WorldFlow) |
 | P163 | 2026-12-21 | **Language-Reasoning JEPA** | Language-Reasoning JEPA: A Latent World Model for Planning over Language | F5 | ICLR 2027 | 潜状态动作条件预测 | ★★★★ | [Paper](https://arxiv.org/abs/2612.35332) |
 | P162 | 2026-12-21 | **DR-JEPA** | DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision | F4 | arXiv 2026 | 前向+逆动力学联合 | ★★★★ | [Paper](https://arxiv.org/abs/2612.35193) |
@@ -171,7 +190,7 @@
 | P159 | 2026-12-18 | **Res-JEPA** | Res-JEPA: Residual Prediction for Latent World Modeling | F4 | arXiv 2026 | 冻结/残差动力学 | ★★★ | [Paper](https://arxiv.org/abs/2612.30832) |
 | P158 | 2026-12-17 | **Hamiltonian-Native JEPA** | Hamiltonian-Native Joint-Embedding Predictive Architectures | F13 | arXiv 2026 | 能量模型 / 量子吉布斯采样 | ★★★ | [Paper](https://arxiv.org/abs/2612.27936) |
 | P157 | 2026-12-17 | **2-Bit JEPA WM (Leech)** | A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ | F4 | arXiv 2026 | SIGReg（量化后训练） | ★★★ | [Paper](https://arxiv.org/abs/2612.29741) · [Code](https://github.com/pjmalandrino/llvq-tetra) |
-| P156 | 2026-12-17 | **A²-JEPA** | A²-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models | F4 | arXiv 2026 | 动作激励 + 逆推断 | ★★★ | [Paper](https://arxiv.org/abs/2612.28528) |
+| P156 | 2026-12-17 | **A²-JEPA** | A²-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models | F4 | arXiv 2026 | 动作激励 + 逆推断 | ★★★ | [Paper](https://arxiv.org/abs/2612.28528) · [Code](https://github.com/lijin686686/a2-jepa) |
 | P155 | 2026-12-17 | **JEPA-SIM** | JEPA-SIM: Render-Free Closed-Loop Driving Simulation | F4 | arXiv 2026 | 冻结真实图像编码器 | ★★★ | [Paper](https://arxiv.org/abs/2612.27831) |
 | P154 | 2026-12-17 | **S²-JEPA** | S²-JEPA: Self-Sparsifying Representations in Joint-Embedding Predictive Architectures | F1 | ICLR 2027 | 自适应稀疏分布正则 | ★★★★ | [Paper](https://arxiv.org/abs/2612.29447) |
 | P153 | 2026-12-16 | **PhaseJEPA** | Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series | F9 | AAAI 2027 | 酉谱动力学约束 | ★★★ | [Paper](https://arxiv.org/abs/2612.26644) |

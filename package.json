@@ -1,6 +1,6 @@
 {
   "name": "jepa-horizon",
-  "version": "2026.12.22",
+  "version": "2026.12.25",
   "private": true,
   "type": "module",
   "description": "Evidence-grounded bilingual atlas & interactive observatory of Joint Embedding Predictive Architectures (JEPA) and latent world models (1993–2026). Zero external runtime or build dependencies.",

@@ -724,5 +724,60 @@
     "actor": "Tianxing Wu 等（KlingAI Research）",
     "significanceZh": "先在原生 V-JEPA 流形做黎曼流匹配生成时空世界状态、再渲染像素视频与多模态几何，印证“先状态后像素”融合趋势",
     "url": "https://arxiv.org/abs/2612.35523"
+  },
+  {
+    "date": "2026-12-22",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "Roll-JEPA 论文发布：无 EMA/显式正则的 20M 隐式压缩 JEPA（LIBERO 96.7%）",
+    "type": "paper",
+    "typeZh": "论文",
+    "actor": "Fan Yang 等",
+    "significanceZh": "以未来潜预测 + 动作监督双向制衡实现零外部防坍塌项端到端训练，单卡 2 小时覆盖 40 项 LIBERO 任务",
+    "url": "https://arxiv.org/abs/2612.37438"
+  },
+  {
+    "date": "2026-12-22",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "HA-WAM 与 ECP-JEPA 发布：V-JEPA 分层辅助监督与规划停滞纠偏",
+    "type": "paper",
+    "typeZh": "论文",
+    "actor": "Xian Wu 等 / Chen Lin 等",
+    "significanceZh": "分别从训练期分层 VAE/DINO 监督与推理期执行历史纠偏两条路径增强 JEPA 世界模型控制可靠性",
+    "url": "https://arxiv.org/abs/2612.37206"
+  },
+  {
+    "date": "2026-12-23",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "ERP-JEPA 与 LatentBFM：JEPA 进军企业级 ERP 软件与人形机器人全身控制",
+    "type": "paper",
+    "typeZh": "论文",
+    "actor": "Ayush Adarsh 等 / Zeru Zhao 等",
+    "significanceZh": "JEPA 世界模型同时拓展至 GUI+隐藏数据库企业软件（ERP-200k）与在线 TD-JEPA 人形全身行为基础模型",
+    "url": "https://arxiv.org/abs/2612.38630"
+  },
+  {
+    "date": "2026-12-23",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "Beyond Representation Collapse：审计 SIGReg 在机器人操作微调中的反效果",
+    "type": "theory",
+    "typeZh": "理论",
+    "actor": "Kunyi Tang 等",
+    "significanceZh": "实证揭示更优高斯匹配与更高有效秩不等于更强控制，微调期保留 SIGReg 反而一致拉低机械臂成功率",
+    "url": "https://arxiv.org/abs/2612.39328"
+  },
+  {
+    "date": "2026-12-24",
+    "stage": "end2end-2026",
+    "stageZh": "去启发式·端到端·产业化（2026）",
+    "eventZh": "LS-JEPA：长短时前向展开与多步逆动力学联合高速规划",
+    "type": "paper",
+    "typeZh": "论文",
+    "actor": "Sihai Liu 等",
+    "significanceZh": "打破单步预测局限，联合多步展开与终点条件多步动作解码提升潜世界模型规划速度与精度",
+    "url": "https://arxiv.org/abs/2612.40732"
   }
 ]

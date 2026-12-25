@@ -50,9 +50,9 @@
   <rect x="1" y="1" width="1118" height="638" rx="17" fill="none" stroke="#1e3a5a" stroke-width="1.5"/>
 
   <!-- Header -->
-  <text x="36" y="42" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">JEPA CORE ARCHITECTURE · REPRESENTATION-SPACE PREDICTION (AS OF 2026-12-22)</text>
+  <text x="36" y="42" class="m" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2">JEPA CORE ARCHITECTURE · REPRESENTATION-SPACE PREDICTION (AS OF 2026-12-25)</text>
   <text x="36" y="72" class="f" fill="#f1f5f9" font-size="25" font-weight="800">Predict Latent Representations — Never Unpredictable Pixels</text>
-  <text x="36" y="96" class="f" fill="#94a3b8" font-size="13.5">Unified Energy-Based Formulation across 164 verified papers &amp; 71 open repositories (I-JEPA · V-JEPA 2/2.1 · LeJEPA · VL-JEPA · LeWM · H-JEPA)</text>
+  <text x="36" y="96" class="f" fill="#94a3b8" font-size="13.5">Unified Energy-Based Formulation across 176 verified papers &amp; 78 open repositories (I-JEPA · V-JEPA 2/2.1 · LeJEPA · VL-JEPA · LeWM · H-JEPA)</text>
 
   <!-- Unified formula pill -->
   <rect x="36" y="114" width="1048" height="44" rx="10" fill="#0d2238" stroke="#1e4568" stroke-width="1.2"/>

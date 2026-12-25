@@ -1,6 +1,6 @@
 # JEPA Glossary & Naming Conflicts
 
-> Auto-generated from `data/resources.json` (Snapshot: 2026-12-22 · 67 terms & 6 acronym disambiguations).
+> Auto-generated from `data/resources.json` (Snapshot: 2026-12-25 · 67 terms & 6 acronym disambiguations).
 
 ## 1. Acronyms & Technical Terms
 

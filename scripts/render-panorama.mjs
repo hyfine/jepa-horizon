@@ -124,6 +124,7 @@ export const GROWTH_TREE_NODES = [
   { id: 'P138', trunk: 'D', label: 'RoboJEPA', inst: 'META', star: true },
   { id: 'P148', trunk: 'D', label: 'WARP-JEPA', inst: 'COMM', star: false },
   { id: 'P150', trunk: 'D', label: 'Drift-JEPA', inst: 'COMM', star: true },
+  { id: 'P170', trunk: 'D', label: 'Roll-JEPA', inst: 'COMM', star: false },
 
   // Trunk E: Language & Multimodal (8 nodes)
   { id: 'P039', trunk: 'E', label: 'M3-JEPA', inst: 'COMM', star: false },
@@ -149,7 +150,8 @@ export const GROWTH_TREE_NODES = [
   { id: 'P097', trunk: 'F', label: 'EchoJEPA', inst: 'UHN', star: true },
   { id: 'P103', trunk: 'F', label: 'JEPA-DNA', inst: 'NVDA', star: false },
   { id: 'P122', trunk: 'F', label: 'MJEPA', inst: 'META', star: false },
-  { id: 'P164', trunk: 'F', label: 'WorldFlow', inst: 'KLNG', star: false }
+  { id: 'P164', trunk: 'F', label: 'WorldFlow', inst: 'KLNG', star: false },
+  { id: 'P172', trunk: 'F', label: 'ERP-JEPA', inst: 'COMM', star: false }
 ];
 
 // Era bands (bottom to top, publication-density calibrated!)

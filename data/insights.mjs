@@ -1,9 +1,69 @@
 export const pulseWindow = {
-  from: '2026-11-22',
-  through: '2026-12-22'
+  from: '2026-11-25',
+  through: '2026-12-25'
 };
 
 export const latestPulse = [
+  {
+    date: '2026-12-24',
+    tag: 'Fast Planning',
+    tagZh: '长短时潜规划',
+    title: 'LS-JEPA: Long Short-Term Forward & Inverse Dynamics for Fast Planning',
+    titleZh: 'LS-JEPA：长短时前向展开与多步逆动作解码联合高速潜规划',
+    detail: 'Breaks the single-step JEPA prediction limit by combining one-step + fixed-horizon autoregressive rollout with an endpoint-conditioned decoder reconstructing both single and multi-step actions from latent displacements.',
+    detailZh: '打破单步预测局限，联合单步与定视界多步前向展开以及终点条件多步逆动作解码器，实现兼顾长短时程的端到端高速潜规划。',
+    urls: ['https://arxiv.org/abs/2612.40732', 'https://github.com/danmo497/LS-JEPA']
+  },
+  {
+    date: '2026-12-23',
+    tag: 'SIGReg Audit',
+    tagZh: 'SIGReg 控制审计',
+    title: 'Beyond Representation Collapse: How Action Learning Reshapes JEPA Features',
+    titleZh: 'Beyond Representation Collapse：揭示微调期保留 SIGReg 反而拉低控制成功率',
+    detail: 'Auditing LeWM+SIGReg across 4 robot manipulation adaptation regimes shows neither closer Gaussian match nor higher effective rank predicts better control—keeping SIGReg during fine-tuning lowers success in every run.',
+    detailZh: '系统审计 LeWM+SIGReg 机械臂适配：发现更贴近高斯分布或更高有效秩不等于更强控制，且微调期保留 SIGReg 在全部运行中均拉低成功率。',
+    urls: ['https://arxiv.org/abs/2612.39328']
+  },
+  {
+    date: '2026-12-23',
+    tag: 'Humanoid Control',
+    tagZh: '人形全身控制',
+    title: 'LatentBFM: Online TD-JEPA for Zero-Shot Humanoid Whole-Body Control',
+    titleZh: 'LatentBFM：用在线 TD-JEPA 替代 FB 正交约束，实现零样本人形全身控制',
+    detail: 'Replaces contrastive Forward-Backward (FB) orthonormality constraints with online TD-JEPA, learning a physically richer unified state-task latent space for promptable pose goals, motion tracking, and reward control.',
+    detailZh: '用在线 TD-JEPA 取代传统前向-后向（FB）强正交对比约束，在高自由度人形全身控制中构建更富物理表达力的零样本行为基础模型。',
+    urls: ['https://arxiv.org/abs/2612.39159']
+  },
+  {
+    date: '2026-12-23',
+    tag: 'Enterprise WM',
+    tagZh: '企业软件世界模型',
+    title: 'ERP-JEPA & ERP-200k: Latent World Models for Enterprise Software',
+    titleZh: 'ERP-JEPA 与 ERP-200k：不生成文本，联合预测 GUI 页面与隐藏数据库状态',
+    detail: 'Predicts learned latents of both the next GUI page and hidden ERP database (stock/ledger) transitions without generating text, releasing 218,509 paired ERPNext state transitions (ERP-200k).',
+    detailZh: '面向企业 ERP 软件的动作条件 JEPA 世界模型，联合预测下一 GUI 页面与隐藏后端数据库状态，并开源 218,509 步 ERP-200k 数据集。',
+    urls: ['https://arxiv.org/abs/2612.38630']
+  },
+  {
+    date: '2026-12-22',
+    tag: 'Implicit Compression',
+    tagZh: '零正则端到端策略',
+    title: 'Roll-JEPA (634★): 20M Policy Hits 96.7% on 40 LIBERO Tasks in 2 Hrs',
+    titleZh: 'Roll-JEPA（634★）：无 EMA 与显式正则，20M 策略单卡 2 小时刷出 LIBERO 96.7%',
+    detail: 'Pairs factorized future latent prediction with action supervision to prevent collapse implicitly (no EMA target or explicit regularizer), scoring 96.7% on 40 LIBERO tasks, 64.3% DexJoCo, and 86.3%/83.2% RoboTwin 2.0.',
+    detailZh: '以因子化未来潜预测 + 动作监督双向制衡实现无目标网络与显式正则的端到端训练，单卡 2 小时在 40 项 LIBERO 联合任务达 96.7%，RoboTwin 2.0 达 86.3%/83.2%。',
+    urls: ['https://arxiv.org/abs/2612.37438', 'https://github.com/teee000/Roll-JEPA']
+  },
+  {
+    date: '2026-12-22',
+    tag: 'Stall Recovery',
+    tagZh: '规划停滞纠偏',
+    title: 'ECP-JEPA: Fixing Closed-Loop Stalls via Execution-Conditioned Planning',
+    titleZh: 'ECP-JEPA：利用回合执行历史检测并跳出潜世界模型闭环规划停滞',
+    detail: 'Diagnoses Markovian limit-cycle stalls in latent MPC where memoryless replanning repeats failed actions, introducing Execution-Conditioned Planning (MIT code) to turn episode latent history into a corrective signal.',
+    detailZh: '揭示无记忆潜 MPC 在非凸潜几何下反复重演失败动作的闭环“停滞”现象，以回合执行历史构建纠偏规划信号并开源 MIT 实现。',
+    urls: ['https://arxiv.org/abs/2612.37206', 'https://github.com/Celveen/ECP-JEPA']
+  },
   {
     date: '2026-12-21',
     tag: 'JEPA × Video Gen',
@@ -25,36 +85,6 @@ export const latestPulse = [
     urls: ['https://arxiv.org/abs/2612.35332']
   },
   {
-    date: '2026-12-21',
-    tag: 'Embodied Control',
-    tagZh: '抗视觉失效操作',
-    title: 'DR-JEPA: 30M Dead-Reckoning JEPA Across All 40 LIBERO Tasks',
-    titleZh: 'DR-JEPA：30M 航位推算世界模型覆盖 40 项 LIBERO 任务，单相机抗延迟夺冠',
-    detail: 'Jointly trains forward & inverse dynamics without BC or online search: maintains a forward belief state during missing/stale frames, reaching 75.7% on LIBERO with 1 image/50 steps and #1 (58.9%) on stale-camera LIBERO-VPro.',
-    detailZh: '30M 轻量前向+逆动力学世界模型无需行为克隆与在线搜索，靠航位推算信念状态在每 50 步仅 1 帧时仍达 75.7%，在过时相机流 LIBERO-VPro 上单相机夺冠（58.9%）。',
-    urls: ['https://arxiv.org/abs/2612.35193']
-  },
-  {
-    date: '2026-12-20',
-    tag: 'WM Diagnostics',
-    tagZh: '世界模型动作审计',
-    title: 'How World Models Misjudge Actions (ICLR 2027): Causal Audit of LeWM',
-    titleZh: 'How World Models Misjudge Actions（ICLR 2027）：LeWM 动作失配因果审计',
-    detail: 'Controlled interventions on LeWM across 4 benchmarks show realized-endpoint scoring outranks predicted-endpoint scoring, exposing bidirectional action-encoder blind spots on Cube and over-sensitivity on TwoRoom.',
-    detailZh: '对 LeWM 开展四任务受控干预，揭示预测终点排序弱于真实终点、Cube 动作编码器几乎忽略推物动作差异而 TwoRoom 对无关指令过度敏感的双向失配。',
-    urls: ['https://arxiv.org/abs/2612.32755']
-  },
-  {
-    date: '2026-12-17',
-    tag: 'Sparse JEPA',
-    tagZh: '96% 稀疏表示',
-    title: 'S²-JEPA (ICLR 2027): Self-Sparsifying JEPA at 96% Sparsity',
-    titleZh: 'S²-JEPA（ICLR 2027）：按曲率自控稀疏节奏，96% 稀疏下反超固定稀疏 +14.5pp',
-    detail: 'Fixes gradient shrinkage in extreme-sparsity JEPA by pacing sparsity via loss curvature & code density: +14.5pp over fixed-sparse (+10.0pp on IN-1K), with 11.4× faster exact CPU retrieval and 10× smaller index.',
-    detailZh: '破解极端稀疏 JEPA 的梯度萎缩，无标签动态调控稀疏与优化强度；96% 稀疏下较固定稀疏高 14.5pp（IN-1K 高 10.0pp），CPU 精确检索提速 11.4× 且索引缩小 10×。',
-    urls: ['https://arxiv.org/abs/2612.29447']
-  },
-  {
     date: '2026-12-16',
     tag: 'Formal Theory',
     tagZh: 'Lean 4 不可能定理',
@@ -63,36 +93,6 @@ export const latestPulse = [
     detail: 'Constructs a stationary process where inputs allow 99% accuracy yet every non-constant global optimum of white self-prediction and two-view LeJEPA+SIGReg yields only 1% accuracy (990,001 distinct accuracies at equal loss).',
     detailZh: '附 Lean 4 形式化证明：构造平稳过程使输入可达 99% 准确率，但白化自预测与双视图 LeJEPA+SIGReg 的所有非平凡全局最优解均仅得 1%，划清预测目标的严格理论边界。',
     urls: ['https://arxiv.org/abs/2612.26987', 'https://github.com/jsmy-CTH/why-jepa-can-fail']
-  },
-  {
-    date: '2026-12-14',
-    tag: 'Panoramic Vision',
-    tagZh: '全景潜预测',
-    title: '360°-JEPA: 1.5 GPU-Hr Ray-Aligned Panoramic Adaptation (1.25k★)',
-    titleZh: '360°-JEPA（1,256★ MIT）：1.5 GPU 小时消除全景旋转鸿沟并开源 360RepBench',
-    detail: 'Predicts momentum-teacher embeddings along exact 3D spherical rays across rotated frames; scales DINOv3 (21M–6.7B) to 54.98 upright / 54.49 rotated mIoU with MIT code, HF weights, and 360RepBench.',
-    detailZh: '沿球面精确物理射线做动量教师潜预测，1.5 GPU 小时即可适配 21M–6.7B DINOv3 骨干至全景视觉（正/旋转 mIoU 54.98/54.49），同步开源权重与 360RepBench。',
-    urls: ['https://arxiv.org/abs/2612.22573', 'https://github.com/DeepCybo-PhysAI/360-JEPA', 'https://huggingface.co/Sofilyzia/360-JEPA']
-  },
-  {
-    date: '2026-12-14',
-    tag: 'World Models',
-    tagZh: '长程漂移恢复',
-    title: 'Drift-JEPA (AAAI 2027): Drift-Aware Long-Horizon Planning (+22.2pp)',
-    titleZh: 'Drift-JEPA（AAAI 2027）：漂移经验池恢复训练，六任务成功率 69.9%',
-    detail: 'Tackles the clean-feature training vs drifted-rollout inference mismatch via a drift experience pool & context/action risk estimator. Hits 69.9% avg success across 6 benchmarks (+22.2pp over JEPA-WM) with zero inference overhead.',
-    detailZh: '直击自回归展开时的特征漂移失配，以漂移经验池 + 条件风险估计器开展恢复训练；零额外推理开销下六项任务平均规划成功率达 69.9%（超 JEPA-WM +22.2pp）。',
-    urls: ['https://arxiv.org/abs/2612.22331']
-  },
-  {
-    date: '2026-12-03',
-    tag: 'Scaling Laws',
-    tagZh: '缩放定律',
-    title: 'LeVJEPA Scaling Laws (5.5M–1.01B, 170K hrs Video)',
-    titleZh: 'LeVJEPA 缩放定律：首个系统化端到端视频 JEPA 预训练缩放规律',
-    detail: 'Reducible loss scales as C^-0.176 (steeper than Chinchilla C^-0.154); optimal clips scale as N^0.49 vs N^1.19; test loss correlates with ImageNet-1K, SSv2, and LIBERO at |r| = 0.87–0.99.',
-    detailZh: '覆盖 5.5M–1.01B 编码器与 17 万小时视频：可约损失按 C^-0.176 下降（陡于 Chinchilla 的 C^-0.154），最优数据按 N^0.49 增长，测试损失与三大下游任务高度相关（|r|=0.87–0.99）。',
-    urls: ['https://arxiv.org/abs/2612.06223']
   }
 ];
 

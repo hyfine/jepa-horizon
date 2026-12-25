@@ -34,7 +34,8 @@ test('Newly verified Q4 2026 breakthroughs are indexed with primary URLs', () =>
   const byName = new Map(papers.map(p => [p.shortName, p]));
   for (const name of [
     'WARP-JEPA', 'HieraJEPA', 'Drift-JEPA', 'H-JEPA（分层世界模型）', 'LeWorldModel（LeWM）', 'V-JEPA 2.1', 'LeJEPA',
-    '360°-JEPA', 'Why JEPA Can Fail', 'S²-JEPA', 'LeWM Action Audit', 'DR-JEPA', 'Language-Reasoning JEPA', 'WorldFlow (States Before Pixels)'
+    '360°-JEPA', 'Why JEPA Can Fail', 'S²-JEPA', 'LeWM Action Audit', 'DR-JEPA', 'Language-Reasoning JEPA', 'WorldFlow (States Before Pixels)',
+    'Roll-JEPA', 'ECP-JEPA', 'ERP-JEPA', 'LatentBFM', 'Beyond Collapse (LeWM)', 'LS-JEPA'
   ]) {
     const p = byName.get(name);
     assert.ok(p, `Missing paper: ${name}`);

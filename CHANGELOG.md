@@ -2,6 +2,21 @@
 
 All notable snapshot updates and architectural improvements to **JEPA Horizon** are documented in this file.
 
+## [2026.12.25] — Autonomous Daily Update (+12 Papers, +7 Repos, Live Stars & Audit)
+
+### Added
+- **12 Verified arXiv Papers (`P165`–`P176`, 164 → 176 total):**
+  - **Embodied World Models & Control:** `LS-JEPA` (`arXiv:2612.40732`, long/short-term forward & multi-step inverse dynamics), `LatentBFM` (`arXiv:2612.39159`, online TD-JEPA zero-shot humanoid whole-body control), `Roll-JEPA` (`arXiv:2612.37438`, 20M zero-EMA/regularizer policy hitting 96.7% across 40 LIBERO tasks), `ECP-JEPA` (`arXiv:2612.37206`, execution-conditioned stall recovery), `HA-WAM` (`arXiv:2612.36753`, hierarchical VAE/DINO training-only supervision for V-JEPA WAMs), `JEPA Dots 2` (`arXiv:2612.36972`), `MV-JEPA` (`arXiv:2612.39254`, cross-view/background planning), and `DreamJEPA` (`arXiv:2612.37926`).
+  - **Theory, Enterprise & Science:** `Beyond Representation Collapse` (`arXiv:2612.39328`, empirical audit showing retaining SIGReg during manipulation fine-tuning lowers success), `ERP-JEPA` (`arXiv:2612.38630` + `ERP-200k` 218,509-transition enterprise software world-model dataset), `PINT-JEPA` (`arXiv:2612.37399`), and `GP-JEPA` (`arXiv:2612.36031`, clinical Gaussian-process JEPA).
+- **7 New Live-Verified Open-Source Repositories (71 → 78 total) & Live Star Refresh (69 repos probed):**
+  - Added `teee000/Roll-JEPA` (634★), `jsmy-CTH/predictive-representations` (64★), `WayneJin0918/LatentLab` (49★ Apache-2.0), `danmo497/LS-JEPA`, `lijin686686/a2-jepa` (MIT, linked to `P156`), `Celveen/ECP-JEPA` (MIT), and `Qingfeng-Liu/MV-JEPA`.
+  - Refreshed live stars via GitHub API: `zju3dv/INTACT-JEPA` (`1,449 → 1,602★`), `KlingAIResearch/WorldFlow` (`0 → 51★`), `zju3dv/SADL` (`429 → 473★`), `DeepCybo-PhysAI/360-JEPA` (`1,256 → 1,289★`), `facebookresearch/vjepa2` (`5,050 → 5,071★`), `facebookresearch/jepa` (`4,327 → 4,343★`).
+- **Benchmarks & Timeline:** Added `ERP-200k` (`24 → 25` benchmarks) and 5 timeline milestones (`66 → 71`).
+
+### Changed & Refactored
+- **Living Growth Tree (`scripts/render-panorama.mjs`):** Added `Roll-JEPA` (Trunk D) and `ERP-JEPA` (Trunk F) (`65 → 67` landmarks, 0 overlaps / 0 text overflows).
+- **Health Audit Guardrail (`scripts/audit-health.mjs`):** Enforced permanent `index.html` snapshot-date parity against `asOf` alongside `package.json`, `CITATION.cff`, and `EVIDENCE.md`.
+
 ## [2026.12.22] — Autonomous Daily Update (+14 Papers, +5 Repos, Live Stars & SSOT Refactor)
 
 ### Added

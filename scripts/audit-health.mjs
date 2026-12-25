@@ -64,6 +64,13 @@ async function auditMetadata() {
       errors.push(`EVIDENCE.md snapshot date does not match asOf (${asOf})`);
     }
   }
+  const idxPath = resolve(rootDir, 'index.html');
+  if (await exists(idxPath)) {
+    const idx = await readFile(idxPath, 'utf8');
+    if (!idx.includes(`As of ${asOf}`) || !idx.includes(`Snapshot ${asOf}`)) {
+      errors.push(`index.html fallback snapshot date does not match asOf (${asOf})`);
+    }
+  }
   return errors;
 }
 

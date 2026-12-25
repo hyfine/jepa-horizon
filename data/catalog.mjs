@@ -4,7 +4,7 @@ function loadJson(rel) {
   return JSON.parse(readFileSync(new URL(rel, import.meta.url), 'utf8'));
 }
 
-export const asOf = '2026-12-22';
+export const asOf = '2026-12-25';
 export const repoUrl = 'https://github.com/hyfine/jepa-horizon';
 export const pagesUrl = 'https://hyfine.github.io/jepa-horizon/';
 

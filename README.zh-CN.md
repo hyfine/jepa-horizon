@@ -5,9 +5,9 @@
 <!-- AUTO:BADGES:START -->
 <p align="center">
   <a href="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml"><img src="https://github.com/hyfine/jepa-horizon/actions/workflows/validate.yml/badge.svg" alt="Validate CI"></a>
-  <img src="https://img.shields.io/badge/snapshot-2026--12--22-0891b2?style=flat" alt="Snapshot 2026-12-22">
-  <img src="https://img.shields.io/badge/papers-164_verified-1e40af?style=flat" alt="164 papers">
-  <img src="https://img.shields.io/badge/open_repos-71-047857?style=flat" alt="71 open repos">
+  <img src="https://img.shields.io/badge/snapshot-2026--12--25-0891b2?style=flat" alt="Snapshot 2026-12-25">
+  <img src="https://img.shields.io/badge/papers-176_verified-1e40af?style=flat" alt="176 papers">
+  <img src="https://img.shields.io/badge/open_repos-78-047857?style=flat" alt="78 open repos">
   <img src="https://img.shields.io/badge/families-15-7c3aed?style=flat" alt="15 families">
   <img src="https://img.shields.io/badge/must--read-10_landmarks-d97706?style=flat" alt="10 landmarks">
   <img src="https://img.shields.io/badge/license-MIT_%2F_CC_BY_4.0-475569?style=flat" alt="开源协议 MIT / CC BY 4.0">
@@ -20,21 +20,21 @@
   <a href="https://hyfine.github.io/jepa-horizon/#arch-lab"><strong>⚡ 动态架构实验室</strong></a> ·
   <a href="docs/papers/README.md"><strong>📖 6 篇原图论文精读（29 张原图）</strong></a> ·
   <a href="docs/deep-dive-survey.zh-CN.md"><strong>📑 万字深度综述</strong></a> ·
-  <a href="CATALOG.md"><strong>📚 全量总目录（164 论文 · 71 仓库）</strong></a>
+  <a href="CATALOG.md"><strong>📚 全量总目录（176 论文 · 78 仓库）</strong></a>
 </p>
 
 # JEPA Horizon · 联合嵌入预测架构与世界模型观测台
 
-> **面向 JEPA（Joint Embedding Predictive Architecture）与潜世界模型的一手循证观测台**：系统梳理从像素重建与手工增广到表示空间预测、单超参可证明防坍塌（`SIGReg`）以及多时间尺度分层规划（`H-JEPA`）的完整演进，涵盖 **164 篇核验论文**、**71 个实时核验开源仓库**、**15 大方法论家族**、**19 组公开权重**与 **6 篇带一手原图的里程碑深度精读** —— 零外部依赖、100% 离线可构建。
+> **面向 JEPA（Joint Embedding Predictive Architecture）与潜世界模型的一手循证观测台**：系统梳理从像素重建与手工增广到表示空间预测、单超参可证明防坍塌（`SIGReg`）以及多时间尺度分层规划（`H-JEPA`）的完整演进，涵盖 **176 篇核验论文**、**78 个实时核验开源仓库**、**15 大方法论家族**、**19 组公开权重**与 **6 篇带一手原图的里程碑深度精读** —— 零外部依赖、100% 离线可构建。
 
 ### 10 秒快速导航
 
 | 如果你想…… | 直接前往 | 你将获得 |
 |---|---|---|
-| **一眼看清 JEPA 四年全景** | [交互式活体生长树](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [五大独立分析坐标](#视觉全景jepa-生长演化树与五大独立坐标) | 65 个核心里程碑沿 6 条主干（`A–F`）与 8 个纪元向上生长 + 拆解任意 JEPA 论文的 5 个正交坐标 |
+| **一眼看清 JEPA 四年全景** | [交互式活体生长树](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) · [五大独立分析坐标](#视觉全景jepa-生长演化树与五大独立坐标) | 67 个核心里程碑沿 6 条主干（`A–F`）与 8 个纪元向上生长 + 拆解任意 JEPA 论文的 5 个正交坐标 |
 | **吃透核心公式与防坍塌机制** | [动态架构实验室](https://hyfine.github.io/jepa-horizon/#arch-lab) · [架构与工程指南](docs/architecture-guide.zh-CN.md) | 6 大蓝图实时动态切换、`SIGReg` PyTorch 示意代码与三指标坍塌诊断 |
 | **图文精读经典与前沿原论文** | [6 篇原图深度精读库](docs/papers/README.md) · [万字中文综述](docs/deep-dive-survey.zh-CN.md) | 29 张直接提取自 LeCun 2022 PDF 与 arXiv 原文的清晰原图（逐图标注完整出处） |
-| **挑选今天就能跑的开源代码与权重** | [71 个开源仓库与 19 组权重](https://hyfine.github.io/jepa-horizon/#ecosystem) · [全量总目录](CATALOG.md) | 实时 GitHub Star、开源协议与 `transformers` / `lejepa` / `H-JEPA` 60 秒上手代码 |
+| **挑选今天就能跑的开源代码与权重** | [78 个开源仓库与 19 组权重](https://hyfine.github.io/jepa-horizon/#ecosystem) · [全量总目录](CATALOG.md) | 实时 GitHub Star、开源协议与 `transformers` / `lejepa` / `H-JEPA` 60 秒上手代码 |
 
 ---
 
@@ -42,7 +42,7 @@
 
 前往 [交互式活体生长树](https://hyfine.github.io/jepa-horizon/#growth-tree-stage) 点击 **▶ 生长回放**、按 `A–F` 六大主干或 `★5` 里程碑筛选，点击树冠上任意节点即可展开论文档案、代码链接与原图精读入口。
 
-[![JEPA 活体生长演化树 · 六大主干全景图谱（1993 → 2026-12-22）。](assets/jepa-growth-tree-zh.svg)](https://hyfine.github.io/jepa-horizon/#growth-tree-stage)
+[![JEPA 活体生长演化树 · 六大主干全景图谱（1993 → 2026-12-25）。](assets/jepa-growth-tree-zh.svg)](https://hyfine.github.io/jepa-horizon/#growth-tree-stage)
 
 [![阅读任意 JEPA 论文的五个独立坐标：研究主干 A-F、视图几何与条件 z、防坍塌机制谱系、推理与行动闭环、证据边界与算力成本。](assets/jepa-coordinates-zh.svg)](https://hyfine.github.io/jepa-horizon/#coordinates)
 
@@ -68,15 +68,15 @@
 <!-- AUTO:PULSE:START -->
 | 日期 | 方向 | 进展 | 核心要点 |
 |---|---|---|---|
+| **2026-12-24** | **长短时潜规划** | [**LS-JEPA：长短时前向展开与多步逆动作解码联合高速潜规划**](https://arxiv.org/abs/2612.40732) | 打破单步预测局限，联合单步与定视界多步前向展开以及终点条件多步逆动作解码器，实现兼顾长短时程的端到端高速潜规划。 |
+| **2026-12-23** | **SIGReg 控制审计** | [**Beyond Representation Collapse：揭示微调期保留 SIGReg 反而拉低控制成功率**](https://arxiv.org/abs/2612.39328) | 系统审计 LeWM+SIGReg 机械臂适配：发现更贴近高斯分布或更高有效秩不等于更强控制，且微调期保留 SIGReg 在全部运行中均拉低成功率。 |
+| **2026-12-23** | **人形全身控制** | [**LatentBFM：用在线 TD-JEPA 替代 FB 正交约束，实现零样本人形全身控制**](https://arxiv.org/abs/2612.39159) | 用在线 TD-JEPA 取代传统前向-后向（FB）强正交对比约束，在高自由度人形全身控制中构建更富物理表达力的零样本行为基础模型。 |
+| **2026-12-23** | **企业软件世界模型** | [**ERP-JEPA 与 ERP-200k：不生成文本，联合预测 GUI 页面与隐藏数据库状态**](https://arxiv.org/abs/2612.38630) | 面向企业 ERP 软件的动作条件 JEPA 世界模型，联合预测下一 GUI 页面与隐藏后端数据库状态，并开源 218,509 步 ERP-200k 数据集。 |
+| **2026-12-22** | **零正则端到端策略** | [**Roll-JEPA（634★）：无 EMA 与显式正则，20M 策略单卡 2 小时刷出 LIBERO 96.7%**](https://arxiv.org/abs/2612.37438) | 以因子化未来潜预测 + 动作监督双向制衡实现无目标网络与显式正则的端到端训练，单卡 2 小时在 40 项 LIBERO 联合任务达 96.7%，RoboTwin 2.0 达 86.3%/83.2%。 |
+| **2026-12-22** | **规划停滞纠偏** | [**ECP-JEPA：利用回合执行历史检测并跳出潜世界模型闭环规划停滞**](https://arxiv.org/abs/2612.37206) | 揭示无记忆潜 MPC 在非凸潜几何下反复重演失败动作的闭环“停滞”现象，以回合执行历史构建纠偏规划信号并开源 MIT 实现。 |
 | **2026-12-21** | **表示空间文生视频** | [**WorldFlow（ICLR 2027）：先在原生 V-JEPA 空间生成世界状态，再渲染视频**](https://arxiv.org/abs/2612.35523) | 快手 KlingAI 提出“先状态、后像素”两阶段文生视频：第一阶段在原生 V-JEPA 表示流形做黎曼流匹配生成时空世界状态，再渲染像素视频及对齐的深度、光流、分割与姿态。 |
 | **2026-12-21** | **语言潜空间规划** | [**Language-Reasoning JEPA（ICLR 2027）：用潜世界模型在语言推理上做规划**](https://arxiv.org/abs/2612.35332) | 将动作条件 JEPA 潜世界模型规划完整迁移至语言推理：在生成推理句之前先在潜空间预测各候选步的语义后果，克服单句部分可观与同义多表述难题。 |
-| **2026-12-21** | **抗视觉失效操作** | [**DR-JEPA：30M 航位推算世界模型覆盖 40 项 LIBERO 任务，单相机抗延迟夺冠**](https://arxiv.org/abs/2612.35193) | 30M 轻量前向+逆动力学世界模型无需行为克隆与在线搜索，靠航位推算信念状态在每 50 步仅 1 帧时仍达 75.7%，在过时相机流 LIBERO-VPro 上单相机夺冠（58.9%）。 |
-| **2026-12-20** | **世界模型动作审计** | [**How World Models Misjudge Actions（ICLR 2027）：LeWM 动作失配因果审计**](https://arxiv.org/abs/2612.32755) | 对 LeWM 开展四任务受控干预，揭示预测终点排序弱于真实终点、Cube 动作编码器几乎忽略推物动作差异而 TwoRoom 对无关指令过度敏感的双向失配。 |
-| **2026-12-17** | **96% 稀疏表示** | [**S²-JEPA（ICLR 2027）：按曲率自控稀疏节奏，96% 稀疏下反超固定稀疏 +14.5pp**](https://arxiv.org/abs/2612.29447) | 破解极端稀疏 JEPA 的梯度萎缩，无标签动态调控稀疏与优化强度；96% 稀疏下较固定稀疏高 14.5pp（IN-1K 高 10.0pp），CPU 精确检索提速 11.4× 且索引缩小 10×。 |
 | **2026-12-16** | **Lean 4 不可能定理** | [**Why JEPA & LeJEPA Can Fail：带 Lean 4 证明的预测表示数学不可能定理**](https://arxiv.org/abs/2612.26987) | 附 Lean 4 形式化证明：构造平稳过程使输入可达 99% 准确率，但白化自预测与双视图 LeJEPA+SIGReg 的所有非平凡全局最优解均仅得 1%，划清预测目标的严格理论边界。 |
-| **2026-12-14** | **全景潜预测** | [**360°-JEPA（1,256★ MIT）：1.5 GPU 小时消除全景旋转鸿沟并开源 360RepBench**](https://arxiv.org/abs/2612.22573) | 沿球面精确物理射线做动量教师潜预测，1.5 GPU 小时即可适配 21M–6.7B DINOv3 骨干至全景视觉（正/旋转 mIoU 54.98/54.49），同步开源权重与 360RepBench。 |
-| **2026-12-14** | **长程漂移恢复** | [**Drift-JEPA（AAAI 2027）：漂移经验池恢复训练，六任务成功率 69.9%**](https://arxiv.org/abs/2612.22331) | 直击自回归展开时的特征漂移失配，以漂移经验池 + 条件风险估计器开展恢复训练；零额外推理开销下六项任务平均规划成功率达 69.9%（超 JEPA-WM +22.2pp）。 |
-| **2026-12-03** | **缩放定律** | [**LeVJEPA 缩放定律：首个系统化端到端视频 JEPA 预训练缩放规律**](https://arxiv.org/abs/2612.06223) | 覆盖 5.5M–1.01B 编码器与 17 万小时视频：可约损失按 C^-0.176 下降（陡于 Chinchilla 的 C^-0.154），最优数据按 N^0.49 增长，测试损失与三大下游任务高度相关（\|r\|=0.87–0.99）。 |
 <!-- AUTO:PULSE:END -->
 
 ---
@@ -115,17 +115,17 @@
 <!-- AUTO:TOP_REPOS:START -->
 | 仓库 | 维护方 | 对应方法 | Stars (实时核验) | License | 推荐用途 |
 |---|---|---|---:|---|---|
-| [**`facebookresearch/vjepa2`**](https://github.com/facebookresearch/vjepa2) | Meta FAIR | V-JEPA 2 / 2-AC / 2.1 | **5,050** | `MIT` | 视频理解、机器人世界模型与规划的首选起点 |
-| [**`lucas-maes/le-wm`**](https://github.com/lucas-maes/le-wm) | Lucas Maes 等 | LeWorldModel | **4,730** | `MIT` | 单 GPU 训练像素级世界模型 |
-| [**`facebookresearch/jepa`**](https://github.com/facebookresearch/jepa) | Meta FAIR | V-JEPA | **4,327** | `CC-BY-NC-4.0 / See repo` | 视频 JEPA 预训练与 attentive probe 评测 |
+| [**`facebookresearch/vjepa2`**](https://github.com/facebookresearch/vjepa2) | Meta FAIR | V-JEPA 2 / 2-AC / 2.1 | **5,071** | `MIT` | 视频理解、机器人世界模型与规划的首选起点 |
+| [**`lucas-maes/le-wm`**](https://github.com/lucas-maes/le-wm) | Lucas Maes 等 | LeWorldModel | **4,738** | `MIT` | 单 GPU 训练像素级世界模型 |
+| [**`facebookresearch/jepa`**](https://github.com/facebookresearch/jepa) | Meta FAIR | V-JEPA | **4,343** | `CC-BY-NC-4.0 / See repo` | 视频 JEPA 预训练与 attentive probe 评测 |
 | [**`lightly-ai/lightly`**](https://github.com/lightly-ai/lightly) | Lightly | 通用 SSL 库 | **3,849** | `MIT` | 工业级 SSL 工具箱 |
-| [**`facebookresearch/ijepa`**](https://github.com/facebookresearch/ijepa) | Meta FAIR | I-JEPA | **3,495** | `CC-BY-NC-4.0 / See repo` | 复现 I-JEPA、获取图像 JEPA 权重 |
-| [**`galilai-group/stable-worldmodel`**](https://github.com/galilai-group/stable-worldmodel) | galilai-group | stable-worldmodel | **2,355** | `MIT` | 世界模型研究基础设施（LeWM 依赖） |
-| [**`zju3dv/INTACT-JEPA`**](https://github.com/zju3dv/INTACT-JEPA) | 浙江大学 3DV | INTACT | **1,449** | `MIT` | 低延迟控制 |
-| [**`galilai-group/lejepa`**](https://github.com/galilai-group/lejepa) | Balestriero 团队（galilai-group） | LeJEPA / SIGReg | **1,447** | `见仓库` | 去启发式 JEPA 预训练、SIGReg 正则 |
-| [**`DeepCybo-PhysAI/360-JEPA`**](https://github.com/DeepCybo-PhysAI/360-JEPA) | DeepCybo / WHU / ZGC Academy | 360°-JEPA | **1,256** | `MIT` | 全景视觉表征与 360RepBench 评测 |
-| [**`facebookresearch/eb_jepa`**](https://github.com/facebookresearch/eb_jepa) | Meta FAIR | EB-JEPA | **839** | `Apache-2.0` | 教学与快速原型的首选 |
-| [**`ginwind/VLA-JEPA`**](https://github.com/ginwind/VLA-JEPA) | Sun 等 | VLA-JEPA | **646** | `Apache-2.0` | VLA 策略的潜世界模型预训练 |
+| [**`facebookresearch/ijepa`**](https://github.com/facebookresearch/ijepa) | Meta FAIR | I-JEPA | **3,497** | `CC-BY-NC-4.0 / See repo` | 复现 I-JEPA、获取图像 JEPA 权重 |
+| [**`galilai-group/stable-worldmodel`**](https://github.com/galilai-group/stable-worldmodel) | galilai-group | stable-worldmodel | **2,359** | `MIT` | 世界模型研究基础设施（LeWM 依赖） |
+| [**`zju3dv/INTACT-JEPA`**](https://github.com/zju3dv/INTACT-JEPA) | 浙江大学 3DV | INTACT | **1,602** | `MIT` | 低延迟控制 |
+| [**`galilai-group/lejepa`**](https://github.com/galilai-group/lejepa) | Balestriero 团队（galilai-group） | LeJEPA / SIGReg | **1,449** | `见仓库` | 去启发式 JEPA 预训练、SIGReg 正则 |
+| [**`DeepCybo-PhysAI/360-JEPA`**](https://github.com/DeepCybo-PhysAI/360-JEPA) | DeepCybo / WHU / ZGC Academy | 360°-JEPA | **1,289** | `MIT` | 全景视觉表征与 360RepBench 评测 |
+| [**`facebookresearch/eb_jepa`**](https://github.com/facebookresearch/eb_jepa) | Meta FAIR | EB-JEPA | **840** | `Apache-2.0` | 教学与快速原型的首选 |
+| [**`ginwind/VLA-JEPA`**](https://github.com/ginwind/VLA-JEPA) | Sun 等 | VLA-JEPA | **651** | `Apache-2.0` | VLA 策略的潜世界模型预训练 |
 | [**`gaoyuezhou/dino_wm`**](https://github.com/gaoyuezhou/dino_wm) | Gaoyue Zhou 等 | DINO-WM | **644** | `MIT` | 世界模型基线 |
 <!-- AUTO:TOP_REPOS:END -->
 

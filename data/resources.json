@@ -740,6 +740,12 @@
       "typeZh": "全景视觉表示基准",
       "usageZh": "14 项感知/几何/复原任务的冻结全景表示评测",
       "methods": "360°-JEPA"
+    },
+    {
+      "name": "ERP-200k (ERPNext)",
+      "typeZh": "企业软件世界模型数据集",
+      "usageZh": "218,509 步 GUI 动作与前后隐藏业务数据库状态配对的规划评测",
+      "methods": "ERP-JEPA"
     }
   ],
   "learning": [
